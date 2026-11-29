@@ -1,129 +1,183 @@
 {
   "username": "Galileo77",
-  "generated_at": "2026-11-28T06:00:08.348774+00:00",
-  "period_start": "2026-11-27T06:00:08.348774+00:00",
-  "period_end": "2026-11-28T06:00:08.348774+00:00",
+  "generated_at": "2026-11-29T06:00:06.634484+00:00",
+  "period_start": "2026-11-28T06:00:06.634484+00:00",
+  "period_end": "2026-11-29T06:00:06.634484+00:00",
   "total_repositories": 46,
   "checked_repositories": 46,
   "failed_repositories": [],
   "complete": true,
-  "repositories_with_changes": 28,
+  "repositories_with_changes": 21,
   "statistics": {
-    "commits": 107,
-    "releases": 4,
-    "pull_requests": 238
+    "commits": 117,
+    "releases": 2,
+    "pull_requests": 232
   },
   "repositories": [
     {
       "repository": "frenck/spook",
       "commits": [
         {
-          "sha": "490bd2eb254814cae2d81d89c6aeb868d08fb425",
-          "message": "Make reloading Spook a way out of a look that never ends (#2181)",
-          "date": "2026-11-27T22:44:04Z",
-          "url": "https://github.com/frenck/spook/commit/490bd2eb254814cae2d81d89c6aeb868d08fb425"
+          "sha": "0d6a2ce9f12795278c5f7aca67de365e9088b7ef",
+          "message": "Add action buttons, a card feature for any tile or area card (#2216)",
+          "date": "2026-11-28T23:15:57Z",
+          "url": "https://github.com/frenck/spook/commit/0d6a2ce9f12795278c5f7aca67de365e9088b7ef"
         },
         {
-          "sha": "a59eb69444ccb47c79331b06294ea4d3e6eebd37",
-          "message": "Put a held automation back when what was written about it cannot be read (#2180)",
-          "date": "2026-11-27T21:35:53Z",
-          "url": "https://github.com/frenck/spook/commit/a59eb69444ccb47c79331b06294ea4d3e6eebd37"
+          "sha": "a3f0d99472e158134de1234d6fe5aab65bd1b779",
+          "message": "Show when a held automation comes back, on the automation actions feature (#2212)",
+          "date": "2026-11-28T22:40:55Z",
+          "url": "https://github.com/frenck/spook/commit/a3f0d99472e158134de1234d6fe5aab65bd1b779"
         },
         {
-          "sha": "96b361c23aeb3eec2394c59e7819b0b584c73eeb",
-          "message": "Set up whatever is in Spook's own stores, and remove them with Spook (#2179)",
-          "date": "2026-11-27T20:59:07Z",
-          "url": "https://github.com/frenck/spook/commit/96b361c23aeb3eec2394c59e7819b0b584c73eeb"
+          "sha": "f429774203bdb33908166572b87ac3e40c92547d",
+          "message": "Give the red-green themes a success colour that stays clear of blue (#2214)",
+          "date": "2026-11-28T22:35:41Z",
+          "url": "https://github.com/frenck/spook/commit/f429774203bdb33908166572b87ac3e40c92547d"
         },
         {
-          "sha": "3dc485f989263279f9d5ba10fc9be3edf4ed055d",
-          "message": "Tell a repair that could not look from one that found nothing (#2178)",
-          "date": "2026-11-27T19:55:09Z",
-          "url": "https://github.com/frenck/spook/commit/3dc485f989263279f9d5ba10fc9be3edf4ed055d"
+          "sha": "527737355426aec5b9d4ae4e122f25c02b99d25b",
+          "message": "Remember what only disabled steps mention, not every string behind it (#2213)",
+          "date": "2026-11-28T22:33:19Z",
+          "url": "https://github.com/frenck/spook/commit/527737355426aec5b9d4ae4e122f25c02b99d25b"
         },
         {
-          "sha": "976db8a17b2d0423b086d9935a8d77ece826c036",
-          "message": "Take down a repair that failed to set up, and drop what never did anything (#2177)",
-          "date": "2026-11-27T18:59:38Z",
-          "url": "https://github.com/frenck/spook/commit/976db8a17b2d0423b086d9935a8d77ece826c036"
+          "sha": "468ccf3a9fe68244bdb0d1b6228d463bbaa3c4ce",
+          "message": "Keep nothing more with every find of usages (#2209)",
+          "date": "2026-11-28T21:35:22Z",
+          "url": "https://github.com/frenck/spook/commit/468ccf3a9fe68244bdb0d1b6228d463bbaa3c4ce"
         },
         {
-          "sha": "2bb7eff11c1622c50eadfaf313532f6cbbad5f8d",
-          "message": "Look once more after a look that failed (#2176)",
-          "date": "2026-11-27T18:16:54Z",
-          "url": "https://github.com/frenck/spook/commit/2bb7eff11c1622c50eadfaf313532f6cbbad5f8d"
+          "sha": "f40ba38b23da68324ac5a8985127fb27b47e428f",
+          "message": "Add the model behind Spook's happiness (#2210)",
+          "date": "2026-11-28T21:34:17Z",
+          "url": "https://github.com/frenck/spook/commit/f40ba38b23da68324ac5a8985127fb27b47e428f"
         },
         {
-          "sha": "d2f717fe85ffd5c314588c10086d3c39b3283313",
-          "message": "Keep the rest of Spook when one module fails to import (#2175)",
-          "date": "2026-11-27T17:22:45Z",
-          "url": "https://github.com/frenck/spook/commit/d2f717fe85ffd5c314588c10086d3c39b3283313"
+          "sha": "154e6d35d53909d8259ddf459c186f1dca6281cf",
+          "message": "Add colour blind themes for blue and yellow: Spook and Home Assistant (#2208)",
+          "date": "2026-11-28T21:33:50Z",
+          "url": "https://github.com/frenck/spook/commit/154e6d35d53909d8259ddf459c186f1dca6281cf"
         },
         {
-          "sha": "fd5c1360f5cdcc7b1f3441705575dc17ab6e5938",
-          "message": "Only offer to remove what Home Assistant itself deleted (#2173)",
-          "date": "2026-11-27T16:36:41Z",
-          "url": "https://github.com/frenck/spook/commit/fd5c1360f5cdcc7b1f3441705575dc17ab6e5938"
+          "sha": "2b1d7cb6224edaf98ec81312746eacb7064941e2",
+          "message": "Let each of Spook's rules be switched off and on, live (#2211)",
+          "date": "2026-11-28T21:32:13Z",
+          "url": "https://github.com/frenck/spook/commit/2b1d7cb6224edaf98ec81312746eacb7064941e2"
         },
         {
-          "sha": "76a0c424ea5cee6f5b06d9dcbcbea51c38331c70",
-          "message": "Know a scene an automation creates right after a reload (#2171)",
-          "date": "2026-11-27T14:46:01Z",
-          "url": "https://github.com/frenck/spook/commit/76a0c424ea5cee6f5b06d9dcbcbea51c38331c70"
+          "sha": "c650547bceef9f1ba00c37dbfd2064e7e693a28d",
+          "message": "Put Spook on dashboards, behind Labs, with automation actions (#2207)",
+          "date": "2026-11-28T21:16:10Z",
+          "url": "https://github.com/frenck/spook/commit/c650547bceef9f1ba00c37dbfd2064e7e693a28d"
         },
         {
-          "sha": "202bd4598484031bbc0ae21dec61372645b46e4c",
-          "message": "Let the tidiness repairs look once a reload is done (#2172)",
-          "date": "2026-11-27T14:44:45Z",
-          "url": "https://github.com/frenck/spook/commit/202bd4598484031bbc0ae21dec61372645b46e4c"
+          "sha": "15722fb722504f382addedbc3f1468ea95bd87ff",
+          "message": "Give Spook its own panel, behind a Labs toggle (#2205)",
+          "date": "2026-11-28T20:47:43Z",
+          "url": "https://github.com/frenck/spook/commit/15722fb722504f382addedbc3f1468ea95bd87ff"
         },
         {
-          "sha": "8f0a6c87c2e4060bd6584adcf8cc583de257511a",
-          "message": "Hand the LLM fix tool's issue ID over the way older versions want it (#2169)",
-          "date": "2026-11-27T14:20:42Z",
-          "url": "https://github.com/frenck/spook/commit/8f0a6c87c2e4060bd6584adcf8cc583de257511a"
+          "sha": "73c36c6a1e3980051bf63f76f379491c322a3de4",
+          "message": "Add colour blind themes for red and green: Spook and Home Assistant (#2206)",
+          "date": "2026-11-28T20:44:06Z",
+          "url": "https://github.com/frenck/spook/commit/73c36c6a1e3980051bf63f76f379491c322a3de4"
         },
         {
-          "sha": "6ce3887882e4e768fbfc41b5f079cdcfc4ae7ad7",
-          "message": "Read the blueprint inputs under the name Home Assistant 2026.12 gives them (#2168)",
-          "date": "2026-11-27T14:20:22Z",
-          "url": "https://github.com/frenck/spook/commit/6ce3887882e4e768fbfc41b5f079cdcfc4ae7ad7"
+          "sha": "6cf3cad765638def59a4b1d43e92f980bfea6bbc",
+          "message": "Steady the recorder question tests on a busy machine (#2204)",
+          "date": "2026-11-28T20:34:01Z",
+          "url": "https://github.com/frenck/spook/commit/6cf3cad765638def59a4b1d43e92f980bfea6bbc"
         },
         {
-          "sha": "0084499892c7f96172f4d13d73a7205d3fe73780",
-          "message": "Make the tests pass on Home Assistant 2026.12 (#2167)",
-          "date": "2026-11-27T14:08:43Z",
-          "url": "https://github.com/frenck/spook/commit/0084499892c7f96172f4d13d73a7205d3fe73780"
+          "sha": "a6959e9c0d56f7f4017026474d9a4d5e916ae286",
+          "message": "Make the Spook theme's warning and success buttons readable (#2202)",
+          "date": "2026-11-28T20:14:49Z",
+          "url": "https://github.com/frenck/spook/commit/a6959e9c0d56f7f4017026474d9a4d5e916ae286"
         },
         {
-          "sha": "62cfff097bbbb9689f86542a772c71a5af3ae90b",
-          "message": "Stop reporting a state that a guard or a list names (#2170)",
-          "date": "2026-11-27T14:06:10Z",
-          "url": "https://github.com/frenck/spook/commit/62cfff097bbbb9689f86542a772c71a5af3ae90b"
+          "sha": "36319170638f9eb43eb2912efa6063a9bf6f8570",
+          "message": "Get the meetup sticker ready for StickerApp (#2198)",
+          "date": "2026-11-28T19:51:27Z",
+          "url": "https://github.com/frenck/spook/commit/36319170638f9eb43eb2912efa6063a9bf6f8570"
         },
         {
-          "sha": "14fc0e6929f00aa55a11b3d97df252792b4d94b5",
-          "message": "Leave excluded lights alone when a light action takes all lights (#2165)",
-          "date": "2026-11-27T09:46:51Z",
-          "url": "https://github.com/frenck/spook/commit/14fc0e6929f00aa55a11b3d97df252792b4d94b5"
+          "sha": "77a836808bf11a3cb941fa288c41d7b8201e1795",
+          "message": "Lay the ground for Spook's frontends (#2195)",
+          "date": "2026-11-28T19:41:56Z",
+          "url": "https://github.com/frenck/spook/commit/77a836808bf11a3cb941fa288c41d7b8201e1795"
         },
         {
-          "sha": "6436b616ab6bd3916a178b19a353154a6327af0c",
-          "message": "Know the energy settings Home Assistant 2026.12 adds (#2166)",
-          "date": "2026-11-27T09:36:28Z",
-          "url": "https://github.com/frenck/spook/commit/6436b616ab6bd3916a178b19a353154a6327af0c"
+          "sha": "d060bb373ebf924a649303438f888a27e37c040a",
+          "message": "Add two high contrast themes: Spook and Home Assistant (#2199)",
+          "date": "2026-11-28T19:16:32Z",
+          "url": "https://github.com/frenck/spook/commit/d060bb373ebf924a649303438f888a27e37c040a"
         },
         {
-          "sha": "b7e6a94138aae8753e2d356c8de6716b2d973e23",
-          "message": "Leave out the issues Home Assistant hides (#2164)",
-          "date": "2026-11-27T09:35:35Z",
-          "url": "https://github.com/frenck/spook/commit/b7e6a94138aae8753e2d356c8de6716b2d973e23"
+          "sha": "720632faf31a4a34d56bc8781585e6af1d82310e",
+          "message": "Draw Spook as SVG, with moods, emoji and stickers (#2197)",
+          "date": "2026-11-28T16:27:31Z",
+          "url": "https://github.com/frenck/spook/commit/720632faf31a4a34d56bc8781585e6af1d82310e"
         },
         {
-          "sha": "b897746c0dbf6a8fe0235c278ff682da35148b2a",
-          "message": "Leave files in `www` alone that something running links to (#2163)",
-          "date": "2026-11-27T08:45:49Z",
-          "url": "https://github.com/frenck/spook/commit/b897746c0dbf6a8fe0235c278ff682da35148b2a"
+          "sha": "49427f8e8e18e31d9e070f5a792ba149802b2750",
+          "message": "Give the Spook theme enough contrast to read (#2196)",
+          "date": "2026-11-28T16:15:03Z",
+          "url": "https://github.com/frenck/spook/commit/49427f8e8e18e31d9e070f5a792ba149802b2750"
+        },
+        {
+          "sha": "e1e0f107a97aa75903e6d6a8b29a7722d4acf1d0",
+          "message": "Put Spook in the theme picker, light and dark, without YAML (#2194)",
+          "date": "2026-11-28T12:51:39Z",
+          "url": "https://github.com/frenck/spook/commit/e1e0f107a97aa75903e6d6a8b29a7722d4acf1d0"
+        },
+        {
+          "sha": "452e35e5ca1aa30146ae29b935db8287a40cee9f",
+          "message": "Keep nothing more with every reload of Spook (#2193)",
+          "date": "2026-11-28T11:17:23Z",
+          "url": "https://github.com/frenck/spook/commit/452e35e5ca1aa30146ae29b935db8287a40cee9f"
+        },
+        {
+          "sha": "7f5d087d3d73ce34459ed4ca84f5f8041aea27da",
+          "message": "Add an automation.run action (#2190)",
+          "date": "2026-11-28T10:00:12Z",
+          "url": "https://github.com/frenck/spook/commit/7f5d087d3d73ce34459ed4ca84f5f8041aea27da"
+        },
+        {
+          "sha": "ac1ac51e61f9a917f6d9e606f371efe3ec202421",
+          "message": "Give Spook a place for websocket commands (#2192)",
+          "date": "2026-11-28T09:49:30Z",
+          "url": "https://github.com/frenck/spook/commit/ac1ac51e61f9a917f6d9e606f371efe3ec202421"
+        },
+        {
+          "sha": "23d09281d3d5a6cad761b8f0661b5d3cf33ebe13",
+          "message": "Find the tools for assistants the way Spook finds its repairs (#2187)",
+          "date": "2026-11-28T07:48:00Z",
+          "url": "https://github.com/frenck/spook/commit/23d09281d3d5a6cad761b8f0661b5d3cf33ebe13"
+        },
+        {
+          "sha": "31fc3d2eba31fe0af49bf84f531dc909d380b740",
+          "message": "Stop blueprint automations gathering readings, and shrink the lexer cache (#2188)",
+          "date": "2026-11-28T07:38:55Z",
+          "url": "https://github.com/frenck/spook/commit/31fc3d2eba31fe0af49bf84f531dc909d380b740"
+        },
+        {
+          "sha": "116766fd2d7e5c93b043ec4a361e2cc4e63c0346",
+          "message": "Do not ask a recorder that is migrating its database about energy (#2186)",
+          "date": "2026-11-28T07:12:02Z",
+          "url": "https://github.com/frenck/spook/commit/116766fd2d7e5c93b043ec4a361e2cc4e63c0346"
+        },
+        {
+          "sha": "99cf4b2eedaa423e351aca793af98b6a5bb0848f",
+          "message": "Keep an ignore on the repairs that report one thing (#2185)",
+          "date": "2026-11-28T06:53:58Z",
+          "url": "https://github.com/frenck/spook/commit/99cf4b2eedaa423e351aca793af98b6a5bb0848f"
+        },
+        {
+          "sha": "fd2fe97e2a9887963e4f57a626447033236f6e4c",
+          "message": "Give up on a recorder that does not answer, and ask it nothing more meanwhile (#2182)",
+          "date": "2026-11-28T06:14:39Z",
+          "url": "https://github.com/frenck/spook/commit/fd2fe97e2a9887963e4f57a626447033236f6e4c"
         }
       ],
       "releases": [],
@@ -132,435 +186,296 @@
           "number": 2162,
           "title": "Translations update from Hosted Weblate",
           "state": "open",
-          "updated_at": "2026-11-28T01:03:13Z",
+          "updated_at": "2026-11-29T02:04:59Z",
           "url": "https://github.com/frenck/spook/pull/2162"
+        },
+        {
+          "number": 2217,
+          "title": "Forget what an issue was about once the one after it went too",
+          "state": "open",
+          "updated_at": "2026-11-28T23:48:29Z",
+          "url": "https://github.com/frenck/spook/pull/2217"
+        },
+        {
+          "number": 2218,
+          "title": "Add the Rules page to Spook's panel, to switch rules on and off live",
+          "state": "open",
+          "updated_at": "2026-11-28T23:45:08Z",
+          "url": "https://github.com/frenck/spook/pull/2218"
+        },
+        {
+          "number": 2215,
+          "title": "Add dimmed themes for dark rooms: Spook and Home Assistant",
+          "state": "open",
+          "updated_at": "2026-11-28T23:38:48Z",
+          "url": "https://github.com/frenck/spook/pull/2215"
+        },
+        {
+          "number": 2201,
+          "title": "⬆️ Update dependency typescript to v7",
+          "state": "open",
+          "updated_at": "2026-11-28T23:17:02Z",
+          "url": "https://github.com/frenck/spook/pull/2201"
+        },
+        {
+          "number": 2200,
+          "title": "⬆️ Update dependency sharp to v0.35.6",
+          "state": "open",
+          "updated_at": "2026-11-28T23:16:56Z",
+          "url": "https://github.com/frenck/spook/pull/2200"
+        },
+        {
+          "number": 2216,
+          "title": "Add action buttons, a card feature for any tile or area card",
+          "state": "closed",
+          "updated_at": "2026-11-28T23:16:01Z",
+          "url": "https://github.com/frenck/spook/pull/2216"
+        },
+        {
+          "number": 2212,
+          "title": "Show when a held automation comes back, on the automation actions feature",
+          "state": "closed",
+          "updated_at": "2026-11-28T22:40:59Z",
+          "url": "https://github.com/frenck/spook/pull/2212"
+        },
+        {
+          "number": 2214,
+          "title": "Give the red-green themes a success colour that stays clear of blue",
+          "state": "closed",
+          "updated_at": "2026-11-28T22:35:45Z",
+          "url": "https://github.com/frenck/spook/pull/2214"
+        },
+        {
+          "number": 2213,
+          "title": "Remember what only disabled steps mention, not every string behind it",
+          "state": "closed",
+          "updated_at": "2026-11-28T22:33:24Z",
+          "url": "https://github.com/frenck/spook/pull/2213"
+        },
+        {
+          "number": 2209,
+          "title": "Keep nothing more with every find of usages",
+          "state": "closed",
+          "updated_at": "2026-11-28T21:35:25Z",
+          "url": "https://github.com/frenck/spook/pull/2209"
+        },
+        {
+          "number": 2210,
+          "title": "Add the model behind Spook's happiness",
+          "state": "closed",
+          "updated_at": "2026-11-28T21:34:23Z",
+          "url": "https://github.com/frenck/spook/pull/2210"
+        },
+        {
+          "number": 2208,
+          "title": "Add colour blind themes for blue and yellow: Spook and Home Assistant",
+          "state": "closed",
+          "updated_at": "2026-11-28T21:33:55Z",
+          "url": "https://github.com/frenck/spook/pull/2208"
+        },
+        {
+          "number": 2211,
+          "title": "Let each of Spook's rules be switched off and on, live",
+          "state": "closed",
+          "updated_at": "2026-11-28T21:32:18Z",
+          "url": "https://github.com/frenck/spook/pull/2211"
+        },
+        {
+          "number": 2207,
+          "title": "Put Spook on dashboards, behind Labs, with automation actions",
+          "state": "closed",
+          "updated_at": "2026-11-28T21:16:14Z",
+          "url": "https://github.com/frenck/spook/pull/2207"
+        },
+        {
+          "number": 2205,
+          "title": "Give Spook its own panel, behind a Labs toggle",
+          "state": "closed",
+          "updated_at": "2026-11-28T20:47:46Z",
+          "url": "https://github.com/frenck/spook/pull/2205"
+        },
+        {
+          "number": 2206,
+          "title": "Add colour blind themes for red and green: Spook and Home Assistant",
+          "state": "closed",
+          "updated_at": "2026-11-28T20:44:10Z",
+          "url": "https://github.com/frenck/spook/pull/2206"
+        },
+        {
+          "number": 2204,
+          "title": "Steady the recorder question tests on a busy machine",
+          "state": "closed",
+          "updated_at": "2026-11-28T20:34:05Z",
+          "url": "https://github.com/frenck/spook/pull/2204"
+        },
+        {
+          "number": 2202,
+          "title": "Make the Spook theme's warning and success buttons readable",
+          "state": "closed",
+          "updated_at": "2026-11-28T20:14:52Z",
+          "url": "https://github.com/frenck/spook/pull/2202"
+        },
+        {
+          "number": 2203,
+          "title": "[ImgBot] Optimize images",
+          "state": "open",
+          "updated_at": "2026-11-28T20:01:13Z",
+          "url": "https://github.com/frenck/spook/pull/2203"
+        },
+        {
+          "number": 2198,
+          "title": "Get the meetup sticker ready for StickerApp",
+          "state": "closed",
+          "updated_at": "2026-11-28T19:51:31Z",
+          "url": "https://github.com/frenck/spook/pull/2198"
+        },
+        {
+          "number": 2195,
+          "title": "Lay the ground for Spook's frontends",
+          "state": "closed",
+          "updated_at": "2026-11-28T19:42:00Z",
+          "url": "https://github.com/frenck/spook/pull/2195"
+        },
+        {
+          "number": 2199,
+          "title": "Add two high contrast themes: Spook and Home Assistant",
+          "state": "closed",
+          "updated_at": "2026-11-28T19:16:35Z",
+          "url": "https://github.com/frenck/spook/pull/2199"
+        },
+        {
+          "number": 2197,
+          "title": "Draw Spook as SVG, with moods, emoji and stickers",
+          "state": "closed",
+          "updated_at": "2026-11-28T16:27:35Z",
+          "url": "https://github.com/frenck/spook/pull/2197"
+        },
+        {
+          "number": 2196,
+          "title": "Give the Spook theme enough contrast to read",
+          "state": "closed",
+          "updated_at": "2026-11-28T16:15:07Z",
+          "url": "https://github.com/frenck/spook/pull/2196"
+        },
+        {
+          "number": 2194,
+          "title": "Put Spook in the theme picker, light and dark, without YAML",
+          "state": "closed",
+          "updated_at": "2026-11-28T12:51:43Z",
+          "url": "https://github.com/frenck/spook/pull/2194"
+        },
+        {
+          "number": 2193,
+          "title": "Keep nothing more with every reload of Spook",
+          "state": "closed",
+          "updated_at": "2026-11-28T11:17:26Z",
+          "url": "https://github.com/frenck/spook/pull/2193"
+        },
+        {
+          "number": 2190,
+          "title": "Add an automation.run action",
+          "state": "closed",
+          "updated_at": "2026-11-28T10:00:15Z",
+          "url": "https://github.com/frenck/spook/pull/2190"
+        },
+        {
+          "number": 2192,
+          "title": "Give Spook a place for websocket commands",
+          "state": "closed",
+          "updated_at": "2026-11-28T09:49:34Z",
+          "url": "https://github.com/frenck/spook/pull/2192"
+        },
+        {
+          "number": 2191,
+          "title": "Translations update from Hosted Weblate",
+          "state": "open",
+          "updated_at": "2026-11-28T09:02:47Z",
+          "url": "https://github.com/frenck/spook/pull/2191"
+        },
+        {
+          "number": 2189,
+          "title": "Put the tools for assistants behind two doors",
+          "state": "closed",
+          "updated_at": "2026-11-28T08:22:22Z",
+          "url": "https://github.com/frenck/spook/pull/2189"
+        },
+        {
+          "number": 2187,
+          "title": "Find the tools for assistants the way Spook finds its repairs",
+          "state": "closed",
+          "updated_at": "2026-11-28T07:48:04Z",
+          "url": "https://github.com/frenck/spook/pull/2187"
+        },
+        {
+          "number": 2188,
+          "title": "Stop blueprint automations gathering readings, and shrink the lexer cache",
+          "state": "closed",
+          "updated_at": "2026-11-28T07:38:58Z",
+          "url": "https://github.com/frenck/spook/pull/2188"
+        },
+        {
+          "number": 2186,
+          "title": "Do not ask a recorder that is migrating its database about energy",
+          "state": "closed",
+          "updated_at": "2026-11-28T07:12:06Z",
+          "url": "https://github.com/frenck/spook/pull/2186"
+        },
+        {
+          "number": 2185,
+          "title": "Keep an ignore on the repairs that report one thing",
+          "state": "closed",
+          "updated_at": "2026-11-28T06:54:02Z",
+          "url": "https://github.com/frenck/spook/pull/2185"
         },
         {
           "number": 2182,
           "title": "Give up on a recorder that does not answer, and ask it nothing more meanwhile",
-          "state": "open",
-          "updated_at": "2026-11-28T00:20:26Z",
+          "state": "closed",
+          "updated_at": "2026-11-28T06:14:43Z",
           "url": "https://github.com/frenck/spook/pull/2182"
-        },
-        {
-          "number": 2181,
-          "title": "Make reloading Spook a way out of a look that never ends",
-          "state": "closed",
-          "updated_at": "2026-11-27T22:44:08Z",
-          "url": "https://github.com/frenck/spook/pull/2181"
-        },
-        {
-          "number": 2180,
-          "title": "Put a held automation back when what was written about it cannot be read",
-          "state": "closed",
-          "updated_at": "2026-11-27T21:35:56Z",
-          "url": "https://github.com/frenck/spook/pull/2180"
-        },
-        {
-          "number": 2179,
-          "title": "Set up whatever is in Spook's own stores, and remove them with Spook",
-          "state": "closed",
-          "updated_at": "2026-11-27T20:59:11Z",
-          "url": "https://github.com/frenck/spook/pull/2179"
-        },
-        {
-          "number": 2028,
-          "title": "Stop re-reading unchanged configurations and dashboards every inspection round",
-          "state": "closed",
-          "updated_at": "2026-11-27T20:35:52Z",
-          "url": "https://github.com/frenck/spook/pull/2028"
-        },
-        {
-          "number": 2178,
-          "title": "Tell a repair that could not look from one that found nothing",
-          "state": "closed",
-          "updated_at": "2026-11-27T19:55:13Z",
-          "url": "https://github.com/frenck/spook/pull/2178"
-        },
-        {
-          "number": 2177,
-          "title": "Take down a repair that failed to set up, and drop what never did anything",
-          "state": "closed",
-          "updated_at": "2026-11-27T18:59:42Z",
-          "url": "https://github.com/frenck/spook/pull/2177"
-        },
-        {
-          "number": 2176,
-          "title": "Look once more after a look that failed",
-          "state": "closed",
-          "updated_at": "2026-11-27T18:16:58Z",
-          "url": "https://github.com/frenck/spook/pull/2176"
-        },
-        {
-          "number": 2175,
-          "title": "Keep the rest of Spook when one module fails to import",
-          "state": "closed",
-          "updated_at": "2026-11-27T17:22:49Z",
-          "url": "https://github.com/frenck/spook/pull/2175"
-        },
-        {
-          "number": 2173,
-          "title": "Only offer to remove what Home Assistant itself deleted",
-          "state": "closed",
-          "updated_at": "2026-11-27T16:36:45Z",
-          "url": "https://github.com/frenck/spook/pull/2173"
-        },
-        {
-          "number": 2171,
-          "title": "Know a scene an automation creates right after a reload",
-          "state": "closed",
-          "updated_at": "2026-11-27T14:46:05Z",
-          "url": "https://github.com/frenck/spook/pull/2171"
-        },
-        {
-          "number": 2172,
-          "title": "Let the tidiness repairs look once a reload is done",
-          "state": "closed",
-          "updated_at": "2026-11-27T14:44:50Z",
-          "url": "https://github.com/frenck/spook/pull/2172"
-        },
-        {
-          "number": 2169,
-          "title": "Hand the LLM fix tool's issue ID over the way older versions want it",
-          "state": "closed",
-          "updated_at": "2026-11-27T14:20:45Z",
-          "url": "https://github.com/frenck/spook/pull/2169"
-        },
-        {
-          "number": 2168,
-          "title": "Read the blueprint inputs under the name Home Assistant 2026.12 gives them",
-          "state": "closed",
-          "updated_at": "2026-11-27T14:20:26Z",
-          "url": "https://github.com/frenck/spook/pull/2168"
-        },
-        {
-          "number": 2167,
-          "title": "Make the tests pass on Home Assistant 2026.12",
-          "state": "closed",
-          "updated_at": "2026-11-27T14:09:05Z",
-          "url": "https://github.com/frenck/spook/pull/2167"
-        },
-        {
-          "number": 2170,
-          "title": "Stop reporting a state that a guard or a list names",
-          "state": "closed",
-          "updated_at": "2026-11-27T14:06:14Z",
-          "url": "https://github.com/frenck/spook/pull/2170"
-        },
-        {
-          "number": 2165,
-          "title": "Leave excluded lights alone when a light action takes all lights",
-          "state": "closed",
-          "updated_at": "2026-11-27T09:46:54Z",
-          "url": "https://github.com/frenck/spook/pull/2165"
-        },
-        {
-          "number": 2166,
-          "title": "Know the energy settings Home Assistant 2026.12 adds",
-          "state": "closed",
-          "updated_at": "2026-11-27T09:36:32Z",
-          "url": "https://github.com/frenck/spook/pull/2166"
-        },
-        {
-          "number": 2164,
-          "title": "Leave out the issues Home Assistant hides",
-          "state": "closed",
-          "updated_at": "2026-11-27T09:35:39Z",
-          "url": "https://github.com/frenck/spook/pull/2164"
-        },
-        {
-          "number": 2163,
-          "title": "Leave files in `www` alone that something running links to",
-          "state": "closed",
-          "updated_at": "2026-11-27T08:45:54Z",
-          "url": "https://github.com/frenck/spook/pull/2163"
         }
       ],
       "errors": []
     },
     {
       "repository": "blakeblackshear/frigate",
-      "commits": [
-        {
-          "sha": "58600ad642c26dbc7049bbc218f6c82d85e15afb",
-          "message": "Tweak agents to tell users to create discussion first (#25110)",
-          "date": "2026-11-27T15:38:13Z",
-          "url": "https://github.com/blakeblackshear/frigate/commit/58600ad642c26dbc7049bbc218f6c82d85e15afb"
-        }
-      ],
+      "commits": [],
       "releases": [],
       "pull_requests": [
-        {
-          "number": 25110,
-          "title": "Tweak agents to tell users to create discussion first",
-          "state": "closed",
-          "updated_at": "2026-11-27T15:47:05Z",
-          "url": "https://github.com/blakeblackshear/frigate/pull/25110"
-        },
         {
           "number": 25014,
           "title": "Translations update from Hosted Weblate",
           "state": "open",
-          "updated_at": "2026-11-27T15:41:53Z",
+          "updated_at": "2026-11-29T02:11:47Z",
           "url": "https://github.com/blakeblackshear/frigate/pull/25014"
-        },
-        {
-          "number": 24253,
-          "title": "0.19.0",
-          "state": "open",
-          "updated_at": "2026-11-27T15:38:15Z",
-          "url": "https://github.com/blakeblackshear/frigate/pull/24253"
-        },
-        {
-          "number": 25108,
-          "title": "Fisheye Dewarp (client side)",
-          "state": "open",
-          "updated_at": "2026-11-27T15:07:39Z",
-          "url": "https://github.com/blakeblackshear/frigate/pull/25108"
         },
         {
           "number": 25099,
           "title": "Miscellaneous fixes",
           "state": "open",
-          "updated_at": "2026-11-27T13:16:41Z",
+          "updated_at": "2026-11-29T00:32:31Z",
           "url": "https://github.com/blakeblackshear/frigate/pull/25099"
         },
         {
-          "number": 25106,
-          "title": "pinch to zoom",
+          "number": 24940,
+          "title": "Report ownership scan progress",
           "state": "closed",
-          "updated_at": "2026-11-27T12:37:35Z",
-          "url": "https://github.com/blakeblackshear/frigate/pull/25106"
-        }
-      ],
-      "errors": []
-    },
-    {
-      "repository": "leukipp/touchkio",
-      "commits": [],
-      "releases": [],
-      "pull_requests": [
-        {
-          "number": 288,
-          "title": "feat: mqtt sensor device and state classes",
-          "state": "open",
-          "updated_at": "2026-11-27T16:36:37Z",
-          "url": "https://github.com/leukipp/touchkio/pull/288"
+          "updated_at": "2026-11-28T23:51:47Z",
+          "url": "https://github.com/blakeblackshear/frigate/pull/24940"
         },
         {
-          "number": 287,
-          "title": "feat: mqtt availability topic with last will",
-          "state": "open",
-          "updated_at": "2026-11-27T16:36:23Z",
-          "url": "https://github.com/leukipp/touchkio/pull/287"
-        }
-      ],
-      "errors": []
-    },
-    {
-      "repository": "leacho73/panalume",
-      "commits": [
-        {
-          "sha": "80d91dee92408c8c0d1734d0eed9c458e1b1cf93",
-          "message": "Release 0.42.0 (#194)",
-          "date": "2026-11-27T09:41:45Z",
-          "url": "https://github.com/leacho73/panalume/commit/80d91dee92408c8c0d1734d0eed9c458e1b1cf93"
-        }
-      ],
-      "releases": [
-        {
-          "tag": "v0.42.0",
-          "name": "Panalume 0.42.0 (beta)",
-          "published_at": "2026-11-27T09:44:03Z",
-          "prerelease": true,
-          "url": "https://github.com/leacho73/panalume/releases/tag/v0.42.0"
-        }
-      ],
-      "pull_requests": [
-        {
-          "number": 172,
-          "title": "Chips card: a row of chips that centre and wrap, as buttons or sliders",
+          "number": 24564,
+          "title": "Fix for RPI hardware accelerated h264 decoding preset",
           "state": "closed",
-          "updated_at": "2026-11-27T09:47:20Z",
-          "url": "https://github.com/leacho73/panalume/pull/172"
+          "updated_at": "2026-11-28T13:36:01Z",
+          "url": "https://github.com/blakeblackshear/frigate/pull/24564"
         },
         {
-          "number": 159,
-          "title": "Daylight milestones card",
+          "number": 25081,
+          "title": "TLS renewal and healthcheck fixes",
           "state": "closed",
-          "updated_at": "2026-11-27T09:47:18Z",
-          "url": "https://github.com/leacho73/panalume/pull/159"
-        },
-        {
-          "number": 155,
-          "title": "Add Tibber prices card",
-          "state": "closed",
-          "updated_at": "2026-11-27T09:47:15Z",
-          "url": "https://github.com/leacho73/panalume/pull/155"
-        },
-        {
-          "number": 117,
-          "title": "Air quality card: the AQHI dial and what the band means",
-          "state": "closed",
-          "updated_at": "2026-11-27T09:47:13Z",
-          "url": "https://github.com/leacho73/panalume/pull/117"
-        },
-        {
-          "number": 116,
-          "title": "Weather alerts card: every alert in effect, grouped by severity",
-          "state": "closed",
-          "updated_at": "2026-11-27T09:47:12Z",
-          "url": "https://github.com/leacho73/panalume/pull/116"
-        },
-        {
-          "number": 194,
-          "title": "Release 0.42.0",
-          "state": "closed",
-          "updated_at": "2026-11-27T09:41:45Z",
-          "url": "https://github.com/leacho73/panalume/pull/194"
-        }
-      ],
-      "errors": []
-    },
-    {
-      "repository": "laberning/home_io_control",
-      "commits": [
-        {
-          "sha": "2235f5e5b72393354b5d4e699280a4d99818c82d",
-          "message": "docs(devices): towel dryer time left on a 60 s poll, three vertical awnings (#262, #263)",
-          "date": "2026-11-27T06:05:08Z",
-          "url": "https://github.com/laberning/home_io_control/commit/2235f5e5b72393354b5d4e699280a4d99818c82d"
-        }
-      ],
-      "releases": [],
-      "pull_requests": [
-        {
-          "number": 259,
-          "title": "feat(bridle): drive a radio co-processor over UART as one more radio",
-          "state": "open",
-          "updated_at": "2026-11-27T19:00:36Z",
-          "url": "https://github.com/laberning/home_io_control/pull/259"
-        }
-      ],
-      "errors": []
-    },
-    {
-      "repository": "Blueforcer/awtrix-ng",
-      "commits": [
-        {
-          "sha": "8137cee22bc133e7edc7fa6702be0d9349aa395b",
-          "message": "fix(tc002): the component manifest has the digest of the renamed voice pack",
-          "date": "2026-11-27T23:10:53Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/8137cee22bc133e7edc7fa6702be0d9349aa395b"
-        },
-        {
-          "sha": "34b65bc97f394f0f76a6e55af131f8ce4e886439",
-          "message": "docs(releases): the awtrix_mono build for MAX7219 modules",
-          "date": "2026-11-27T22:26:52Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/34b65bc97f394f0f76a6e55af131f8ce4e886439"
-        },
-        {
-          "sha": "1461823bcfcc5cf4048b6144c4dfe44398e03242",
-          "message": "docs(releases): download the installer again",
-          "date": "2026-11-27T21:24:46Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/1461823bcfcc5cf4048b6144c4dfe44398e03242"
-        },
-        {
-          "sha": "371d977645839dffb3a23358f60e975d650c0d34",
-          "message": "ci(release): the clocks of an entry follow its title in the release texts",
-          "date": "2026-11-27T21:24:46Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/371d977645839dffb3a23358f60e975d650c0d34"
-        },
-        {
-          "sha": "992ea682f2e010ed0150a6dbdc92eb220e81e1ed",
-          "message": "fix(render): a MAX7219 build is not offered the release image to update",
-          "date": "2026-11-27T21:24:46Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/992ea682f2e010ed0150a6dbdc92eb220e81e1ed"
-        },
-        {
-          "sha": "6ff60a67346173cc01d4efdd3a3cd973f8ec4cdd",
-          "message": "fix(tc002): the built-in English voice is called Lumi",
-          "date": "2026-11-27T21:12:15Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/6ff60a67346173cc01d4efdd3a3cd973f8ec4cdd"
-        },
-        {
-          "sha": "7614bbb2220ebdd2f8b44c8e89fa6bc0f522a52a",
-          "message": "ci(release): the GitHub release carries the release notes",
-          "date": "2026-11-27T21:05:44Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/7614bbb2220ebdd2f8b44c8e89fa6bc0f522a52a"
-        },
-        {
-          "sha": "a5c6d85a6db6b37bb8fc3b23806a0e412232c1a5",
-          "message": "feat(render): add an awtrix_mono build for MAX7219 LED module panels",
-          "date": "2026-11-27T21:03:24Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/a5c6d85a6db6b37bb8fc3b23806a0e412232c1a5"
-        },
-        {
-          "sha": "0f91b883702a1d231c700e0e500ecf3af8225c14",
-          "message": "build(tc002): the desktop installers are released in awtrix-ng-installer",
-          "date": "2026-11-27T20:40:15Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/0f91b883702a1d231c700e0e500ecf3af8225c14"
-        },
-        {
-          "sha": "ad327fbe2c0557c294adc5ec7ef0b899f82010c8",
-          "message": "docs(releases): the script host takes none of the clock's memory",
-          "date": "2026-11-27T20:31:08Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/ad327fbe2c0557c294adc5ec7ef0b899f82010c8"
-        },
-        {
-          "sha": "8c9f77ffa9255db1ae1db37c1f6bd3fe7d88fe9c",
-          "message": "ci(release): the Discord post lists the release highlights and waits for the script host packages",
-          "date": "2026-11-27T20:31:08Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/8c9f77ffa9255db1ae1db37c1f6bd3fe7d88fe9c"
-        },
-        {
-          "sha": "5d5e6ab7215564030d5c30f3a3ef3596a698b6fc",
-          "message": "release 1.3.0: notes and version",
-          "date": "2026-11-27T18:56:33Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/5d5e6ab7215564030d5c30f3a3ef3596a698b6fc"
-        },
-        {
-          "sha": "fe8fc4e0fe0ec5287168c76194639c462a124b58",
-          "message": "docs(script-host): set up on Windows, macOS, Linux, Home Assistant and Docker",
-          "date": "2026-11-27T18:56:33Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/fe8fc4e0fe0ec5287168c76194639c462a124b58"
-        },
-        {
-          "sha": "06b559031196b9ee4a3669f029b9197c214b6236",
-          "message": "feat(host): a program with a tray icon runs the script host on Windows and macOS",
-          "date": "2026-11-27T18:26:41Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/06b559031196b9ee4a3669f029b9197c214b6236"
-        },
-        {
-          "sha": "638606e7e7dc27e2665ed6794d45899f255171f2",
-          "message": "feat(host): the script host runs on Windows, macOS, Linux, Docker and Home Assistant",
-          "date": "2026-11-27T18:26:41Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/commit/638606e7e7dc27e2665ed6794d45899f255171f2"
-        }
-      ],
-      "releases": [
-        {
-          "tag": "v1.3.0",
-          "name": "v1.3.0",
-          "published_at": "2026-11-27T23:43:45Z",
-          "prerelease": false,
-          "url": "https://github.com/Blueforcer/awtrix-ng/releases/tag/v1.3.0"
-        }
-      ],
-      "pull_requests": [
-        {
-          "number": 139,
-          "title": "feat(render): add an awtrix_mono build for MAX7219 LED module panels",
-          "state": "closed",
-          "updated_at": "2026-11-27T23:44:50Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/pull/139"
-        },
-        {
-          "number": 136,
-          "title": "ci: bump the actions group across 1 directory with 9 updates",
-          "state": "open",
-          "updated_at": "2026-11-27T22:45:45Z",
-          "url": "https://github.com/Blueforcer/awtrix-ng/pull/136"
+          "updated_at": "2026-11-28T12:36:30Z",
+          "url": "https://github.com/blakeblackshear/frigate/pull/25081"
         }
       ],
       "errors": []
@@ -570,174 +485,118 @@
       "commits": [],
       "releases": [
         {
-          "tag": "v1.3.3b1-daily.20261127",
-          "name": "Daily Beta Build v1.3.3b1-daily.20261127",
-          "published_at": "2026-11-27T13:53:50Z",
+          "tag": "v1.3.3b1-daily.20261128",
+          "name": "Daily Beta Build v1.3.3b1-daily.20261128",
+          "published_at": "2026-11-28T15:48:48Z",
           "prerelease": true,
-          "url": "https://github.com/maziggy/bambuddy/releases/tag/v1.3.3b1-daily.20261127"
+          "url": "https://github.com/maziggy/bambuddy/releases/tag/v1.3.3b1-daily.20261128"
         }
       ],
       "pull_requests": [
         {
-          "number": 3776,
-          "title": "Projects: per-file printed, printing, queued and failed status (#3745)",
-          "state": "open",
-          "updated_at": "2026-11-27T23:12:31Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3776"
-        },
-        {
-          "number": 3757,
-          "title": "Inventory: clickable Quick Add row and Quantity when copying a spool (#3748)",
-          "state": "open",
-          "updated_at": "2026-11-27T22:01:23Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3757"
-        },
-        {
-          "number": 3775,
-          "title": "i18n(de): use formal \"Sie\" in strings with informal pronouns",
-          "state": "open",
-          "updated_at": "2026-11-27T21:55:22Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3775"
-        },
-        {
           "number": 3774,
           "title": "SpoolBuddy: a pending load assigns a held spool to the slot loaded next (#3756)",
           "state": "open",
-          "updated_at": "2026-11-27T19:47:17Z",
+          "updated_at": "2026-11-29T01:50:58Z",
           "url": "https://github.com/maziggy/bambuddy/pull/3774"
-        },
-        {
-          "number": 3773,
-          "title": "AMS: report a spool going into or out of a slot (#3756)",
-          "state": "open",
-          "updated_at": "2026-11-27T19:44:34Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3773"
         },
         {
           "number": 3772,
           "title": "Inventory: assign a spool to a slot through one service (#3756)",
           "state": "open",
-          "updated_at": "2026-11-27T19:05:39Z",
+          "updated_at": "2026-11-29T01:50:57Z",
           "url": "https://github.com/maziggy/bambuddy/pull/3772"
         },
         {
-          "number": 3752,
-          "title": "Spool catalog: Bambu PPA-CF and PPS-CF on the cardboard spool (#3727)",
-          "state": "closed",
-          "updated_at": "2026-11-27T18:57:07Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3752"
+          "number": 3779,
+          "title": "Inventory: a spool's nozzle temperature range is filled in from its slicer preset (#3769)",
+          "state": "open",
+          "updated_at": "2026-11-28T22:46:31Z",
+          "url": "https://github.com/maziggy/bambuddy/pull/3779"
         },
         {
-          "number": 3753,
-          "title": "Spool catalog: one Bambu Lab plastic spool row (#3727)",
-          "state": "closed",
-          "updated_at": "2026-11-27T18:57:06Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3753"
+          "number": 3791,
+          "title": "i18n(de): use formal \"Sie\" in informal imperatives",
+          "state": "open",
+          "updated_at": "2026-11-28T21:46:42Z",
+          "url": "https://github.com/maziggy/bambuddy/pull/3791"
         },
         {
-          "number": 3751,
-          "title": "Spool catalog: a manufacturer and a default spool per brand (#3727)",
+          "number": 3730,
+          "title": "SpoolBuddy daemon: send an NTAG's NDEF data with the scan (#3657)",
+          "state": "open",
+          "updated_at": "2026-11-28T20:12:19Z",
+          "url": "https://github.com/maziggy/bambuddy/pull/3730"
+        },
+        {
+          "number": 3785,
+          "title": "Archives: page controls at the top of the list (#3079)",
+          "state": "open",
+          "updated_at": "2026-11-28T17:25:28Z",
+          "url": "https://github.com/maziggy/bambuddy/pull/3785"
+        },
+        {
+          "number": 3784,
+          "title": "Inventory: focus the Assign Spool search box on mouse devices (#3093)",
+          "state": "open",
+          "updated_at": "2026-11-28T17:21:21Z",
+          "url": "https://github.com/maziggy/bambuddy/pull/3784"
+        },
+        {
+          "number": 3783,
+          "title": "Queue: show material type next to the filament colour (#3742)",
+          "state": "open",
+          "updated_at": "2026-11-28T17:21:19Z",
+          "url": "https://github.com/maziggy/bambuddy/pull/3783"
+        },
+        {
+          "number": 3776,
+          "title": "Projects: per-file printed, printing, queued and failed status (#3745)",
           "state": "closed",
-          "updated_at": "2026-11-27T18:57:06Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3751"
+          "updated_at": "2026-11-28T17:01:25Z",
+          "url": "https://github.com/maziggy/bambuddy/pull/3776"
+        },
+        {
+          "number": 3782,
+          "title": "Fix new AMS spools created as fully used when remain reports 0",
+          "state": "open",
+          "updated_at": "2026-11-28T16:48:25Z",
+          "url": "https://github.com/maziggy/bambuddy/pull/3782"
+        },
+        {
+          "number": 3775,
+          "title": "i18n(de): use formal \"Sie\" in strings with informal pronouns",
+          "state": "closed",
+          "updated_at": "2026-11-28T13:22:02Z",
+          "url": "https://github.com/maziggy/bambuddy/pull/3775"
+        },
+        {
+          "number": 3773,
+          "title": "AMS: report a spool going into or out of a slot (#3756)",
+          "state": "closed",
+          "updated_at": "2026-11-28T13:06:02Z",
+          "url": "https://github.com/maziggy/bambuddy/pull/3773"
+        },
+        {
+          "number": 3766,
+          "title": "Smart plugs: retire the previous MQTT client before reconnecting (#3747)",
+          "state": "closed",
+          "updated_at": "2026-11-28T12:54:08Z",
+          "url": "https://github.com/maziggy/bambuddy/pull/3766"
         },
         {
           "number": 3765,
           "title": "Notifications: printer, job and filament as separate fields, with a colour dot (#3641)",
           "state": "open",
-          "updated_at": "2026-11-27T18:55:41Z",
+          "updated_at": "2026-11-28T12:44:35Z",
           "url": "https://github.com/maziggy/bambuddy/pull/3765"
         },
         {
-          "number": 3549,
-          "title": "Inventory: the CSV export contains every spool field (#3324)",
+          "number": 3757,
+          "title": "Inventory: clickable Quick Add row and Quantity when copying a spool (#3748)",
           "state": "closed",
-          "updated_at": "2026-11-27T11:25:02Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3549"
-        },
-        {
-          "number": 3766,
-          "title": "Smart plugs: retire the previous MQTT client before reconnecting (#3747)",
-          "state": "open",
-          "updated_at": "2026-11-27T11:01:26Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3766"
-        },
-        {
-          "number": 3732,
-          "title": "Home Assistant MQTT discovery for the relay (#3724)",
-          "state": "closed",
-          "updated_at": "2026-11-27T10:58:49Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3732"
-        },
-        {
-          "number": 3750,
-          "title": "Spool form: catalog colours can be ordered by colour (#3633)",
-          "state": "closed",
-          "updated_at": "2026-11-27T08:39:12Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3750"
-        },
-        {
-          "number": 3749,
-          "title": "Notifications: a job held for filament names what is short instead of filament_short (#3642)",
-          "state": "open",
-          "updated_at": "2026-11-27T08:20:16Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3749"
-        },
-        {
-          "number": 3746,
-          "title": "i18n(de): polish common strings",
-          "state": "closed",
-          "updated_at": "2026-11-27T08:06:47Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3746"
-        },
-        {
-          "number": 3622,
-          "title": "Queue: a To do list of everything the queue waits on, grouped by printer (#3615)",
-          "state": "closed",
-          "updated_at": "2026-11-27T07:56:45Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3622"
-        },
-        {
-          "number": 3758,
-          "title": "Smart plugs: retire the old MQTT client before reconnecting (#3747)",
-          "state": "closed",
-          "updated_at": "2026-11-27T07:04:06Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3758"
-        },
-        {
-          "number": 3760,
-          "title": "Notifications: choose a Pushover sound (#1637)",
-          "state": "closed",
-          "updated_at": "2026-11-27T07:03:27Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3760"
-        },
-        {
-          "number": 3761,
-          "title": "Inventory: focus the Assign Spool search box on mouse devices (#3093)",
-          "state": "closed",
-          "updated_at": "2026-11-27T07:03:11Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3761"
-        },
-        {
-          "number": 3762,
-          "title": "Archives: page controls at the top of the list (#3079)",
-          "state": "closed",
-          "updated_at": "2026-11-27T07:02:58Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3762"
-        },
-        {
-          "number": 3759,
-          "title": "Queue: show material type next to the filament color (#3742)",
-          "state": "closed",
-          "updated_at": "2026-11-27T06:46:42Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3759"
-        },
-        {
-          "number": 3710,
-          "title": "Project timeline: one event per print run, not per archive",
-          "state": "open",
-          "updated_at": "2026-11-27T07:42:26Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3710"
+          "updated_at": "2026-11-28T12:17:55Z",
+          "url": "https://github.com/maziggy/bambuddy/pull/3757"
         }
       ],
       "errors": []
@@ -748,116 +607,46 @@
       "releases": [],
       "pull_requests": [
         {
-          "number": 14402,
-          "title": "Deduplicate repeated service error logs in Kubernetes providers",
-          "state": "open",
-          "updated_at": "2026-11-27T19:13:56Z",
-          "url": "https://github.com/traefik/traefik/pull/14402"
-        },
-        {
-          "number": 14381,
-          "title": "Add minHealthyServers option to health check",
-          "state": "open",
-          "updated_at": "2026-11-27T16:42:41Z",
-          "url": "https://github.com/traefik/traefik/pull/14381"
-        },
-        {
-          "number": 14400,
-          "title": "fix: do not duplicate middleware fields in logs",
-          "state": "closed",
-          "updated_at": "2026-11-27T16:40:55Z",
-          "url": "https://github.com/traefik/traefik/pull/14400"
-        },
-        {
-          "number": 14401,
-          "title": "Do not duplicate middleware fields in logs",
-          "state": "closed",
-          "updated_at": "2026-11-27T16:38:01Z",
-          "url": "https://github.com/traefik/traefik/pull/14401"
-        },
-        {
-          "number": 14399,
-          "title": "Fix crossProviderNamespaces default in documentation",
-          "state": "closed",
-          "updated_at": "2026-11-27T14:51:16Z",
-          "url": "https://github.com/traefik/traefik/pull/14399"
-        },
-        {
           "number": 14345,
           "title": "Keep the directives that follow a rewrite ... break",
           "state": "open",
-          "updated_at": "2026-11-27T14:31:09Z",
+          "updated_at": "2026-11-28T22:32:19Z",
           "url": "https://github.com/traefik/traefik/pull/14345"
-        },
-        {
-          "number": 13758,
-          "title": "Add server-side Encrypted Client Hello (ECH) support",
-          "state": "open",
-          "updated_at": "2026-11-27T14:30:14Z",
-          "url": "https://github.com/traefik/traefik/pull/13758"
-        },
-        {
-          "number": 14384,
-          "title": "Reject cross-provider references when crossProviderNamespaces is empty",
-          "state": "closed",
-          "updated_at": "2026-11-27T14:26:10Z",
-          "url": "https://github.com/traefik/traefik/pull/14384"
-        },
-        {
-          "number": 14398,
-          "title": "Prevent integer overflow in pagination",
-          "state": "open",
-          "updated_at": "2026-11-27T13:22:10Z",
-          "url": "https://github.com/traefik/traefik/pull/14398"
         },
         {
           "number": 14388,
           "title": "Make the ACME account key type configurable for new accounts",
           "state": "open",
-          "updated_at": "2026-11-27T12:47:11Z",
+          "updated_at": "2026-11-28T13:18:44Z",
           "url": "https://github.com/traefik/traefik/pull/14388"
         },
         {
           "number": 14387,
           "title": "Watch the file provider directory tree recursively",
           "state": "open",
-          "updated_at": "2026-11-27T12:38:45Z",
+          "updated_at": "2026-11-28T13:18:32Z",
           "url": "https://github.com/traefik/traefik/pull/14387"
         },
         {
-          "number": 14397,
-          "title": "Fix exact match for certificate domains with a trailing dot",
+          "number": 14405,
+          "title": "Fix cold-start request pile-up in leasttime load balancer",
           "state": "open",
-          "updated_at": "2026-11-27T12:13:26Z",
-          "url": "https://github.com/traefik/traefik/pull/14397"
+          "updated_at": "2026-11-28T07:59:28Z",
+          "url": "https://github.com/traefik/traefik/pull/14405"
         },
         {
-          "number": 14395,
-          "title": "Share default TLS options across Ingress NGINX hosts",
+          "number": 14403,
+          "title": "Fix entrypoint redirections with systemd socket activation",
           "state": "open",
-          "updated_at": "2026-11-27T11:54:42Z",
-          "url": "https://github.com/traefik/traefik/pull/14395"
+          "updated_at": "2026-11-28T07:56:38Z",
+          "url": "https://github.com/traefik/traefik/pull/14403"
         },
         {
-          "number": 14396,
-          "title": "Inherit the default TLS cipher policy for per-host options",
-          "state": "open",
-          "updated_at": "2026-11-27T11:43:16Z",
-          "url": "https://github.com/traefik/traefik/pull/14396"
-        },
-        {
-          "number": 14372,
-          "title": "Add support for proxy-redirect-from and proxy-redirect-to annotations",
-          "state": "open",
-          "updated_at": "2026-11-27T11:40:46Z",
-          "url": "https://github.com/traefik/traefik/pull/14372"
-        },
-        {
-          "number": 14379,
-          "title": "Add connections, bytes and duration metrics for TCP routers",
-          "state": "open",
-          "updated_at": "2026-11-27T10:38:54Z",
-          "url": "https://github.com/traefik/traefik/pull/14379"
+          "number": 14404,
+          "title": "Fix cold-start request pile-up in leasttime load balancer",
+          "state": "closed",
+          "updated_at": "2026-11-28T07:45:43Z",
+          "url": "https://github.com/traefik/traefik/pull/14404"
         }
       ],
       "errors": []
@@ -868,25 +657,60 @@
       "releases": [],
       "pull_requests": [
         {
+          "number": 2054,
+          "title": "fix(vod): ignore provider TMDB and IMDb ids too long for the column",
+          "state": "open",
+          "updated_at": "2026-11-29T04:30:36Z",
+          "url": "https://github.com/Dispatcharr/Dispatcharr/pull/2054"
+        },
+        {
+          "number": 2053,
+          "title": "fix(redis): skip keys the Redis user may not delete at startup",
+          "state": "open",
+          "updated_at": "2026-11-29T02:09:06Z",
+          "url": "https://github.com/Dispatcharr/Dispatcharr/pull/2053"
+        },
+        {
+          "number": 2052,
+          "title": "fix(proxy): accept a stream preview worker id where a channel UUID was assumed",
+          "state": "open",
+          "updated_at": "2026-11-29T00:35:57Z",
+          "url": "https://github.com/Dispatcharr/Dispatcharr/pull/2052"
+        },
+        {
+          "number": 2051,
+          "title": "fix(epg): leave season 0 and episode 0 blank in XMLTV episode numbers",
+          "state": "open",
+          "updated_at": "2026-11-28T20:28:33Z",
+          "url": "https://github.com/Dispatcharr/Dispatcharr/pull/2051"
+        },
+        {
+          "number": 1901,
+          "title": "feat(m3u): add global default proxy with per-account and EPG overrides",
+          "state": "closed",
+          "updated_at": "2026-11-28T19:45:03Z",
+          "url": "https://github.com/Dispatcharr/Dispatcharr/pull/1901"
+        },
+        {
+          "number": 2047,
+          "title": "feat(channels): allow ordering live Xtream categories",
+          "state": "open",
+          "updated_at": "2026-11-28T19:44:57Z",
+          "url": "https://github.com/Dispatcharr/Dispatcharr/pull/2047"
+        },
+        {
+          "number": 2049,
+          "title": "fix(proxy): keep the HLS segmenter running when a window entry has al…",
+          "state": "open",
+          "updated_at": "2026-11-28T19:44:55Z",
+          "url": "https://github.com/Dispatcharr/Dispatcharr/pull/2049"
+        },
+        {
           "number": 2045,
           "title": "fix(epg): write Schedules Direct dates in XMLTV form",
           "state": "open",
-          "updated_at": "2026-11-27T23:19:15Z",
+          "updated_at": "2026-11-28T13:19:05Z",
           "url": "https://github.com/Dispatcharr/Dispatcharr/pull/2045"
-        },
-        {
-          "number": 2042,
-          "title": "fix(vod): treat placeholder TMDB ID 999999 as missing",
-          "state": "open",
-          "updated_at": "2026-11-27T20:54:40Z",
-          "url": "https://github.com/Dispatcharr/Dispatcharr/pull/2042"
-        },
-        {
-          "number": 2043,
-          "title": "fix(live-proxy): recover from flaky Stalker providers without replay or cut channels",
-          "state": "closed",
-          "updated_at": "2026-11-27T14:21:49Z",
-          "url": "https://github.com/Dispatcharr/Dispatcharr/pull/2043"
         }
       ],
       "errors": []
@@ -895,656 +719,392 @@
       "repository": "getarcaneapp/arcane",
       "commits": [
         {
-          "sha": "3f05d86dad9664a82d1756685e1f2b60e9f33126",
-          "message": "refactor: remove unused ExtractRegistryHost and reuse retention days (#5118)",
-          "date": "2026-11-28T05:47:14Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/3f05d86dad9664a82d1756685e1f2b60e9f33126"
+          "sha": "750d34c7f119c36a315a5a347bf19edf1dc2918d",
+          "message": "perf: speed up slow e2e tests (#5151)",
+          "date": "2026-11-29T05:54:57Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/750d34c7f119c36a315a5a347bf19edf1dc2918d"
         },
         {
-          "sha": "e4b9bec76b7b1811a7375a1c7c6f5b30c38757f8",
-          "message": "fix(s3): pass OPENDAL_ENABLE_VIRTUAL_HOST_STYLE to Rustic (#5108)",
-          "date": "2026-11-28T05:41:32Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/e4b9bec76b7b1811a7375a1c7c6f5b30c38757f8"
+          "sha": "d311e23fedfad533786df55a416749bbe8929266",
+          "message": "refactor: move compose diagnostics helper into test utils (#5149)",
+          "date": "2026-11-29T03:39:09Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/d311e23fedfad533786df55a416749bbe8929266"
         },
         {
-          "sha": "643192d5da767b104858133819a015d6c6bc92f9",
-          "message": "fix: respect pull policy when redeploying projects (#5116)",
-          "date": "2026-11-28T05:17:05Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/643192d5da767b104858133819a015d6c6bc92f9"
+          "sha": "e779992eee01ed63c6e646c6885fe3a6f9d8ebc7",
+          "message": "fix(backup): apply SELinux label=disable fallback to system recovery helper (#5145)",
+          "date": "2026-11-29T03:34:38Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/e779992eee01ed63c6e646c6885fe3a6f9d8ebc7"
         },
         {
-          "sha": "edb75287a68aafa4d36c79784da9765039111d2e",
-          "message": "perf(frontend): mount table rows in frame budget to cut click lag (#5113)",
-          "date": "2026-11-28T03:46:09Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/edb75287a68aafa4d36c79784da9765039111d2e"
+          "sha": "dfc4ef1788fbf4ec355abe7591c187976c2765c7",
+          "message": "refactor(frontend): consolidate shared editors and byte formatting (#5148)",
+          "date": "2026-11-29T03:17:39Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/dfc4ef1788fbf4ec355abe7591c187976c2765c7"
         },
         {
-          "sha": "b84bab7b48a31ae50380739c11d153d1c9163315",
-          "message": "fix: redeploy GitOps projects after pushing local compose edits (#5110)",
-          "date": "2026-11-28T02:23:15Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/b84bab7b48a31ae50380739c11d153d1c9163315"
+          "sha": "a1108136251dae8285e773f9be80222bf74dbf0d",
+          "message": "perf: dedupe compose file and env reads in project details (#5144)",
+          "date": "2026-11-29T02:14:18Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/a1108136251dae8285e773f9be80222bf74dbf0d"
         },
         {
-          "sha": "d33975eb020b12a7579bde4cfc726aa9a7cdccd3",
-          "message": "fix: answer 404 or 405 for unmapped proxied routes, not 403 (#5109)",
-          "date": "2026-11-28T01:58:01Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/d33975eb020b12a7579bde4cfc726aa9a7cdccd3"
+          "sha": "4ebb520b02720431ad0ca666c541884edb1cd9eb",
+          "message": "refactor: remove unused failure messages from project operations (#5143)",
+          "date": "2026-11-29T02:07:22Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/4ebb520b02720431ad0ca666c541884edb1cd9eb"
         },
         {
-          "sha": "771ae168d3d5e6115064835ec63870934e5a68ed",
-          "message": "perf(frontend): open backups pages without waiting for backup history (#5061)",
-          "date": "2026-11-28T01:30:57Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/771ae168d3d5e6115064835ec63870934e5a68ed"
+          "sha": "1ce2f3bc67079ed0c226937749c708fe6ee371b6",
+          "message": "fix: stop websocket fallback on agent registration rejection (#5142)",
+          "date": "2026-11-29T01:55:55Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/1ce2f3bc67079ed0c226937749c708fe6ee371b6"
         },
         {
-          "sha": "ff38ec434ae23526887c4e676431bb3790fd013a",
-          "message": "test(e2e): back up and restore volumes, projects, and the system with exact file checks (#5092)",
-          "date": "2026-11-28T01:10:01Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/ff38ec434ae23526887c4e676431bb3790fd013a"
+          "sha": "822b60c3f8bf1c6491f5c20139f13daa367cc8b8",
+          "message": "refactor: embed manager URL in agent enrollment tokens (#5131)",
+          "date": "2026-11-29T01:16:33Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/822b60c3f8bf1c6491f5c20139f13daa367cc8b8"
         },
         {
-          "sha": "c4b4fae61d720f7c5be065cfd139698684395012",
-          "message": "fix(frontend): defer table row mounting to cut navigation lag (#5105)",
-          "date": "2026-11-28T00:30:00Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/c4b4fae61d720f7c5be065cfd139698684395012"
+          "sha": "bd94996f62559269fb653f6b390a88bf5caf94d6",
+          "message": "fix(frontend): don't let a deleted new file hide a later edit (#5137)",
+          "date": "2026-11-29T01:15:17Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/bd94996f62559269fb653f6b390a88bf5caf94d6"
         },
         {
-          "sha": "b1fb20980bd837b4be7f65603230fdaa020faf1b",
-          "message": "fix: sign OIDC state and require a nonce on callback (#5104)",
-          "date": "2026-11-27T23:29:25Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/b1fb20980bd837b4be7f65603230fdaa020faf1b"
+          "sha": "761f26aefb8ba8f5cdede591813c12320d5f09ae",
+          "message": "refactor: remove dead agent tunnel protocol fields (#5140)",
+          "date": "2026-11-29T01:10:32Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/761f26aefb8ba8f5cdede591813c12320d5f09ae"
         },
         {
-          "sha": "db45976220e4346be57f11caae5aa8671cc9f6d4",
-          "message": "fix: prune old image patch history during event cleanup (#5099)",
-          "date": "2026-11-27T23:29:25Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/db45976220e4346be57f11caae5aa8671cc9f6d4"
+          "sha": "5381819e989eeedf035e83afaa0952a164c6f859",
+          "message": "refactor: build project metadata env once per request (#5141)",
+          "date": "2026-11-29T01:08:35Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/5381819e989eeedf035e83afaa0952a164c6f859"
         },
         {
-          "sha": "1781329c80462627fa20827a7cd222d1df81b98c",
-          "message": "refactor: remove dead auth, environment, and OIDC code (#5103)",
-          "date": "2026-11-27T23:14:09Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/1781329c80462627fa20827a7cd222d1df81b98c"
+          "sha": "4a6dd460045475dba1be7d4c51e65a2d1a9c4fd8",
+          "message": "fix: refuse to remove projects root when destroying a project (#5133)",
+          "date": "2026-11-29T00:48:56Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/4a6dd460045475dba1be7d4c51e65a2d1a9c4fd8"
         },
         {
-          "sha": "a80ab3dd7da12d7a7bf154da0135e8a5d1d4a529",
-          "message": "refactor(cli): remove unused client and endpoint helpers (#5102)",
-          "date": "2026-11-27T23:13:52Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/a80ab3dd7da12d7a7bf154da0135e8a5d1d4a529"
+          "sha": "feb10c487ff4eaa52e117142406a4aee55739bf7",
+          "message": "fix(frontend): allow deleting binary files in workspaces (#5125)",
+          "date": "2026-11-28T23:14:39Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/feb10c487ff4eaa52e117142406a4aee55739bf7"
         },
         {
-          "sha": "cb2721d25c3aecee5ad1617bba0287095cc2841d",
-          "message": "fix(frontend): make the markdown preview toggle match editor controls (#5079)",
-          "date": "2026-11-27T22:44:47Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/cb2721d25c3aecee5ad1617bba0287095cc2841d"
+          "sha": "e0a0d5cc93e3e13fd6cadf4b56331a60fc8990f8",
+          "message": "fix: reject project paths outside configured roots (#5135)",
+          "date": "2026-11-28T23:09:40Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/e0a0d5cc93e3e13fd6cadf4b56331a60fc8990f8"
         },
         {
-          "sha": "8e29ca0d2809373052c4c83f0a67fe97dbfefa77",
-          "message": "refactor: remove unused scheduler Reschedule methods (#5101)",
-          "date": "2026-11-27T22:43:28Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/8e29ca0d2809373052c4c83f0a67fe97dbfefa77"
+          "sha": "fb6b2936e4fc9a44f86d01faa0c519bd5da816a0",
+          "message": "fix: keep first agent disconnect reason and record lost connections (#5130)",
+          "date": "2026-11-28T23:07:54Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/fb6b2936e4fc9a44f86d01faa0c519bd5da816a0"
         },
         {
-          "sha": "a01d1c91828a98ed6b42aa0c953a17b573b0ad16",
-          "message": "fix: delete project image updates when destroying a project (#5098)",
-          "date": "2026-11-27T22:43:01Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/a01d1c91828a98ed6b42aa0c953a17b573b0ad16"
+          "sha": "a0e93060a23ec04c11ad216ee4b6722e11ac0300",
+          "message": "fix: finish project rollback when request is cancelled (#5132)",
+          "date": "2026-11-28T23:06:09Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/a0e93060a23ec04c11ad216ee4b6722e11ac0300"
         },
         {
-          "sha": "a001d4669c1c1c82e878d33046192986134facac",
-          "message": "fix: allow dot-prefixed file names in git path validation (#5100)",
-          "date": "2026-11-27T22:41:18Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/a001d4669c1c1c82e878d33046192986134facac"
+          "sha": "cb708dda86c8257728e1cdd64148fb68b79a06c0",
+          "message": "fix: show agents that fail requests as not responding (#5126)",
+          "date": "2026-11-28T22:36:48Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/cb708dda86c8257728e1cdd64148fb68b79a06c0"
         },
         {
-          "sha": "813bf0b40dd71300e1e10e19ae03b4d4f768e585",
-          "message": "fix: skip auto-heal restarts for containers being updated (#5095)",
-          "date": "2026-11-27T22:30:11Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/813bf0b40dd71300e1e10e19ae03b4d4f768e585"
+          "sha": "3bdc41cf0d4a0fe3c8b3d47f1df993a2ca77dcaf",
+          "message": "fix: run global project backups on remote environments (#5106)",
+          "date": "2026-11-28T22:26:43Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/3bdc41cf0d4a0fe3c8b3d47f1df993a2ca77dcaf"
         },
         {
-          "sha": "badb607852064ba875a0e9d4e2ea45b6330f5793",
-          "message": "fix: reject git repository URLs with embedded passwords (#5090)",
-          "date": "2026-11-27T22:23:26Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/badb607852064ba875a0e9d4e2ea45b6330f5793"
+          "sha": "e5e5276d493f06fd3641a8c292e72f38760eceb6",
+          "message": "docs: have agents read the contributing guidelines (#5117)",
+          "date": "2026-11-28T21:45:44Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/e5e5276d493f06fd3641a8c292e72f38760eceb6"
         },
         {
-          "sha": "279130706a77e14b385b7723166615565a3eb5a7",
-          "message": "fix: reschedule cleanup jobs when their intervals change (#5094)",
-          "date": "2026-11-27T22:20:15Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/279130706a77e14b385b7723166615565a3eb5a7"
+          "sha": "cd6a3f497c8c4648faa6a05dfff018f9efcf4f5c",
+          "message": "fix: close websockets when their session is revoked (#5120)",
+          "date": "2026-11-28T06:18:11Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/cd6a3f497c8c4648faa6a05dfff018f9efcf4f5c"
         },
         {
-          "sha": "98c9e5e69a5b8d5b7b6c85d89a6a940531d0b644",
-          "message": "fix: rate limit password change and reauth endpoints (#5093)",
-          "date": "2026-11-27T22:19:53Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/98c9e5e69a5b8d5b7b6c85d89a6a940531d0b644"
-        },
-        {
-          "sha": "85bf1aa816d6cbaaef6926b7cfd1313ff55722b5",
-          "message": "fix: enforce upload size limit on legacy multipart uploads (#5088)",
-          "date": "2026-11-27T21:54:36Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/85bf1aa816d6cbaaef6926b7cfd1313ff55722b5"
-        },
-        {
-          "sha": "4049d38b8dffe2f87c0cfdd54852c591872a064c",
-          "message": "fix: compare cached agent tokens in constant time (#5089)",
-          "date": "2026-11-27T21:45:43Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/4049d38b8dffe2f87c0cfdd54852c591872a064c"
-        },
-        {
-          "sha": "c349ac80b8b960727b172232c04fb2e62f7e16a5",
-          "message": "fix: time out env restore after cancelled validation (#5087)",
-          "date": "2026-11-27T21:41:56Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/c349ac80b8b960727b172232c04fb2e62f7e16a5"
-        },
-        {
-          "sha": "03f46e352ce793dd47672f6ccd955a6dc2b59f9a",
-          "message": "fix(backups): bump Rustic to v0.12.0 for its prune data-loss fix (#5077)",
-          "date": "2026-11-27T21:31:18Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/03f46e352ce793dd47672f6ccd955a6dc2b59f9a"
-        },
-        {
-          "sha": "697d2cae3b6b0c0267de8aa36be6433afda74d00",
-          "message": "fix: keep Rustic secrets out of container environment (#5085)",
-          "date": "2026-11-27T21:27:50Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/697d2cae3b6b0c0267de8aa36be6433afda74d00"
-        },
-        {
-          "sha": "352ff3e02807f57473d3263e6cd6ad32f72b281c",
-          "message": "fix: validate cron schedules the way the scheduler parses them (#5086)",
-          "date": "2026-11-27T21:23:03Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/352ff3e02807f57473d3263e6cd6ad32f72b281c"
-        },
-        {
-          "sha": "efe49de6ba9bf1ddaec599974e863e782233eef0",
-          "message": "fix: limit unauthenticated agent tunnel register message size (#5084)",
-          "date": "2026-11-27T20:56:27Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/efe49de6ba9bf1ddaec599974e863e782233eef0"
-        },
-        {
-          "sha": "d4eae9bf112a2954a3f5f4426a3f71455f3c60c6",
-          "message": "fix: block self password changes through user update endpoint (#5083)",
-          "date": "2026-11-27T20:35:36Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/d4eae9bf112a2954a3f5f4426a3f71455f3c60c6"
-        },
-        {
-          "sha": "a656f264e0a3d7dd69a79e1bb5c7c758e1423188",
-          "message": "fix: try every matching registry credential when pulling images (#5080)",
-          "date": "2026-11-27T20:32:26Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/a656f264e0a3d7dd69a79e1bb5c7c758e1423188"
-        },
-        {
-          "sha": "4010a20d5c0b0a7db4bc057a3feaba364056e437",
-          "message": "chore: remove outdated override",
-          "date": "2026-11-27T18:45:53Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/4010a20d5c0b0a7db4bc057a3feaba364056e437"
-        },
-        {
-          "sha": "873557f91e984f2c769d5fa2a87e91b800fc04c1",
-          "message": "chore: bump deps",
-          "date": "2026-11-27T18:41:12Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/873557f91e984f2c769d5fa2a87e91b800fc04c1"
-        },
-        {
-          "sha": "e3b74fbaeefc6b20ed5937e2b578764466c0da8c",
-          "message": "fix: resolve ECR registry credentials for the image update check (#5053)",
-          "date": "2026-11-27T18:30:00Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/e3b74fbaeefc6b20ed5937e2b578764466c0da8c"
-        },
-        {
-          "sha": "9d8870de374202d9b094dd26ce829bc729858dbb",
-          "message": "fix: let global project backup schedules exclude volumes (#5057)",
-          "date": "2026-11-27T17:38:04Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/9d8870de374202d9b094dd26ce829bc729858dbb"
-        },
-        {
-          "sha": "99987bb779a2681f7c4e85e8e6c679cfd620203b",
-          "message": "fix: serve agent health check over unix socket (#5072)",
-          "date": "2026-11-27T17:36:33Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/99987bb779a2681f7c4e85e8e6c679cfd620203b"
-        },
-        {
-          "sha": "948d45b6f04ad463f657d0f80077984a2c664380",
-          "message": "fix(webhook): record local activity tracking and align project update permissions (#5049)",
-          "date": "2026-11-27T17:12:39Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/948d45b6f04ad463f657d0f80077984a2c664380"
-        },
-        {
-          "sha": "c348676c7b3434387e8603dcdb390339cf68d517",
-          "message": "fix: Answer an invalid proxy action with 400 instead of 403 (#5050)",
-          "date": "2026-11-27T17:10:00Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/c348676c7b3434387e8603dcdb390339cf68d517"
-        },
-        {
-          "sha": "5e29eeb9219dbad0de44115434c71b0a33863e4c",
-          "message": "fix: exclude buildx volumes from volume backup schedules (#5063)",
-          "date": "2026-11-27T17:02:48Z",
-          "url": "https://github.com/getarcaneapp/arcane/commit/5e29eeb9219dbad0de44115434c71b0a33863e4c"
+          "sha": "f0580aa70e950911f5e41c66b165c5ef5544c62a",
+          "message": "fix: rate limit OIDC device code and token endpoints (#5119)",
+          "date": "2026-11-28T06:11:05Z",
+          "url": "https://github.com/getarcaneapp/arcane/commit/f0580aa70e950911f5e41c66b165c5ef5544c62a"
         }
       ],
       "releases": [],
       "pull_requests": [
         {
-          "number": 5119,
-          "title": "fix: rate limit OIDC device code and token endpoints",
+          "number": 5151,
+          "title": "perf: speed up slow e2e tests",
+          "state": "closed",
+          "updated_at": "2026-11-29T05:55:00Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5151"
+        },
+        {
+          "number": 5147,
+          "title": "fix(volumes): cache volume sizes and measure them in the background",
           "state": "open",
-          "updated_at": "2026-11-28T05:59:56Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5119"
+          "updated_at": "2026-11-29T05:49:58Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5147"
         },
         {
-          "number": 5120,
-          "title": "fix: close websockets when their session is revoked",
-          "state": "open",
-          "updated_at": "2026-11-28T05:55:39Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5120"
-        },
-        {
-          "number": 5118,
-          "title": "refactor: remove unused ExtractRegistryHost and reuse retention days",
+          "number": 5149,
+          "title": "refactor: move compose diagnostics helper into test utils",
           "state": "closed",
-          "updated_at": "2026-11-28T05:47:18Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5118"
+          "updated_at": "2026-11-29T03:39:14Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5149"
         },
         {
-          "number": 5108,
-          "title": "fix(s3): pass OPENDAL_ENABLE_VIRTUAL_HOST_STYLE to Rustic",
+          "number": 5145,
+          "title": "fix(backup): apply SELinux label=disable fallback to system recovery helper",
           "state": "closed",
-          "updated_at": "2026-11-28T05:41:34Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5108"
+          "updated_at": "2026-11-29T03:34:39Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5145"
         },
         {
-          "number": 5117,
-          "title": "docs: have agents read the contributing guidelines",
-          "state": "open",
-          "updated_at": "2026-11-28T05:36:37Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5117"
-        },
-        {
-          "number": 5112,
-          "title": "feat(backups): verify a recovery key against every backup repository",
-          "state": "open",
-          "updated_at": "2026-11-28T05:28:40Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5112"
-        },
-        {
-          "number": 5116,
-          "title": "fix: respect pull policy when redeploying projects",
+          "number": 5148,
+          "title": "refactor(frontend): consolidate shared editors and byte formatting",
           "state": "closed",
-          "updated_at": "2026-11-28T05:17:09Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5116"
+          "updated_at": "2026-11-29T03:17:43Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5148"
         },
         {
-          "number": 5113,
-          "title": "perf(frontend): mount table rows in frame budget to cut click lag",
+          "number": 5125,
+          "title": "fix(frontend): allow deleting binary files in workspaces",
           "state": "closed",
-          "updated_at": "2026-11-28T03:46:13Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5113"
+          "updated_at": "2026-11-29T02:36:20Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5125"
         },
         {
-          "number": 4759,
-          "title": "fix: record container names in container events",
+          "number": 5144,
+          "title": "perf: dedupe compose file and env reads in project details",
           "state": "closed",
-          "updated_at": "2026-11-28T03:31:52Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/4759"
+          "updated_at": "2026-11-29T02:14:21Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5144"
         },
         {
-          "number": 5106,
-          "title": "fix: run global project backups on remote environments",
-          "state": "open",
-          "updated_at": "2026-11-28T03:27:27Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5106"
-        },
-        {
-          "number": 5029,
-          "title": "feat(rbac): add resource-level permissions and edge forwarding",
+          "number": 5143,
+          "title": "refactor: remove unused failure messages from project operations",
           "state": "closed",
-          "updated_at": "2026-11-28T03:02:01Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5029"
+          "updated_at": "2026-11-29T02:07:26Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5143"
         },
         {
-          "number": 5110,
-          "title": "fix: redeploy GitOps projects after pushing local compose edits",
+          "number": 5142,
+          "title": "fix: stop websocket fallback on agent registration rejection",
           "state": "closed",
-          "updated_at": "2026-11-28T02:23:20Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5110"
+          "updated_at": "2026-11-29T01:55:58Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5142"
         },
         {
-          "number": 5065,
-          "title": "feat(backups): show backup storage statistics on the backups page",
-          "state": "open",
-          "updated_at": "2026-11-28T02:00:09Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5065"
-        },
-        {
-          "number": 5109,
-          "title": "fix: answer 404 or 405 for unmapped proxied routes, not 403",
+          "number": 5137,
+          "title": "fix(frontend): don't let a deleted new file hide a later edit",
           "state": "closed",
-          "updated_at": "2026-11-28T01:58:05Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5109"
+          "updated_at": "2026-11-29T01:52:50Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5137"
         },
         {
-          "number": 5061,
-          "title": "perf(frontend): open backups pages without waiting for backup history",
+          "number": 5131,
+          "title": "refactor: embed manager URL in agent enrollment tokens",
           "state": "closed",
-          "updated_at": "2026-11-28T01:30:59Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5061"
+          "updated_at": "2026-11-29T01:16:38Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5131"
         },
         {
-          "number": 5092,
-          "title": "test(e2e): back up and restore volumes, projects, and the system with exact file checks",
+          "number": 5140,
+          "title": "refactor: remove dead agent tunnel protocol fields",
           "state": "closed",
-          "updated_at": "2026-11-28T01:10:03Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5092"
+          "updated_at": "2026-11-29T01:10:36Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5140"
         },
         {
-          "number": 5105,
-          "title": "fix(frontend): defer table row mounting to cut navigation lag",
+          "number": 5141,
+          "title": "refactor: build project metadata env once per request",
           "state": "closed",
-          "updated_at": "2026-11-28T00:30:03Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5105"
+          "updated_at": "2026-11-29T01:08:39Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5141"
         },
         {
-          "number": 5042,
-          "title": "perf: cache disk usage and skip redundant compose tag reconciliation",
+          "number": 5133,
+          "title": "fix: refuse to remove projects root when destroying a project",
           "state": "closed",
-          "updated_at": "2026-11-28T00:16:23Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5042"
-        },
-        {
-          "number": 4861,
-          "title": "feat: add external secret sources for variables",
-          "state": "open",
-          "updated_at": "2026-11-27T23:29:51Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/4861"
-        },
-        {
-          "number": 4494,
-          "title": "feat: run helper containers on Windows agents (backup, file browser, rename, scan)",
-          "state": "open",
-          "updated_at": "2026-11-27T23:29:51Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/4494"
+          "updated_at": "2026-11-29T00:49:00Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5133"
         },
         {
           "number": 4481,
           "title": "feat: run the agent on Windows, including self-upgrade",
           "state": "open",
-          "updated_at": "2026-11-27T23:29:51Z",
+          "updated_at": "2026-11-28T23:44:39Z",
           "url": "https://github.com/getarcaneapp/arcane/pull/4481"
         },
         {
-          "number": 5104,
-          "title": "fix: sign OIDC state and require a nonce on callback",
+          "number": 5136,
+          "title": "fix(frontend): keep staged uploads when renaming before save",
           "state": "closed",
-          "updated_at": "2026-11-27T23:27:45Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5104"
+          "updated_at": "2026-11-28T23:36:12Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5136"
         },
         {
-          "number": 5099,
-          "title": "feat: prune old image patch history during event cleanup",
+          "number": 5135,
+          "title": "fix: reject project paths outside configured roots",
           "state": "closed",
-          "updated_at": "2026-11-27T23:21:21Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5099"
+          "updated_at": "2026-11-28T23:09:43Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5135"
         },
         {
-          "number": 5103,
-          "title": "refactor: remove dead auth, environment, and OIDC code",
+          "number": 5130,
+          "title": "fix: keep first agent disconnect reason and record lost connections",
           "state": "closed",
-          "updated_at": "2026-11-27T23:14:12Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5103"
+          "updated_at": "2026-11-28T23:07:58Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5130"
         },
         {
-          "number": 5102,
-          "title": "refactor(cli): remove unused client and endpoint helpers",
+          "number": 5132,
+          "title": "fix: finish project rollback when request is cancelled",
           "state": "closed",
-          "updated_at": "2026-11-27T23:13:55Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5102"
+          "updated_at": "2026-11-28T23:06:13Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5132"
         },
         {
-          "number": 5079,
-          "title": "fix(frontend): make the markdown preview toggle match editor controls",
+          "number": 5126,
+          "title": "fix: show agents that fail requests as not responding",
           "state": "closed",
-          "updated_at": "2026-11-27T22:44:48Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5079"
+          "updated_at": "2026-11-28T22:38:53Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5126"
         },
         {
-          "number": 5101,
-          "title": "refactor: remove unused scheduler Reschedule methods",
+          "number": 5106,
+          "title": "fix: run global project backups on remote environments",
           "state": "closed",
-          "updated_at": "2026-11-27T22:43:32Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5101"
+          "updated_at": "2026-11-28T22:26:47Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5106"
         },
         {
-          "number": 5098,
-          "title": "fix: delete project image updates when destroying a project",
+          "number": 5117,
+          "title": "docs: have agents read the contributing guidelines",
           "state": "closed",
-          "updated_at": "2026-11-27T22:43:04Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5098"
+          "updated_at": "2026-11-28T21:45:46Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5117"
         },
         {
-          "number": 5100,
-          "title": "fix: allow dot-prefixed file names in git path validation",
-          "state": "closed",
-          "updated_at": "2026-11-27T22:41:22Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5100"
+          "number": 5121,
+          "title": "docs: add agent skills plugin marketplace",
+          "state": "open",
+          "updated_at": "2026-11-28T21:45:23Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5121"
         },
         {
-          "number": 5095,
-          "title": "fix: skip auto-heal restarts for containers being updated",
-          "state": "closed",
-          "updated_at": "2026-11-27T22:30:14Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5095"
+          "number": 5122,
+          "title": "feat(images): show affected stacks and containers",
+          "state": "open",
+          "updated_at": "2026-11-28T21:43:22Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5122"
         },
         {
-          "number": 5090,
-          "title": "fix: reject git repository URLs with embedded passwords",
+          "number": 4814,
+          "title": "fix: return 400 for unknown updater scope types",
           "state": "closed",
-          "updated_at": "2026-11-27T22:23:30Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5090"
+          "updated_at": "2026-11-28T21:28:28Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/4814"
         },
         {
-          "number": 5094,
-          "title": "fix: reschedule cleanup jobs when their intervals change",
+          "number": 5042,
+          "title": "perf: cache disk usage and skip redundant compose tag reconciliation",
           "state": "closed",
-          "updated_at": "2026-11-27T22:20:19Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5094"
+          "updated_at": "2026-11-28T15:37:40Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5042"
         },
         {
-          "number": 5093,
-          "title": "fix: rate limit password change and reauth endpoints",
+          "number": 4834,
+          "title": "fix: tolerate already-removed images during prune",
           "state": "closed",
-          "updated_at": "2026-11-27T22:19:56Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5093"
+          "updated_at": "2026-11-28T13:21:06Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/4834"
         },
         {
-          "number": 5077,
-          "title": "fix(backups): bump Rustic to v0.12.0 for its prune data-loss fix",
+          "number": 4835,
+          "title": "fix: fall back to KEV mirror when CISA feed fails",
           "state": "closed",
-          "updated_at": "2026-11-27T22:13:45Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5077"
+          "updated_at": "2026-11-28T12:46:48Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/4835"
         },
         {
-          "number": 5088,
-          "title": "fix: enforce upload size limit on legacy multipart uploads",
+          "number": 4896,
+          "title": "refactor: migrate Playwright E2E tests to vite-plus test runner",
           "state": "closed",
-          "updated_at": "2026-11-27T21:54:40Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5088"
+          "updated_at": "2026-11-28T12:40:42Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/4896"
         },
         {
-          "number": 5089,
-          "title": "fix: compare cached agent tokens in constant time",
-          "state": "closed",
-          "updated_at": "2026-11-27T21:45:47Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5089"
+          "number": 5112,
+          "title": "feat(backups): verify a recovery key against every backup repository",
+          "state": "open",
+          "updated_at": "2026-11-28T12:20:57Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5112"
         },
         {
-          "number": 5087,
-          "title": "fix: time out env restore after cancelled validation",
+          "number": 4993,
+          "title": "feat: let the manager run without its own Docker (ARCANE_LOCAL_DOCKER_ENABLED)",
           "state": "closed",
-          "updated_at": "2026-11-27T21:42:00Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5087"
+          "updated_at": "2026-11-28T11:17:30Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/4993"
         },
         {
-          "number": 5085,
-          "title": "fix: keep Rustic secrets out of container environment",
+          "number": 4958,
+          "title": "fix: keep code editor text selection usable on touch devices",
           "state": "closed",
-          "updated_at": "2026-11-27T21:27:54Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5085"
+          "updated_at": "2026-11-28T11:15:49Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/4958"
         },
         {
-          "number": 5086,
-          "title": "fix: validate cron schedules the way the scheduler parses them",
+          "number": 4976,
+          "title": "fix(frontend): disambiguate duplicate PIDs in process table rows",
           "state": "closed",
-          "updated_at": "2026-11-27T21:23:06Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5086"
+          "updated_at": "2026-11-28T11:14:39Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/4976"
         },
         {
-          "number": 5084,
-          "title": "fix: limit unauthenticated agent tunnel register message size",
+          "number": 4798,
+          "title": "fix: re-enable goreleaser announce step on release",
           "state": "closed",
-          "updated_at": "2026-11-27T20:56:30Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5084"
+          "updated_at": "2026-11-28T07:31:58Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/4798"
         },
         {
-          "number": 5083,
-          "title": "fix: block self password changes through user update endpoint",
+          "number": 4873,
+          "title": "fix: skip update checks for Podman localhost images",
           "state": "closed",
-          "updated_at": "2026-11-27T20:35:40Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5083"
+          "updated_at": "2026-11-28T07:10:15Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/4873"
         },
         {
-          "number": 5080,
-          "title": "fix: try every matching registry credential when pulling images",
+          "number": 5120,
+          "title": "fix: close websockets when their session is revoked",
           "state": "closed",
-          "updated_at": "2026-11-27T20:32:29Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5080"
+          "updated_at": "2026-11-28T06:18:14Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5120"
         },
         {
-          "number": 5074,
-          "title": "chore: merge upstream v3.2.0 (18 commits) into fork",
+          "number": 5119,
+          "title": "fix: rate limit OIDC device code and token endpoints",
           "state": "closed",
-          "updated_at": "2026-11-27T19:31:07Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5074"
-        },
-        {
-          "number": 5053,
-          "title": "fix: resolve ECR registry credentials for the image update check",
-          "state": "closed",
-          "updated_at": "2026-11-27T18:30:01Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5053"
-        },
-        {
-          "number": 5057,
-          "title": "fix: let global project backup schedules exclude volumes",
-          "state": "closed",
-          "updated_at": "2026-11-27T17:38:06Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5057"
-        },
-        {
-          "number": 5072,
-          "title": "fix: serve agent health check over unix socket",
-          "state": "closed",
-          "updated_at": "2026-11-27T17:36:36Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5072"
-        },
-        {
-          "number": 5049,
-          "title": "fix(webhook): record local activity tracking and align project update permissions",
-          "state": "closed",
-          "updated_at": "2026-11-27T17:12:41Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5049"
-        },
-        {
-          "number": 5050,
-          "title": "fix: Answer an invalid proxy action with 400 instead of 403",
-          "state": "closed",
-          "updated_at": "2026-11-27T17:10:02Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5050"
-        },
-        {
-          "number": 5063,
-          "title": "fix: exclude buildx volumes from volume backup schedules",
-          "state": "closed",
-          "updated_at": "2026-11-27T17:02:50Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5063"
-        },
-        {
-          "number": 4827,
-          "title": "fix(api): compress JSON API responses with gzip",
-          "state": "closed",
-          "updated_at": "2026-11-27T12:46:38Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/4827"
-        },
-        {
-          "number": 4858,
-          "title": "feat: create missing external resources during project transfer",
-          "state": "closed",
-          "updated_at": "2026-11-27T11:10:33Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/4858"
-        },
-        {
-          "number": 3596,
-          "title": "fix: localize category cards",
-          "state": "closed",
-          "updated_at": "2026-11-27T09:44:47Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/3596"
-        },
-        {
-          "number": 4813,
-          "title": "fix: return 400 for API key grants on unknown environments",
-          "state": "closed",
-          "updated_at": "2026-11-27T07:16:43Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/4813"
-        },
-        {
-          "number": 4757,
-          "title": "docs(api): describe S3 destination request fields",
-          "state": "closed",
-          "updated_at": "2026-11-27T06:19:09Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/4757"
-        }
-      ],
-      "errors": []
-    },
-    {
-      "repository": "HA-Pulse/home-assistant-global-health-score",
-      "commits": [],
-      "releases": [],
-      "pull_requests": [
-        {
-          "number": 248,
-          "title": "feat: state_class measurement on the score sensor for long-term statistics",
-          "state": "closed",
-          "updated_at": "2026-11-27T22:36:52Z",
-          "url": "https://github.com/HA-Pulse/home-assistant-global-health-score/pull/248"
-        },
-        {
-          "number": 224,
-          "title": "feat: add a Japanese translation",
-          "state": "closed",
-          "updated_at": "2026-11-27T22:36:51Z",
-          "url": "https://github.com/HA-Pulse/home-assistant-global-health-score/pull/224"
-        },
-        {
-          "number": 250,
-          "title": "docs: clearer child device wording and documentation audit before v2.5.0",
-          "state": "closed",
-          "updated_at": "2026-11-27T16:47:24Z",
-          "url": "https://github.com/HA-Pulse/home-assistant-global-health-score/pull/250"
-        },
-        {
-          "number": 249,
-          "title": "feat: Backup Health from Home Assistant's built-in backup integration (#218)",
-          "state": "closed",
-          "updated_at": "2026-11-27T14:12:59Z",
-          "url": "https://github.com/HA-Pulse/home-assistant-global-health-score/pull/249"
-        },
-        {
-          "number": 247,
-          "title": "fix: own repairs never stop the update; separate state per HAGHS entry (#217)",
-          "state": "closed",
-          "updated_at": "2026-11-27T08:25:10Z",
-          "url": "https://github.com/HA-Pulse/home-assistant-global-health-score/pull/247"
+          "updated_at": "2026-11-28T06:11:10Z",
+          "url": "https://github.com/getarcaneapp/arcane/pull/5119"
         }
       ],
       "errors": []
@@ -1553,155 +1113,112 @@
       "repository": "agittins/bermuda",
       "commits": [
         {
-          "sha": "c5a1f6dfbb5dfe47b8fab685d09c6ad9776bb058",
-          "message": "dump_devices: require an admin when the call carries a user (#842)",
-          "date": "2026-11-28T05:49:33Z",
-          "url": "https://github.com/agittins/bermuda/commit/c5a1f6dfbb5dfe47b8fab685d09c6ad9776bb058"
+          "sha": "e770155e4d73b5697c317b8c2f87a5305c584c94",
+          "message": "fix: floor_level was never set, and a deleted area kept its area_id (#880)",
+          "date": "2026-11-28T10:34:11Z",
+          "url": "https://github.com/agittins/bermuda/commit/e770155e4d73b5697c317b8c2f87a5305c584c94"
         },
         {
-          "sha": "f599e350afc52dfccb1c333184f76cd128faf513",
-          "message": "fix: prune iBeacons nobody tracks once they go stale (#867)",
-          "date": "2026-11-27T18:14:11Z",
-          "url": "https://github.com/agittins/bermuda/commit/f599e350afc52dfccb1c333184f76cd128faf513"
+          "sha": "e13472bf77d406b7821ff6d0748266697ccdc1ee",
+          "message": "fix: prevent device pruning quota IndexError (#848)",
+          "date": "2026-11-28T10:29:16Z",
+          "url": "https://github.com/agittins/bermuda/commit/e13472bf77d406b7821ff6d0748266697ccdc1ee"
         },
         {
-          "sha": "fb1ead9a73b467e6ef78b4c1fdae1cb7b210dbb4",
-          "message": "fix: skip iBeacon adverts too short to carry uuid, major and minor (#866)",
-          "date": "2026-11-27T16:44:20Z",
-          "url": "https://github.com/agittins/bermuda/commit/fb1ead9a73b467e6ef78b4c1fdae1cb7b210dbb4"
+          "sha": "563bdb13f4320a3aa4024aab1fb682e25ecbcead",
+          "message": "fix: stop tracking a device when it is removed from the registry (#868)",
+          "date": "2026-11-28T08:22:10Z",
+          "url": "https://github.com/agittins/bermuda/commit/563bdb13f4320a3aa4024aab1fb682e25ecbcead"
         },
         {
-          "sha": "0ea351909c0bc3f62c8c99f0d47f86304969159f",
-          "message": "fix: bypass the sensor cache right after a ref_power change (#865)",
-          "date": "2026-11-27T16:28:00Z",
-          "url": "https://github.com/agittins/bermuda/commit/0ea351909c0bc3f62c8c99f0d47f86304969159f"
+          "sha": "55d155f3b590123f51f4b4f4797d4cc9bf34f99b",
+          "message": "fix: re-read a scanner's area when it changes, without a reload (#857)",
+          "date": "2026-11-28T08:16:36Z",
+          "url": "https://github.com/agittins/bermuda/commit/55d155f3b590123f51f4b4f4797d4cc9bf34f99b"
         },
         {
-          "sha": "8bc1afd2960a32a4149599b5e9467ee7b24d9aeb",
-          "message": "Calculate each shared advert once per update cycle (metadevice smoothing window was halved) (#902)",
-          "date": "2026-11-27T16:19:47Z",
-          "url": "https://github.com/agittins/bermuda/commit/8bc1afd2960a32a4149599b5e9467ee7b24d9aeb"
+          "sha": "0bc2e98657af2135fea5b15ed0adab57bb768f9a",
+          "message": "fix: make advert away test independent of host uptime (#906)",
+          "date": "2026-11-28T08:08:59Z",
+          "url": "https://github.com/agittins/bermuda/commit/0bc2e98657af2135fea5b15ed0adab57bb768f9a"
         },
         {
-          "sha": "311babcaac5ed05fd345645ff123a0def06d31a6",
-          "message": "Complete French translation for the current config and options schema (#874)",
-          "date": "2026-11-27T14:52:30Z",
-          "url": "https://github.com/agittins/bermuda/commit/311babcaac5ed05fd345645ff123a0def06d31a6"
+          "sha": "a8abc317e673c0dc69ae084ecc2cafd9572d725e",
+          "message": "fix: sort scanners in calibration and status lists, fixes #758 (#836)",
+          "date": "2026-11-28T07:30:11Z",
+          "url": "https://github.com/agittins/bermuda/commit/a8abc317e673c0dc69ae084ecc2cafd9572d725e"
         },
         {
-          "sha": "e74ece389f727fdcad5d18feadcf421e468475ef",
-          "message": "chore(deps): bump release-drafter/release-drafter from 7.10.0 to 7.11.0 in the all-dependencies group across 1 directory (#899)",
-          "date": "2026-11-27T10:43:59Z",
-          "url": "https://github.com/agittins/bermuda/commit/e74ece389f727fdcad5d18feadcf421e468475ef"
+          "sha": "44fbf9aa142f356a9289e43b478cf797d8268b38",
+          "message": "fix: prevent stale scanner details on advert by using read-through properties (#879)",
+          "date": "2026-11-28T06:54:48Z",
+          "url": "https://github.com/agittins/bermuda/commit/44fbf9aa142f356a9289e43b478cf797d8268b38"
         }
       ],
       "releases": [],
       "pull_requests": [
         {
-          "number": 879,
-          "title": "fix: an advert reads its scanner's name and area through, not from a copy",
-          "state": "open",
-          "updated_at": "2026-11-28T05:56:21Z",
-          "url": "https://github.com/agittins/bermuda/pull/879"
-        },
-        {
-          "number": 842,
-          "title": "dump_devices: require an admin when the call carries a user",
+          "number": 880,
+          "title": "fix: floor_level was never set, and a deleted area kept its area_id",
           "state": "closed",
-          "updated_at": "2026-11-28T05:49:34Z",
-          "url": "https://github.com/agittins/bermuda/pull/842"
+          "updated_at": "2026-11-28T11:36:07Z",
+          "url": "https://github.com/agittins/bermuda/pull/880"
         },
         {
-          "number": 836,
-          "title": "fix: sort scanners in calibration and status lists, fixes #758",
+          "number": 869,
+          "title": "fix: fewer recorder rows (distance deadband; Floor without area attributes)",
           "state": "open",
-          "updated_at": "2026-11-28T05:29:40Z",
-          "url": "https://github.com/agittins/bermuda/pull/836"
+          "updated_at": "2026-11-28T10:40:36Z",
+          "url": "https://github.com/agittins/bermuda/pull/869"
+        },
+        {
+          "number": 847,
+          "title": "Fix deprecated device registry lookup for scanners",
+          "state": "closed",
+          "updated_at": "2026-11-28T10:33:18Z",
+          "url": "https://github.com/agittins/bermuda/pull/847"
+        },
+        {
+          "number": 848,
+          "title": "fix: prevent device pruning quota IndexError",
+          "state": "closed",
+          "updated_at": "2026-11-28T10:29:17Z",
+          "url": "https://github.com/agittins/bermuda/pull/848"
         },
         {
           "number": 868,
           "title": "fix: stop tracking a device when it is removed from the registry",
-          "state": "open",
-          "updated_at": "2026-11-27T18:23:32Z",
+          "state": "closed",
+          "updated_at": "2026-11-28T08:22:11Z",
           "url": "https://github.com/agittins/bermuda/pull/868"
         },
         {
-          "number": 867,
-          "title": "fix: prune iBeacons nobody tracks once they go stale",
+          "number": 857,
+          "title": "fix: re-read a scanner's area when it changes, without a reload",
           "state": "closed",
-          "updated_at": "2026-11-27T18:14:12Z",
-          "url": "https://github.com/agittins/bermuda/pull/867"
+          "updated_at": "2026-11-28T08:16:37Z",
+          "url": "https://github.com/agittins/bermuda/pull/857"
         },
         {
-          "number": 866,
-          "title": "fix: skip iBeacon adverts too short to carry uuid, major and minor",
+          "number": 906,
+          "title": "fix: make advert away test independent of host uptime",
           "state": "closed",
-          "updated_at": "2026-11-27T16:44:20Z",
-          "url": "https://github.com/agittins/bermuda/pull/866"
+          "updated_at": "2026-11-28T08:09:02Z",
+          "url": "https://github.com/agittins/bermuda/pull/906"
         },
         {
-          "number": 865,
-          "title": "fix: bypass the sensor cache right after a ref_power change",
+          "number": 836,
+          "title": "fix: sort scanners in calibration and status lists, fixes #758",
           "state": "closed",
-          "updated_at": "2026-11-27T16:28:00Z",
-          "url": "https://github.com/agittins/bermuda/pull/865"
+          "updated_at": "2026-11-28T07:30:12Z",
+          "url": "https://github.com/agittins/bermuda/pull/836"
         },
         {
-          "number": 902,
-          "title": "Calculate each shared advert once per update cycle (metadevice smoothing window was halved)",
+          "number": 879,
+          "title": "fix: an advert reads its scanner's name and area through, not from a copy",
           "state": "closed",
-          "updated_at": "2026-11-27T16:19:48Z",
-          "url": "https://github.com/agittins/bermuda/pull/902"
-        },
-        {
-          "number": 874,
-          "title": "Complete French translation for the current config and options schema",
-          "state": "closed",
-          "updated_at": "2026-11-27T14:52:31Z",
-          "url": "https://github.com/agittins/bermuda/pull/874"
-        },
-        {
-          "number": 860,
-          "title": "fix: match a scanner to its own registry entry, not a MAC neighbour's",
-          "state": "open",
-          "updated_at": "2026-11-27T10:47:59Z",
-          "url": "https://github.com/agittins/bermuda/pull/860"
-        },
-        {
-          "number": 899,
-          "title": "chore(deps): bump release-drafter/release-drafter from 7.10.0 to 7.11.0 in the all-dependencies group across 1 directory",
-          "state": "closed",
-          "updated_at": "2026-11-27T10:44:01Z",
-          "url": "https://github.com/agittins/bermuda/pull/899"
-        },
-        {
-          "number": 834,
-          "title": "feat: public advert-snapshot API so integrations can read per-scanner data without enabling entities",
-          "state": "open",
-          "updated_at": "2026-11-27T10:31:58Z",
-          "url": "https://github.com/agittins/bermuda/pull/834"
-        },
-        {
-          "number": 897,
-          "title": "chore(deps): bump the all-dependencies group across 1 directory with 2 updates",
-          "state": "open",
-          "updated_at": "2026-11-27T06:33:20Z",
-          "url": "https://github.com/agittins/bermuda/pull/897"
-        }
-      ],
-      "errors": []
-    },
-    {
-      "repository": "dirkhh/adsb-feeder-image",
-      "commits": [],
-      "releases": [],
-      "pull_requests": [
-        {
-          "number": 464,
-          "title": "aggregators: add Open Waters (AIS)",
-          "state": "open",
-          "updated_at": "2026-11-27T14:50:13Z",
-          "url": "https://github.com/dirkhh/adsb-feeder-image/pull/464"
+          "updated_at": "2026-11-28T06:54:48Z",
+          "url": "https://github.com/agittins/bermuda/pull/879"
         }
       ],
       "errors": []
@@ -1710,40 +1227,337 @@
       "repository": "merbanan/rtl_433",
       "commits": [
         {
-          "sha": "324b9c9702b37162f9855b35714a4fd74dc65a6f",
-          "message": "minor: Fix sticky paren check",
-          "date": "2026-11-27T20:20:31Z",
-          "url": "https://github.com/merbanan/rtl_433/commit/324b9c9702b37162f9855b35714a4fd74dc65a6f"
+          "sha": "d77b9e6a761112a8d33e65536b99d168d2ad869b",
+          "message": "docs: Discourage battery_mV in favor of battery_V",
+          "date": "2026-11-28T20:32:38Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/d77b9e6a761112a8d33e65536b99d168d2ad869b"
         },
         {
-          "sha": "3a37f677e0b68c82c21d4718040c716d1334faf7",
-          "message": "Add sample rate to the Tuned to log line (#3827)",
-          "date": "2026-11-27T20:15:30Z",
-          "url": "https://github.com/merbanan/rtl_433/commit/3a37f677e0b68c82c21d4718040c716d1334faf7"
+          "sha": "d1bc8df56d8af5db24f7ae941f5e3a4f661f6d0e",
+          "message": "Fix Acurite-Rain repeat validation",
+          "date": "2026-11-28T19:10:58Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/d1bc8df56d8af5db24f7ae941f5e3a4f661f6d0e"
+        },
+        {
+          "sha": "d889ac4a661a67c8ad0d6659398873b2ebf72166",
+          "message": "Fix TFA-303151 decoding when the sensor sends 7 repeats (#3830)",
+          "date": "2026-11-28T18:42:52Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/d889ac4a661a67c8ad0d6659398873b2ebf72166"
+        },
+        {
+          "sha": "2d526935c8d176d97133a48b83b454bfdde8c051",
+          "message": "Add support for Baylan UM-1 water meter (#3805)",
+          "date": "2026-11-28T16:54:50Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/2d526935c8d176d97133a48b83b454bfdde8c051"
+        },
+        {
+          "sha": "5e7c6e8fed4d8b3326e528cfc26c5fd7972bb2a5",
+          "message": "Add Govee-H5830 model to Govee-H5059",
+          "date": "2026-11-28T16:44:14Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/5e7c6e8fed4d8b3326e528cfc26c5fd7972bb2a5"
+        },
+        {
+          "sha": "aecc4b00bbaaef51015c58969f1c0e386c499275",
+          "message": "Add battery_ok, battery_pct and Power On event to Govee-H5059",
+          "date": "2026-11-28T16:44:14Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/aecc4b00bbaaef51015c58969f1c0e386c499275"
+        },
+        {
+          "sha": "4666b43264cc970932657ae7c6a8515ad15077ce",
+          "message": "Fix Fineoffset-WS90 pressure and decode the extension and remaining fields (#3719)",
+          "date": "2026-11-28T16:26:00Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/4666b43264cc970932657ae7c6a8515ad15077ce"
+        },
+        {
+          "sha": "71d3c3b3c22d061d262d099fce109abc649932a8",
+          "message": "Add moisture_raw and ec_range fields to Fineoffset-WH52 (#3710)",
+          "date": "2026-11-28T16:19:52Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/71d3c3b3c22d061d262d099fce109abc649932a8"
+        },
+        {
+          "sha": "69a4845538dab52261149d569f0bc61f6a37cd31",
+          "message": "Add Flowis type 2 monthly consumption decoding (#3785)",
+          "date": "2026-11-28T15:36:38Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/69a4845538dab52261149d569f0bc61f6a37cd31"
+        },
+        {
+          "sha": "ce73cccd2faca13e55e46c59c93e82dc8b5ebbe5",
+          "message": "examples: Fix SCMplus and IDM consumption discovery in rtl_433_mqtt_hass.py (#3706)",
+          "date": "2026-11-28T15:19:27Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/ce73cccd2faca13e55e46c59c93e82dc8b5ebbe5"
+        },
+        {
+          "sha": "654c8910950aa379030d47480facaca67ed36aea",
+          "message": "Add conf for Vornado Strata fan remotes (#3787)",
+          "date": "2026-11-28T15:05:02Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/654c8910950aa379030d47480facaca67ed36aea"
+        },
+        {
+          "sha": "6cad06f9d0534ad29b2a875372bfd4fb67a36fe0",
+          "message": "Add conf for FAAC SLH rolling code gate remotes (#3815)",
+          "date": "2026-11-28T14:47:41Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/6cad06f9d0534ad29b2a875372bfd4fb67a36fe0"
+        },
+        {
+          "sha": "fd7ae1fec5ea426551917d18aae9c1bdad92bba1",
+          "message": "Add conf for Nero Sketch and Nero Radio blind remotes (#3818)",
+          "date": "2026-11-28T14:47:32Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/fd7ae1fec5ea426551917d18aae9c1bdad92bba1"
+        },
+        {
+          "sha": "c4f5397aefd4b2f544a778d2f8f7b907cbbd99ce",
+          "message": "Add conf for Gate TX gate remotes (#3819)",
+          "date": "2026-11-28T14:47:22Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/c4f5397aefd4b2f544a778d2f8f7b907cbbd99ce"
+        },
+        {
+          "sha": "3fcc355bad2dcec41eb3c07e699826fe5bc80ff9",
+          "message": "Add conf for Doitrand gate remotes (#3820)",
+          "date": "2026-11-28T14:47:12Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/3fcc355bad2dcec41eb3c07e699826fe5bc80ff9"
+        },
+        {
+          "sha": "d1f58a925d6090b5e229166b3cb9ec4b14196a41",
+          "message": "Add conf for Hay21 remotes (#3821)",
+          "date": "2026-11-28T14:47:02Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/d1f58a925d6090b5e229166b3cb9ec4b14196a41"
+        },
+        {
+          "sha": "1062dad946d682f591f0d445f1713e1a1d68bdde",
+          "message": "Add conf for Nord ICE gate remotes (#3822)",
+          "date": "2026-11-28T14:46:51Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/1062dad946d682f591f0d445f1713e1a1d68bdde"
+        },
+        {
+          "sha": "dbc8654c6258771a439aa4b89c45ef4393ab087a",
+          "message": "Add conf for 37 bit treadmill remotes (#3823)",
+          "date": "2026-11-28T14:39:31Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/dbc8654c6258771a439aa4b89c45ef4393ab087a"
+        },
+        {
+          "sha": "f205d185088cf6f0cf0eff813c6abee0d21be267",
+          "message": "docs: Add Renault-0435R LF activation flag note (#3824)",
+          "date": "2026-11-28T14:27:14Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/f205d185088cf6f0cf0eff813c6abee0d21be267"
+        },
+        {
+          "sha": "3e88d6254f65a59b3c0fd6278ec94016d54fb461",
+          "message": "Improve EezTire-E618 TPMS false positive rejection",
+          "date": "2026-11-28T14:04:33Z",
+          "url": "https://github.com/merbanan/rtl_433/commit/3e88d6254f65a59b3c0fd6278ec94016d54fb461"
         }
       ],
       "releases": [],
       "pull_requests": [
         {
-          "number": 3827,
-          "title": "Add sample rate to the Tuned to log line",
-          "state": "closed",
-          "updated_at": "2026-11-27T20:15:31Z",
-          "url": "https://github.com/merbanan/rtl_433/pull/3827"
-        },
-        {
-          "number": 3825,
-          "title": "Add a sample rate per hop frequency",
-          "state": "closed",
-          "updated_at": "2026-11-27T18:34:11Z",
-          "url": "https://github.com/merbanan/rtl_433/pull/3825"
-        },
-        {
-          "number": 3826,
-          "title": "Add an ESP-IDF build with an input for RTL-SDR dongles on the ESP32-P4 USB host",
+          "number": 3834,
+          "title": "govee_h5059: use DATA_COND for model strings to fix symbolizer check",
           "state": "open",
-          "updated_at": "2026-11-27T16:50:56Z",
-          "url": "https://github.com/merbanan/rtl_433/pull/3826"
+          "updated_at": "2026-11-29T03:45:32Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3834"
+        },
+        {
+          "number": 3833,
+          "title": "vauno_en8822c: reject out-of-range temperature and humidity values",
+          "state": "open",
+          "updated_at": "2026-11-29T03:04:11Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3833"
+        },
+        {
+          "number": 3832,
+          "title": "infactory: validate BCD humidity and reject out-of-range values",
+          "state": "open",
+          "updated_at": "2026-11-29T02:41:08Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3832"
+        },
+        {
+          "number": 3810,
+          "title": "Add support for ThermoMaven WTP meat thermometer probes",
+          "state": "open",
+          "updated_at": "2026-11-28T23:09:10Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3810"
+        },
+        {
+          "number": 3802,
+          "title": "Add Baldr HCS706 pool thermometer decoder",
+          "state": "open",
+          "updated_at": "2026-11-28T20:59:48Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3802"
+        },
+        {
+          "number": 3613,
+          "title": "docs: standardize battery voltage field on battery_V, deprecate batte…",
+          "state": "closed",
+          "updated_at": "2026-11-28T20:33:32Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3613"
+        },
+        {
+          "number": 3743,
+          "title": "Add extended Proflame2 frame support and decoder regression tests",
+          "state": "open",
+          "updated_at": "2026-11-28T20:28:34Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3743"
+        },
+        {
+          "number": 3723,
+          "title": "Fix Acurite 896 rain gauge repeat validation",
+          "state": "closed",
+          "updated_at": "2026-11-28T19:11:44Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3723"
+        },
+        {
+          "number": 3830,
+          "title": "Fix TFA 30.3151 FSK decoding when the sensor sends 7 repeats",
+          "state": "closed",
+          "updated_at": "2026-11-28T18:42:53Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3830"
+        },
+        {
+          "number": 3646,
+          "title": "Add Ecowitt LDS01 Laser Distance Sensor decoder",
+          "state": "open",
+          "updated_at": "2026-11-28T17:55:21Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3646"
+        },
+        {
+          "number": 3828,
+          "title": "Change Elero decoder to read addressed commands and motor replies",
+          "state": "open",
+          "updated_at": "2026-11-28T17:02:17Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3828"
+        },
+        {
+          "number": 3493,
+          "title": "Add support for Govee H5059 Water Leak Detector",
+          "state": "closed",
+          "updated_at": "2026-11-28T17:01:09Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3493"
+        },
+        {
+          "number": 3805,
+          "title": "Add support for Baylan UM-1 water meter",
+          "state": "closed",
+          "updated_at": "2026-11-28T16:54:51Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3805"
+        },
+        {
+          "number": 3772,
+          "title": "Add battery_ok, battery_pct, Power On event and product (H5059/H5830) to Govee-H5059",
+          "state": "closed",
+          "updated_at": "2026-11-28T16:47:14Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3772"
+        },
+        {
+          "number": 3719,
+          "title": "Fix Fineoffset-WS90 pressure and decode the extension and remaining fields",
+          "state": "closed",
+          "updated_at": "2026-11-28T16:26:01Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3719"
+        },
+        {
+          "number": 3710,
+          "title": "Change [Fineoffset-WH52] Add moisture_raw and ec_range fields",
+          "state": "closed",
+          "updated_at": "2026-11-28T16:19:53Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3710"
+        },
+        {
+          "number": 3829,
+          "title": "Fix PCM slicer bit period estimate from a distorted preamble",
+          "state": "open",
+          "updated_at": "2026-11-28T16:12:01Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3829"
+        },
+        {
+          "number": 3785,
+          "title": "Add Flowis type 2 monthly consumption decoding",
+          "state": "closed",
+          "updated_at": "2026-11-28T15:36:38Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3785"
+        },
+        {
+          "number": 3706,
+          "title": "examples: Fix SCMplus and IDM consumption discovery in rtl_433_mqtt_hass.py",
+          "state": "closed",
+          "updated_at": "2026-11-28T15:19:28Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3706"
+        },
+        {
+          "number": 3737,
+          "title": "Add flex decoder conf for Vion C6500 wind sensor",
+          "state": "open",
+          "updated_at": "2026-11-28T15:15:03Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3737"
+        },
+        {
+          "number": 3787,
+          "title": "Add support for Vornado Strata",
+          "state": "closed",
+          "updated_at": "2026-11-28T15:05:03Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3787"
+        },
+        {
+          "number": 3815,
+          "title": "Add conf for FAAC SLH rolling code gate remotes",
+          "state": "closed",
+          "updated_at": "2026-11-28T14:47:42Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3815"
+        },
+        {
+          "number": 3818,
+          "title": "Add conf for Nero Sketch and Nero Radio blind remotes",
+          "state": "closed",
+          "updated_at": "2026-11-28T14:47:32Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3818"
+        },
+        {
+          "number": 3819,
+          "title": "Add conf for Gate TX gate remotes",
+          "state": "closed",
+          "updated_at": "2026-11-28T14:47:22Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3819"
+        },
+        {
+          "number": 3820,
+          "title": "Add conf for Doitrand gate remotes",
+          "state": "closed",
+          "updated_at": "2026-11-28T14:47:12Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3820"
+        },
+        {
+          "number": 3821,
+          "title": "Add conf for Hay21 remotes",
+          "state": "closed",
+          "updated_at": "2026-11-28T14:47:03Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3821"
+        },
+        {
+          "number": 3822,
+          "title": "Add conf for Nord ICE gate remotes",
+          "state": "closed",
+          "updated_at": "2026-11-28T14:46:52Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3822"
+        },
+        {
+          "number": 3823,
+          "title": "Add conf for 37 bit treadmill remotes",
+          "state": "closed",
+          "updated_at": "2026-11-28T14:39:31Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3823"
+        },
+        {
+          "number": 3824,
+          "title": "Renault 0435R flag info for Relearn (LF trigger)",
+          "state": "closed",
+          "updated_at": "2026-11-28T14:27:15Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3824"
+        },
+        {
+          "number": 3709,
+          "title": "minor: add tpms_eezrv temp sanity check to reject false positives",
+          "state": "closed",
+          "updated_at": "2026-11-28T14:12:12Z",
+          "url": "https://github.com/merbanan/rtl_433/pull/3709"
         }
       ],
       "errors": []
@@ -1752,31 +1566,37 @@
       "repository": "hagezi/dns-blocklists",
       "commits": [
         {
-          "sha": "70e47c41745576a075503b975e1264e9746e1901",
+          "sha": "a9c9b7edcded45c50256f815fe2369b390f7590d",
           "message": "release",
-          "date": "2026-11-27T23:43:39Z",
-          "url": "https://github.com/hagezi/dns-blocklists/commit/70e47c41745576a075503b975e1264e9746e1901"
+          "date": "2026-11-29T00:02:34Z",
+          "url": "https://github.com/hagezi/dns-blocklists/commit/a9c9b7edcded45c50256f815fe2369b390f7590d"
         },
         {
-          "sha": "cbc24d4fd89dde8fc49a27222f8edc3732e898dc",
+          "sha": "fa79f66d98f842d2d688d8b24ed1914299915068",
           "message": "release",
-          "date": "2026-11-27T15:58:41Z",
-          "url": "https://github.com/hagezi/dns-blocklists/commit/cbc24d4fd89dde8fc49a27222f8edc3732e898dc"
+          "date": "2026-11-28T15:57:40Z",
+          "url": "https://github.com/hagezi/dns-blocklists/commit/fa79f66d98f842d2d688d8b24ed1914299915068"
         },
         {
-          "sha": "777dda81a6ed7fe3b70a606fdf8004de1d72168e",
+          "sha": "34c147acbf49e11203eefeb22a74c3411f2e28e7",
           "message": "release",
-          "date": "2026-11-27T09:03:42Z",
-          "url": "https://github.com/hagezi/dns-blocklists/commit/777dda81a6ed7fe3b70a606fdf8004de1d72168e"
+          "date": "2026-11-28T12:05:37Z",
+          "url": "https://github.com/hagezi/dns-blocklists/commit/34c147acbf49e11203eefeb22a74c3411f2e28e7"
+        },
+        {
+          "sha": "ab2e0f4933f66031db77ca88ff9b4b622ff518b0",
+          "message": "release",
+          "date": "2026-11-28T09:03:15Z",
+          "url": "https://github.com/hagezi/dns-blocklists/commit/ab2e0f4933f66031db77ca88ff9b4b622ff518b0"
         }
       ],
       "releases": [
         {
-          "tag": "37522026.331.85621",
-          "name": "37522026.331.85621",
-          "published_at": "2026-11-27T23:47:05Z",
+          "tag": "37522026.333.316",
+          "name": "37522026.333.316",
+          "published_at": "2026-11-29T00:05:18Z",
           "prerelease": false,
-          "url": "https://github.com/hagezi/dns-blocklists/releases/tag/37522026.331.85621"
+          "url": "https://github.com/hagezi/dns-blocklists/releases/tag/37522026.333.316"
         }
       ],
       "pull_requests": [],
@@ -1786,88 +1606,160 @@
       "repository": "bramstroker/homeassistant-powercalc",
       "commits": [
         {
-          "sha": "fa682d82214a5d8dcaa27014224c03f37a0dd04a",
+          "sha": "5b86aa5f608236e6cf91a2a124c89ac6aef56f1e",
+          "message": "chore(deps): update dependency vitest to v5.1.2 (#5249)",
+          "date": "2026-11-28T14:17:54Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/commit/5b86aa5f608236e6cf91a2a124c89ac6aef56f1e"
+        },
+        {
+          "sha": "0504b2a301ea51a276346eb62ef786ccaf133762",
+          "message": "Merge pull request #5199 from Maxik933/feat/measure-multi-channel-relays",
+          "date": "2026-11-28T08:02:27Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/commit/0504b2a301ea51a276346eb62ef786ccaf133762"
+        },
+        {
+          "sha": "d6352b02d740d31af0b38d0c3baee871a476a9b1",
+          "message": "Merge pull request #5237 from kirill-morozov-n/feat/session-name-header",
+          "date": "2026-11-28T08:01:15Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/commit/d6352b02d740d31af0b38d0c3baee871a476a9b1"
+        },
+        {
+          "sha": "a734f261471f477ed4cad723a0e43a3b2406d11a",
+          "message": "Merge pull request #5167 from Maxik933/feat/standby-power-on-option",
+          "date": "2026-11-28T08:00:54Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/commit/a734f261471f477ed4cad723a0e43a3b2406d11a"
+        },
+        {
+          "sha": "0c72f573eddfc7895525cf4d0dc6b3d0f60623c7",
+          "message": "chore(deps): update dependency astral-sh/uv to v0.13.10 (#5248)",
+          "date": "2026-11-28T07:39:37Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/commit/0c72f573eddfc7895525cf4d0dc6b3d0f60623c7"
+        },
+        {
+          "sha": "d4393995f24f8abee9a29b2cd88c3f4a00650e55",
           "message": "chore(profile): update generated library",
-          "date": "2026-11-27T10:46:19Z",
-          "url": "https://github.com/bramstroker/homeassistant-powercalc/commit/fa682d82214a5d8dcaa27014224c03f37a0dd04a"
+          "date": "2026-11-28T07:39:27Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/commit/d4393995f24f8abee9a29b2cd88c3f4a00650e55"
         },
         {
-          "sha": "e1d70659cca6e5e4e4a1ff41fadc4046b4a9edee",
-          "message": "chore(deps): update GitHub Actions (#5242)",
-          "date": "2026-11-27T10:45:49Z",
-          "url": "https://github.com/bramstroker/homeassistant-powercalc/commit/e1d70659cca6e5e4e4a1ff41fadc4046b4a9edee"
+          "sha": "6a2a109cabd741bb86a9dcb864b77daa7024e4f4",
+          "message": "Merge pull request #5245 from turmacar/feat/govee-h6004",
+          "date": "2026-11-28T07:38:48Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/commit/6a2a109cabd741bb86a9dcb864b77daa7024e4f4"
         },
         {
-          "sha": "6e0e2b71fa0c5c7b0a1a78197ee3c8a816c2d2b8",
-          "message": "feat(profile): add Shelly 1PM Gen4 power profile (#5240)",
-          "date": "2026-11-27T10:45:35Z",
-          "url": "https://github.com/bramstroker/homeassistant-powercalc/commit/6e0e2b71fa0c5c7b0a1a78197ee3c8a816c2d2b8"
+          "sha": "31657d35754a1424aac1dcbb9750897603cc5944",
+          "message": "chore(deps): update astral/uv docker tag to v0.13.10 (#5247)",
+          "date": "2026-11-28T06:12:14Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/commit/31657d35754a1424aac1dcbb9750897603cc5944"
         }
       ],
       "releases": [],
       "pull_requests": [
         {
-          "number": 5248,
-          "title": "chore(deps): update dependency astral-sh/uv to v0.13.10",
+          "number": 5235,
+          "title": "Offer child device switches in the multi switch flow",
           "state": "open",
-          "updated_at": "2026-11-28T01:43:18Z",
-          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5248"
+          "updated_at": "2026-11-28T23:12:05Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5235"
         },
         {
-          "number": 5247,
-          "title": "chore(deps): update astral/uv docker tag to v0.13.10",
+          "number": 5174,
+          "title": "Add antela 7ra0o0xtfcvxk4yq power profile",
+          "state": "closed",
+          "updated_at": "2026-11-28T15:30:51Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5174"
+        },
+        {
+          "number": 5200,
+          "title": "Add Shelly Power Strip 4 Gen4 (S4PL-00416EU)",
           "state": "open",
-          "updated_at": "2026-11-28T01:42:39Z",
-          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5247"
+          "updated_at": "2026-11-28T15:05:57Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5200"
+        },
+        {
+          "number": 5224,
+          "title": "Add EcoFlow Smart Plug SG3 (EF3PL-00112EU, linked to Shelly Plug S Gen3)",
+          "state": "closed",
+          "updated_at": "2026-11-28T14:18:50Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5224"
+        },
+        {
+          "number": 5249,
+          "title": "chore(deps): update dependency vitest to v5.1.2",
+          "state": "closed",
+          "updated_at": "2026-11-28T14:17:58Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5249"
+        },
+        {
+          "number": 5225,
+          "title": "Add profile for Shelly Plug PM Gen3 (S3PL-30116EU)",
+          "state": "closed",
+          "updated_at": "2026-11-28T14:17:02Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5225"
+        },
+        {
+          "number": 5244,
+          "title": "Add Ubiquiti U6 Lite access point power profile",
+          "state": "open",
+          "updated_at": "2026-11-28T12:52:32Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5244"
         },
         {
           "number": 5246,
           "title": "Add signify LWB015 power profile",
           "state": "open",
-          "updated_at": "2026-11-27T21:32:38Z",
+          "updated_at": "2026-11-28T11:57:40Z",
           "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5246"
+        },
+        {
+          "number": 5199,
+          "title": "feat(measure): offer all relays of a multi-channel device",
+          "state": "closed",
+          "updated_at": "2026-11-28T08:02:29Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5199"
+        },
+        {
+          "number": 5237,
+          "title": "Show the session name while a measurement session is open",
+          "state": "closed",
+          "updated_at": "2026-11-28T08:01:16Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5237"
+        },
+        {
+          "number": 5167,
+          "title": "feat(standby): allow standby_power_on for manually configured sensors",
+          "state": "closed",
+          "updated_at": "2026-11-28T08:00:55Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5167"
+        },
+        {
+          "number": 5248,
+          "title": "chore(deps): update dependency astral-sh/uv to v0.13.10",
+          "state": "closed",
+          "updated_at": "2026-11-28T07:39:38Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5248"
         },
         {
           "number": 5245,
           "title": "Add Govee H6004 profile",
-          "state": "open",
-          "updated_at": "2026-11-27T18:07:17Z",
+          "state": "closed",
+          "updated_at": "2026-11-28T07:39:09Z",
           "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5245"
         },
         {
           "number": 5154,
           "title": "feat(standby-group): add an optional active group",
           "state": "open",
-          "updated_at": "2026-11-27T14:07:29Z",
+          "updated_at": "2026-11-28T07:37:34Z",
           "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5154"
         },
         {
-          "number": 5244,
-          "title": "Add Ubiquiti U6 Lite access point power profile",
-          "state": "open",
-          "updated_at": "2026-11-27T13:37:42Z",
-          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5244"
-        },
-        {
-          "number": 5240,
-          "title": "Adds a power profile for the Shelly 1PM Gen4 (`S4SW-001P16EU`)",
+          "number": 5247,
+          "title": "chore(deps): update astral/uv docker tag to v0.13.10",
           "state": "closed",
-          "updated_at": "2026-11-27T10:45:59Z",
-          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5240"
-        },
-        {
-          "number": 5242,
-          "title": "chore(deps): update github actions",
-          "state": "closed",
-          "updated_at": "2026-11-27T10:45:53Z",
-          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5242"
-        },
-        {
-          "number": 5229,
-          "title": "Add wiz DMORGB power profile",
-          "state": "open",
-          "updated_at": "2026-11-27T10:45:08Z",
-          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5229"
+          "updated_at": "2026-11-28T06:12:18Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5247"
         }
       ],
       "errors": []
@@ -1881,44 +1773,22 @@
           "number": 240,
           "title": "Alpine apk sync",
           "state": "open",
-          "updated_at": "2026-11-28T03:44:03Z",
+          "updated_at": "2026-11-29T02:51:48Z",
           "url": "https://github.com/andrius/asterisk/pull/240"
+        },
+        {
+          "number": 285,
+          "title": "New Asterisk Releases Update: 20.22.0 20.7-cert13 22.12.0 22.8-cert6 23.6.0 24.0.0",
+          "state": "open",
+          "updated_at": "2026-11-29T01:17:33Z",
+          "url": "https://github.com/andrius/asterisk/pull/285"
         },
         {
           "number": 284,
           "title": "New Asterisk Releases Update: 20.22.0 20.7-cert13 22.12.0 22.8-cert6 23.6.0 24.0.0",
-          "state": "open",
-          "updated_at": "2026-11-28T02:43:58Z",
-          "url": "https://github.com/andrius/asterisk/pull/284"
-        },
-        {
-          "number": 283,
-          "title": "New Asterisk Releases Update: 20.22.0 20.7-cert13 22.12.0 22.8-cert6 23.6.0 24.0.0",
           "state": "closed",
-          "updated_at": "2026-11-28T02:29:35Z",
-          "url": "https://github.com/andrius/asterisk/pull/283"
-        }
-      ],
-      "errors": []
-    },
-    {
-      "repository": "PatchMon/PatchMon",
-      "commits": [],
-      "releases": [],
-      "pull_requests": [
-        {
-          "number": 1264,
-          "title": "feat(hosts): create groups during bulk assignment",
-          "state": "open",
-          "updated_at": "2026-11-28T00:31:54Z",
-          "url": "https://github.com/PatchMon/PatchMon/pull/1264"
-        },
-        {
-          "number": 797,
-          "title": "feat(hosts): bulk patch action for selected hosts",
-          "state": "open",
-          "updated_at": "2026-11-27T17:48:55Z",
-          "url": "https://github.com/PatchMon/PatchMon/pull/797"
+          "updated_at": "2026-11-29T01:02:57Z",
+          "url": "https://github.com/andrius/asterisk/pull/284"
         }
       ],
       "errors": []
@@ -1927,123 +1797,253 @@
       "repository": "teslamate-org/teslamate",
       "commits": [
         {
-          "sha": "216cb0a9a0a90e078917722989795a5f10738859",
-          "message": "ci: cancel superseded workflow runs, queue the GHCR purge and drop unused workflow_call triggers (#6017)",
-          "date": "2026-11-27T17:49:02Z",
-          "url": "https://github.com/teslamate-org/teslamate/commit/216cb0a9a0a90e078917722989795a5f10738859"
+          "sha": "536e838c361b7a0bfc71d4dd5eff8e416301d5db",
+          "message": "feat(nix): default new installations to the PostgreSQL version NixOS picks for their stateVersion, while existing installations keep PostgreSQL 17 (#6024)",
+          "date": "2026-11-28T16:09:00Z",
+          "url": "https://github.com/teslamate-org/teslamate/commit/536e838c361b7a0bfc71d4dd5eff8e416301d5db"
         },
         {
-          "sha": "42725e7e1fa54a877fc51b377c9c12ac6221ee69",
-          "message": "ci: scope workflow permissions to jobs, drop unused ones, document the rest and name all jobs for zizmor's pedantic audits (#6015)",
-          "date": "2026-11-27T16:11:19Z",
-          "url": "https://github.com/teslamate-org/teslamate/commit/42725e7e1fa54a877fc51b377c9c12ac6221ee69"
+          "sha": "d1889a2079205a17a39ecf4a51ed0beec50d49b4",
+          "message": "fix(ci): run all GHCR cleanup jobs in one queued concurrency group, so that the cleanup action never runs in parallel against the same package (#6021)",
+          "date": "2026-11-28T09:56:45Z",
+          "url": "https://github.com/teslamate-org/teslamate/commit/d1889a2079205a17a39ecf4a51ed0beec50d49b4"
         },
         {
-          "sha": "f531d86e647446b34d1657864c42cbe15cee179b",
-          "message": "ci: resolve the zizmor findings and audit the GitHub Actions setup with zizmor in DevOps, so that insecure workflow patterns fail CI before they reach main (#6007)",
-          "date": "2026-11-27T11:30:53Z",
-          "url": "https://github.com/teslamate-org/teslamate/commit/f531d86e647446b34d1657864c42cbe15cee179b"
+          "sha": "c0bf71fbebf1a98a6231d3434277117326303734",
+          "message": "ci: clean up untagged GHCR images on a daily schedule instead of on every closed pull request, so that package-wide cleanup no longer depends on unrelated pull requests closing (#6020)",
+          "date": "2026-11-28T09:33:14Z",
+          "url": "https://github.com/teslamate-org/teslamate/commit/c0bf71fbebf1a98a6231d3434277117326303734"
+        },
+        {
+          "sha": "02c6615723dda9326b8941c262d121897bba847c",
+          "message": "build: pin the Elixir and Grafana base images by digest (#6019)",
+          "date": "2026-11-28T09:20:39Z",
+          "url": "https://github.com/teslamate-org/teslamate/commit/02c6615723dda9326b8941c262d121897bba847c"
         }
       ],
       "releases": [],
       "pull_requests": [
         {
+          "number": 6023,
+          "title": "build(nix): build with nixpkgs 26.11, since 26.05 reaches its end of life on 30 November 2026",
+          "state": "open",
+          "updated_at": "2026-11-28T19:31:03Z",
+          "url": "https://github.com/teslamate-org/teslamate/pull/6023"
+        },
+        {
+          "number": 5857,
+          "title": "build(nix): build with nixpkgs 26.11, which sets the Elixir version through overrideScope of the BEAM package set",
+          "state": "closed",
+          "updated_at": "2026-11-28T16:10:23Z",
+          "url": "https://github.com/teslamate-org/teslamate/pull/5857"
+        },
+        {
+          "number": 6024,
+          "title": "feat(nix): default new installations to the PostgreSQL version NixOS picks for their stateVersion, while existing installations keep PostgreSQL 17",
+          "state": "closed",
+          "updated_at": "2026-11-28T16:09:02Z",
+          "url": "https://github.com/teslamate-org/teslamate/pull/6024"
+        },
+        {
+          "number": 5997,
+          "title": "docs(home-assistant): update examples for current Home Assistant",
+          "state": "closed",
+          "updated_at": "2026-11-28T15:28:35Z",
+          "url": "https://github.com/teslamate-org/teslamate/pull/5997"
+        },
+        {
+          "number": 6000,
+          "title": "fix(mqtt): let Home Assistant name discovered entities",
+          "state": "open",
+          "updated_at": "2026-11-28T15:27:01Z",
+          "url": "https://github.com/teslamate-org/teslamate/pull/6000"
+        },
+        {
+          "number": 6021,
+          "title": "fix(ci): run all GHCR cleanup jobs in one queued concurrency group, so that the cleanup action never runs in parallel against the same package",
+          "state": "closed",
+          "updated_at": "2026-11-28T09:57:00Z",
+          "url": "https://github.com/teslamate-org/teslamate/pull/6021"
+        },
+        {
+          "number": 6020,
+          "title": "ci: clean up untagged GHCR images on a daily schedule instead of on every closed pull request, so that package-wide cleanup no longer depends on unrelated pull requests closing",
+          "state": "closed",
+          "updated_at": "2026-11-28T09:33:17Z",
+          "url": "https://github.com/teslamate-org/teslamate/pull/6020"
+        },
+        {
+          "number": 6019,
+          "title": "build: pin the Elixir and Grafana base images by digest",
+          "state": "closed",
+          "updated_at": "2026-11-28T09:20:43Z",
+          "url": "https://github.com/teslamate-org/teslamate/pull/6019"
+        },
+        {
           "number": 6018,
           "title": "build(deps): update flake.lock",
           "state": "open",
-          "updated_at": "2026-11-28T00:25:40Z",
+          "updated_at": "2026-11-28T09:10:21Z",
           "url": "https://github.com/teslamate-org/teslamate/pull/6018"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "repository": "getwud/wud",
+      "commits": [
+        {
+          "sha": "eecf805fa83eff07933f5cc1a15625ac90591903",
+          "message": "docs: update UI screenshots [automated]",
+          "date": "2026-11-28T17:58:41Z",
+          "url": "https://github.com/getwud/wud/commit/eecf805fa83eff07933f5cc1a15625ac90591903"
         },
         {
-          "number": 6017,
-          "title": "ci: cancel superseded workflow runs, queue the GHCR purge and drop unused workflow_call triggers",
+          "sha": "c1adbcde375c4c20acde559186c7690f561d7d4d",
+          "message": "chore(deps): upgrade npm dependencies across all packages (#1597)",
+          "date": "2026-11-28T17:51:42Z",
+          "url": "https://github.com/getwud/wud/commit/c1adbcde375c4c20acde559186c7690f561d7d4d"
+        },
+        {
+          "sha": "521a7023a1d2e9a960a7c3ccc9a962c8c994548d",
+          "message": "docs: update UI screenshots [automated]",
+          "date": "2026-11-28T15:41:00Z",
+          "url": "https://github.com/getwud/wud/commit/521a7023a1d2e9a960a7c3ccc9a962c8c994548d"
+        },
+        {
+          "sha": "ca18029aad9ae3fe4a871008517b07e614da2d1e",
+          "message": "📚 [DOCS] Clarify Docker Hub digest watching default in digest-rate-limits guide (#1596)",
+          "date": "2026-11-28T15:35:44Z",
+          "url": "https://github.com/getwud/wud/commit/ca18029aad9ae3fe4a871008517b07e614da2d1e"
+        },
+        {
+          "sha": "53bb265afffa8d2816806ce5b0d7f9dc3443725a",
+          "message": "docs: update UI screenshots [automated]",
+          "date": "2026-11-28T14:28:22Z",
+          "url": "https://github.com/getwud/wud/commit/53bb265afffa8d2816806ce5b0d7f9dc3443725a"
+        },
+        {
+          "sha": "c6a3eaa9c597fb05d01c354e9f921a3e07424e29",
+          "message": "🐛 [WATCHER] Show only the Docker connection settings in use (fixes #1591)",
+          "date": "2026-11-28T14:23:38Z",
+          "url": "https://github.com/getwud/wud/commit/c6a3eaa9c597fb05d01c354e9f921a3e07424e29"
+        },
+        {
+          "sha": "b20b843660b40dfd83502af0c4bffdeee7894b2d",
+          "message": "docs: update UI screenshots [automated]",
+          "date": "2026-11-28T12:59:45Z",
+          "url": "https://github.com/getwud/wud/commit/b20b843660b40dfd83502af0c4bffdeee7894b2d"
+        },
+        {
+          "sha": "524c4ea44ad19137a0186eceff98402250fc9df8",
+          "message": "🚀 [TRIGGER] Recreate compose services in depends_on order and add a file-only RECREATE=false mode (closes #1410) (#1585)",
+          "date": "2026-11-28T12:54:29Z",
+          "url": "https://github.com/getwud/wud/commit/524c4ea44ad19137a0186eceff98402250fc9df8"
+        },
+        {
+          "sha": "653156e72ae5e200f62e0112793a95930a3e39a9",
+          "message": "🚀 [API] Run a trigger once for several containers and update a selection from the Containers page (closes #767) (#1584)",
+          "date": "2026-11-28T12:53:16Z",
+          "url": "https://github.com/getwud/wud/commit/653156e72ae5e200f62e0112793a95930a3e39a9"
+        },
+        {
+          "sha": "acf736358a998389c008d301422e53d8d365ccd8",
+          "message": "🐛 [E2E] Pin upstream tag windows and stabilize digest assertions (fixes #1587) (#1595)",
+          "date": "2026-11-28T12:50:50Z",
+          "url": "https://github.com/getwud/wud/commit/acf736358a998389c008d301422e53d8d365ccd8"
+        },
+        {
+          "sha": "e092c4150a3f6687a8bf6054436b83c467123b31",
+          "message": "🐛 [CORE] Fix Docker entrypoint signal/exit handling and SSE graceful shutdown (fixes #1589) (#1594)",
+          "date": "2026-11-28T12:49:25Z",
+          "url": "https://github.com/getwud/wud/commit/e092c4150a3f6687a8bf6054436b83c467123b31"
+        }
+      ],
+      "releases": [],
+      "pull_requests": [
+        {
+          "number": 1604,
+          "title": "feat(dockercompose): follow include: to the file that defines the service (fixes #1603)",
+          "state": "open",
+          "updated_at": "2026-11-28T22:49:03Z",
+          "url": "https://github.com/getwud/wud/pull/1604"
+        },
+        {
+          "number": 1601,
+          "title": "chore(deps): bump extend and swagger-tools in /e2e",
+          "state": "open",
+          "updated_at": "2026-11-28T17:53:03Z",
+          "url": "https://github.com/getwud/wud/pull/1601"
+        },
+        {
+          "number": 1600,
+          "title": "chore(deps): bump superagent and swagger-tools in /e2e",
+          "state": "open",
+          "updated_at": "2026-11-28T17:53:00Z",
+          "url": "https://github.com/getwud/wud/pull/1600"
+        },
+        {
+          "number": 1599,
+          "title": "chore(deps): bump mime and swagger-tools in /e2e",
+          "state": "open",
+          "updated_at": "2026-11-28T17:52:58Z",
+          "url": "https://github.com/getwud/wud/pull/1599"
+        },
+        {
+          "number": 1598,
+          "title": "chore(deps): bump lodash and swagger-tools in /e2e",
+          "state": "open",
+          "updated_at": "2026-11-28T17:52:52Z",
+          "url": "https://github.com/getwud/wud/pull/1598"
+        },
+        {
+          "number": 1597,
+          "title": "chore(deps): upgrade npm dependencies across all packages",
           "state": "closed",
-          "updated_at": "2026-11-27T17:49:06Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/6017"
+          "updated_at": "2026-11-28T17:51:46Z",
+          "url": "https://github.com/getwud/wud/pull/1597"
         },
         {
-          "number": 6015,
-          "title": "ci: scope workflow permissions to jobs, drop unused ones, document the rest and name all jobs for zizmor's pedantic audits",
+          "number": 1596,
+          "title": "📚 [DOCS] Clarify Docker Hub digest watching default in digest-rate-limits guide",
           "state": "closed",
-          "updated_at": "2026-11-27T16:11:22Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/6015"
+          "updated_at": "2026-11-28T15:35:46Z",
+          "url": "https://github.com/getwud/wud/pull/1596"
         },
         {
-          "number": 6016,
-          "title": "build(deps): update flake.lock",
+          "number": 1592,
+          "title": "🐛 [WATCHER] Show only the Docker connection settings in use (fixes #1591)",
           "state": "closed",
-          "updated_at": "2026-11-27T16:09:33Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/6016"
+          "updated_at": "2026-11-28T14:48:51Z",
+          "url": "https://github.com/getwud/wud/pull/1592"
         },
         {
-          "number": 6006,
-          "title": "feat(i18n): add Czech translation",
-          "state": "open",
-          "updated_at": "2026-11-27T12:15:08Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/6006"
-        },
-        {
-          "number": 5881,
-          "title": "feat(rust): port the Vampire Drain, Drives and close_drive queries with sqlx",
-          "state": "open",
-          "updated_at": "2026-11-27T12:01:36Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/5881"
-        },
-        {
-          "number": 6014,
-          "title": "build(deps): bump localize from 1.7.1 to 1.8.0 in /elixir",
-          "state": "open",
-          "updated_at": "2026-11-27T11:53:38Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/6014"
-        },
-        {
-          "number": 6013,
-          "title": "build(deps): bump @geoman-io/leaflet-geoman-free from 2.20.6 to 2.20.8 in /elixir/assets",
-          "state": "open",
-          "updated_at": "2026-11-27T11:53:35Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/6013"
-        },
-        {
-          "number": 6012,
-          "title": "build(deps-dev): bump sass from 1.108.1 to 1.108.2 in /elixir/assets",
-          "state": "open",
-          "updated_at": "2026-11-27T11:53:32Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/6012"
-        },
-        {
-          "number": 6011,
-          "title": "build(deps): bump localize_web from 1.3.1 to 1.4.0 in /elixir",
-          "state": "open",
-          "updated_at": "2026-11-27T11:53:30Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/6011"
-        },
-        {
-          "number": 6010,
-          "title": "build(deps): bump clap from 4.6.7 to 4.6.9 in /rust",
-          "state": "open",
-          "updated_at": "2026-11-27T11:53:27Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/6010"
-        },
-        {
-          "number": 6009,
-          "title": "build(deps): bump leaflet-control-geocoder from 4.0.0 to 42.0.0 in /elixir/assets",
-          "state": "open",
-          "updated_at": "2026-11-27T11:53:24Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/6009"
-        },
-        {
-          "number": 6008,
-          "title": "build(deps): bump finch from 0.24.0 to 0.25.0 in /elixir",
-          "state": "open",
-          "updated_at": "2026-11-27T11:53:21Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/6008"
-        },
-        {
-          "number": 6007,
-          "title": "ci: resolve the zizmor findings and audit the GitHub Actions setup with zizmor in DevOps, so that insecure workflow patterns fail CI before they reach main",
+          "number": 1585,
+          "title": "🚀 [TRIGGER] Recreate compose services in depends_on order and add a file-only RECREATE=false mode (closes #1410)",
           "state": "closed",
-          "updated_at": "2026-11-27T11:30:57Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/6007"
+          "updated_at": "2026-11-28T12:54:29Z",
+          "url": "https://github.com/getwud/wud/pull/1585"
+        },
+        {
+          "number": 1584,
+          "title": "🚀 [API] Run a trigger once for several containers and update a selection from the Containers page (closes #767)",
+          "state": "closed",
+          "updated_at": "2026-11-28T12:53:17Z",
+          "url": "https://github.com/getwud/wud/pull/1584"
+        },
+        {
+          "number": 1595,
+          "title": "🐛 [E2E] Pin upstream tag windows and stabilize digest assertions (fixes #1587)",
+          "state": "closed",
+          "updated_at": "2026-11-28T12:50:53Z",
+          "url": "https://github.com/getwud/wud/pull/1595"
+        },
+        {
+          "number": 1594,
+          "title": "🐛 [CORE] Fix Docker entrypoint process waiting and SSE graceful shutdown (fixes #1589)",
+          "state": "closed",
+          "updated_at": "2026-11-28T12:49:28Z",
+          "url": "https://github.com/getwud/wud/pull/1594"
         }
       ],
       "errors": []
@@ -2052,103 +2052,147 @@
       "repository": "paperless-ngx/paperless-ngx",
       "commits": [
         {
-          "sha": "bc9d45cecc52805a05cf3b3c677ddbc05e790e4d",
-          "message": "Fix: close the PDF after reading its XMP metadata (#14891)",
-          "date": "2026-11-28T02:38:23Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/commit/bc9d45cecc52805a05cf3b3c677ddbc05e790e4d"
+          "sha": "0cb56c49bbcabe0a49c168dbe2859aaec014e7e4",
+          "message": "Auto translate strings",
+          "date": "2026-11-28T23:02:13Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/commit/0cb56c49bbcabe0a49c168dbe2859aaec014e7e4"
         },
         {
-          "sha": "1655a844e3c42c7bf4502a955e52959ce30040a3",
-          "message": "Chore: declare directly imported dependencies that were only transitive (#14897)",
-          "date": "2026-11-28T02:21:27Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/commit/1655a844e3c42c7bf4502a955e52959ce30040a3"
+          "sha": "5cea56183835756e1b50ac9aec47b1732c756359",
+          "message": "Fix: cap autocomplete limit so a huge value cannot abort the process (#14905)",
+          "date": "2026-11-28T23:00:51Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/commit/5cea56183835756e1b50ac9aec47b1732c756359"
+        },
+        {
+          "sha": "ca325534787f1a6484d364ba35b55caddb557fef",
+          "message": "Auto translate strings",
+          "date": "2026-11-28T22:05:21Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/commit/ca325534787f1a6484d364ba35b55caddb557fef"
+        },
+        {
+          "sha": "cfbb38351464117a84c22d0b4db2ed7e03837653",
+          "message": "Fix: stream uploads to the scratch directory instead of reading them into memory (#14895)",
+          "date": "2026-11-28T22:04:09Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/commit/cfbb38351464117a84c22d0b4db2ed7e03837653"
+        },
+        {
+          "sha": "9a2a50d23fca7b176d130b65a5db5818aafde32e",
+          "message": "Chore: share HMAC-signed pickle handling between classifier and celery (#14896)",
+          "date": "2026-11-28T18:32:49Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/commit/9a2a50d23fca7b176d130b65a5db5818aafde32e"
+        },
+        {
+          "sha": "d4617d81772603be1258372e65c96a50d8c55a4c",
+          "message": "Fix: correct OCR to dateparser language map entries (#14894)",
+          "date": "2026-11-28T16:29:38Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/commit/d4617d81772603be1258372e65c96a50d8c55a4c"
+        },
+        {
+          "sha": "155a118f0d99479e764a1bb38a050f720fb350b2",
+          "message": "Fix: use a temporary directory for share link bundle zips so scratch files are not leaked (#14892)",
+          "date": "2026-11-28T15:37:01Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/commit/155a118f0d99479e764a1bb38a050f720fb350b2"
         }
       ],
       "releases": [],
       "pull_requests": [
         {
-          "number": 14566,
-          "title": "Fixhancement: show better result for revoked / expired tasks",
+          "number": 14549,
+          "title": "Enhancement: relative date custom field queries",
           "state": "closed",
-          "updated_at": "2026-11-28T03:07:30Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14566"
+          "updated_at": "2026-11-29T03:08:30Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14549"
         },
         {
-          "number": 14570,
-          "title": "Chore: bump django-allauth to 65.20 and oauthlib to 4.0",
+          "number": 14581,
+          "title": "Chore: bump some frontend deps for security fixes",
           "state": "closed",
-          "updated_at": "2026-11-28T03:07:27Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14570"
+          "updated_at": "2026-11-29T03:08:27Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14581"
         },
         {
-          "number": 14575,
-          "title": "Chore: bump brotli, djangorestframework, filelock, msgpack, setuptools for security fixes",
+          "number": 14499,
+          "title": "New Crowdin translations by GitHub Action",
           "state": "closed",
-          "updated_at": "2026-11-28T03:07:24Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14575"
+          "updated_at": "2026-11-29T03:08:24Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14499"
         },
         {
-          "number": 14578,
-          "title": "Fix: truncate long version labels in dropdown",
+          "number": 14430,
+          "title": "Chore: Consolidate test sample files",
           "state": "closed",
-          "updated_at": "2026-11-28T03:07:21Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14578"
+          "updated_at": "2026-11-29T03:08:21Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14430"
         },
         {
-          "number": 14893,
-          "title": "Fix: close the temp file descriptor when saving mail as eml",
-          "state": "open",
-          "updated_at": "2026-11-28T03:05:46Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14893"
+          "number": 14500,
+          "title": "Enhancement: notifications improvements",
+          "state": "closed",
+          "updated_at": "2026-11-29T03:08:18Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14500"
         },
         {
-          "number": 14891,
-          "title": "Fix: close the PDF after reading its XMP metadata",
+          "number": 14582,
+          "title": "Documentation: Add v3.4.0 changelog",
           "state": "closed",
-          "updated_at": "2026-11-28T02:40:40Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14891"
-        },
-        {
-          "number": 14897,
-          "title": "Chore: declare directly imported dependencies that were only transitive",
-          "state": "closed",
-          "updated_at": "2026-11-28T02:22:16Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14897"
+          "updated_at": "2026-11-29T03:08:15Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14582"
         },
         {
           "number": 14813,
           "title": "New Crowdin translations by GitHub Action",
           "state": "open",
-          "updated_at": "2026-11-28T00:31:38Z",
+          "updated_at": "2026-11-29T00:36:38Z",
           "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14813"
         },
         {
-          "number": 14892,
-          "title": "Fix: use a temporary directory for share link bundle zips",
-          "state": "open",
-          "updated_at": "2026-11-27T22:34:20Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14892"
-        },
-        {
-          "number": 14894,
-          "title": "Fix: correct OCR to dateparser language map entries",
-          "state": "open",
-          "updated_at": "2026-11-27T22:34:19Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14894"
+          "number": 14905,
+          "title": "Fix: cap autocomplete limit so a huge value cannot abort the process",
+          "state": "closed",
+          "updated_at": "2026-11-28T23:02:44Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14905"
         },
         {
           "number": 14895,
           "title": "Fix: stream uploads to the scratch directory instead of reading them into memory",
-          "state": "open",
-          "updated_at": "2026-11-27T22:34:18Z",
+          "state": "closed",
+          "updated_at": "2026-11-28T22:04:13Z",
           "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14895"
         },
         {
           "number": 14896,
           "title": "Chore: share HMAC-signed pickle handling between classifier and celery",
-          "state": "open",
-          "updated_at": "2026-11-27T22:34:17Z",
+          "state": "closed",
+          "updated_at": "2026-11-28T18:34:31Z",
           "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14896"
+        },
+        {
+          "number": 14893,
+          "title": "Fix: close the temp file descriptor when saving mail as eml",
+          "state": "open",
+          "updated_at": "2026-11-28T17:35:13Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14893"
+        },
+        {
+          "number": 14894,
+          "title": "Fix: correct OCR to dateparser language map entries",
+          "state": "closed",
+          "updated_at": "2026-11-28T16:30:52Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14894"
+        },
+        {
+          "number": 14892,
+          "title": "Fix: use a temporary directory for share link bundle zips",
+          "state": "closed",
+          "updated_at": "2026-11-28T15:38:30Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14892"
+        },
+        {
+          "number": 14901,
+          "title": "docs(pbt-03): add clean-machine demo script and wire Coursework CI (#50)",
+          "state": "closed",
+          "updated_at": "2026-11-28T13:39:13Z",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14901"
         }
       ],
       "errors": []
@@ -2159,25 +2203,82 @@
       "releases": [],
       "pull_requests": [
         {
-          "number": 10433,
-          "title": "Check identity ownership before running the identity_update and identity_delete hooks",
+          "number": 10455,
+          "title": "Show HTML messages with the spacing of the HTML editor",
           "state": "open",
-          "updated_at": "2026-11-27T21:28:16Z",
-          "url": "https://github.com/roundcube/roundcubemail/pull/10433"
+          "updated_at": "2026-11-28T17:31:58Z",
+          "url": "https://github.com/roundcube/roundcubemail/pull/10455"
         },
         {
-          "number": 10430,
-          "title": "Contacts: Add an option to allow external contact photos",
+          "number": 10454,
+          "title": "Keep reply quotes marked as quotes in drafts",
           "state": "open",
-          "updated_at": "2026-11-27T21:28:14Z",
-          "url": "https://github.com/roundcube/roundcubemail/pull/10430"
+          "updated_at": "2026-11-28T17:31:46Z",
+          "url": "https://github.com/roundcube/roundcubemail/pull/10454"
         },
         {
-          "number": 10429,
-          "title": "Fix links next to e-mail addresses and in mailto: URIs in plain text",
+          "number": 10449,
+          "title": "Fix concurrent requests leaving two default identities",
           "state": "open",
-          "updated_at": "2026-11-27T21:28:12Z",
-          "url": "https://github.com/roundcube/roundcubemail/pull/10429"
+          "updated_at": "2026-11-28T16:22:29Z",
+          "url": "https://github.com/roundcube/roundcubemail/pull/10449"
+        },
+        {
+          "number": 10453,
+          "title": "Show the content of opaque signed S/MIME messages (smime-type=signed-data)",
+          "state": "open",
+          "updated_at": "2026-11-28T15:07:16Z",
+          "url": "https://github.com/roundcube/roundcubemail/pull/10453"
+        },
+        {
+          "number": 10452,
+          "title": "Elastic: Show the Print button on small screens",
+          "state": "open",
+          "updated_at": "2026-11-28T14:54:09Z",
+          "url": "https://github.com/roundcube/roundcubemail/pull/10452"
+        },
+        {
+          "number": 10451,
+          "title": "Fix page break before long quotes and tables in the print view",
+          "state": "open",
+          "updated_at": "2026-11-28T14:54:06Z",
+          "url": "https://github.com/roundcube/roundcubemail/pull/10451"
+        },
+        {
+          "number": 10445,
+          "title": "Fix first login failing after the logon form sat open (#8194)",
+          "state": "open",
+          "updated_at": "2026-11-28T12:26:19Z",
+          "url": "https://github.com/roundcube/roundcubemail/pull/10445"
+        },
+        {
+          "number": 10450,
+          "title": "remove focus from list row on clear_selection",
+          "state": "open",
+          "updated_at": "2026-11-28T08:47:05Z",
+          "url": "https://github.com/roundcube/roundcubemail/pull/10450"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "repository": "jomjol/AI-on-the-edge-device",
+      "commits": [],
+      "releases": [],
+      "pull_requests": [
+        {
+          "number": 4208,
+          "title": "Harden PSRAM management and close memory leaks",
+          "state": "closed",
+          "updated_at": "2026-11-29T00:20:21Z",
+          "url": "https://github.com/jomjol/AI-on-the-edge-device/pull/4208"
+        },
+        {
+          "number": 4207,
+          "title": "fix memory-management",
+          "state": "closed",
+          "updated_at": "2026-11-28T20:12:20Z",
+          "url": "https://github.com/jomjol/AI-on-the-edge-device/pull/4207"
         }
       ],
       "errors": []
@@ -2186,262 +2287,182 @@
       "repository": "librenms/librenms",
       "commits": [
         {
-          "sha": "4c48dd5873d669c99323a6d827e1bd3d7484ad3e",
-          "message": "Use the standard refresh component for custom maps (#21484)",
-          "date": "2026-11-28T03:58:58Z",
-          "url": "https://github.com/librenms/librenms/commit/4c48dd5873d669c99323a6d827e1bd3d7484ad3e"
+          "sha": "9ebc2813865d93d08b418fd91115b66e476a1d47",
+          "message": "PMP signal sensors to wireless (#21495)",
+          "date": "2026-11-29T00:26:09Z",
+          "url": "https://github.com/librenms/librenms/commit/9ebc2813865d93d08b418fd91115b66e476a1d47"
         },
         {
-          "sha": "e56e6b82bfdd1d9ad0a3af35e87e1a6a425201ff",
-          "message": "Additional map editor keyboard shortcuts (#21485)",
-          "date": "2026-11-28T03:56:45Z",
-          "url": "https://github.com/librenms/librenms/commit/e56e6b82bfdd1d9ad0a3af35e87e1a6a425201ff"
+          "sha": "47aa6514f3488a0fc2318bea65493b99f006fde0",
+          "message": "APC sensors rewrite (#21492)",
+          "date": "2026-11-28T22:09:47Z",
+          "url": "https://github.com/librenms/librenms/commit/47aa6514f3488a0fc2318bea65493b99f006fde0"
         },
         {
-          "sha": "d06dd39cae5053b0b17e81d94559cca48570d23a",
-          "message": "Custom Map: batch DataSet updates on refresh (#21480)",
-          "date": "2026-11-28T00:27:13Z",
-          "url": "https://github.com/librenms/librenms/commit/d06dd39cae5053b0b17e81d94559cca48570d23a"
+          "sha": "969add1e845913f00c1c6dd927308e954c017af7",
+          "message": "Improve device add snmp version selection (#21493)",
+          "date": "2026-11-28T18:31:54Z",
+          "url": "https://github.com/librenms/librenms/commit/969add1e845913f00c1c6dd927308e954c017af7"
         },
         {
-          "sha": "f015443727d726283966d801111d53e4f9809544",
-          "message": "Opengear: add serial port state sensors (#21478)",
-          "date": "2026-11-27T15:13:46Z",
-          "url": "https://github.com/librenms/librenms/commit/f015443727d726283966d801111d53e4f9809544"
+          "sha": "23322a53d2c52ef497092d881c94d03ab1c820c1",
+          "message": "geist-watchdog cleanup (#21491)",
+          "date": "2026-11-28T17:58:50Z",
+          "url": "https://github.com/librenms/librenms/commit/23322a53d2c52ef497092d881c94d03ab1c820c1"
         },
         {
-          "sha": "9bd0f681954a3bbe0da44cf376fedacc028c9911",
-          "message": "Netgear: add transceiver discovery and DDM sensors for M4350 (#21483)",
-          "date": "2026-11-27T15:01:43Z",
-          "url": "https://github.com/librenms/librenms/commit/9bd0f681954a3bbe0da44cf376fedacc028c9911"
+          "sha": "8cc718103b23ab1f08b8619622f00bf45a24b2b3",
+          "message": "Update AVTECH sensor definitions (#21490)",
+          "date": "2026-11-28T16:54:23Z",
+          "url": "https://github.com/librenms/librenms/commit/8cc718103b23ab1f08b8619622f00bf45a24b2b3"
         },
         {
-          "sha": "dce628a39af2c482ae2205b00dec9aa6c7ab6516",
-          "message": "APIv1 Docs (#21461)",
-          "date": "2026-11-27T12:56:38Z",
-          "url": "https://github.com/librenms/librenms/commit/dce628a39af2c482ae2205b00dec9aa6c7ab6516"
+          "sha": "bef435528ad76629f1db763b15fed701bf409f43",
+          "message": "cisco sensors walk entity first (#21488)",
+          "date": "2026-11-28T08:02:28Z",
+          "url": "https://github.com/librenms/librenms/commit/bef435528ad76629f1db763b15fed701bf409f43"
         },
         {
-          "sha": "5d05164e477e3b7bc1ce528f2eb93503f324b94e",
-          "message": "Added additional IS-IS metrics (#21479)",
-          "date": "2026-11-27T11:56:40Z",
-          "url": "https://github.com/librenms/librenms/commit/5d05164e477e3b7bc1ce528f2eb93503f324b94e"
-        },
-        {
-          "sha": "09e7f10e578fb46c860a3691ac8528ca63b2b9c2",
-          "message": "Remove unused rewrites.php file (#21474)",
-          "date": "2026-11-27T07:35:41Z",
-          "url": "https://github.com/librenms/librenms/commit/09e7f10e578fb46c860a3691ac8528ca63b2b9c2"
-        },
-        {
-          "sha": "c3a7e15b4832dd02c0986659d140c417d5d07c8c",
-          "message": "Rewrite ATM VP graphs (#21473)",
-          "date": "2026-11-27T07:23:47Z",
-          "url": "https://github.com/librenms/librenms/commit/c3a7e15b4832dd02c0986659d140c417d5d07c8c"
-        },
-        {
-          "sha": "f075a28d909063b8bba6929b7967e3300a6d8e23",
-          "message": "Rewrite multi-port graph (#21472)",
-          "date": "2026-11-27T06:54:31Z",
-          "url": "https://github.com/librenms/librenms/commit/f075a28d909063b8bba6929b7967e3300a6d8e23"
-        },
-        {
-          "sha": "8c2496a866b94def2bf85219bcfb1f361e4c68b8",
-          "message": "Don't log cisco-qfp counter changes to the eventlog (#21344)",
-          "date": "2026-11-27T06:03:45Z",
-          "url": "https://github.com/librenms/librenms/commit/8c2496a866b94def2bf85219bcfb1f361e4c68b8"
+          "sha": "52c439ccbe42754bee91a072eb2de85fa2aa4728",
+          "message": "Refactor sensors to improve extend-ability (#21486)",
+          "date": "2026-11-28T07:39:16Z",
+          "url": "https://github.com/librenms/librenms/commit/52c439ccbe42754bee91a072eb2de85fa2aa4728"
         }
       ],
       "releases": [],
       "pull_requests": [
         {
-          "number": 21486,
-          "title": "Refactor sensors to improve extend-ability",
-          "state": "open",
-          "updated_at": "2026-11-28T04:41:29Z",
-          "url": "https://github.com/librenms/librenms/pull/21486"
-        },
-        {
           "number": 21433,
           "title": "Context improvements",
           "state": "open",
-          "updated_at": "2026-11-28T04:26:10Z",
+          "updated_at": "2026-11-29T02:26:19Z",
           "url": "https://github.com/librenms/librenms/pull/21433"
         },
         {
-          "number": 21484,
-          "title": "Use the standard refresh component for custom maps",
-          "state": "closed",
-          "updated_at": "2026-11-28T03:58:59Z",
-          "url": "https://github.com/librenms/librenms/pull/21484"
+          "number": 21494,
+          "title": "Ports v2",
+          "state": "open",
+          "updated_at": "2026-11-29T00:32:31Z",
+          "url": "https://github.com/librenms/librenms/pull/21494"
         },
         {
-          "number": 21485,
-          "title": "Additional map editor keyboard shortcuts",
+          "number": 21495,
+          "title": "PMP signal sensors to wireless",
           "state": "closed",
-          "updated_at": "2026-11-28T03:56:46Z",
-          "url": "https://github.com/librenms/librenms/pull/21485"
+          "updated_at": "2026-11-29T00:26:10Z",
+          "url": "https://github.com/librenms/librenms/pull/21495"
+        },
+        {
+          "number": 21492,
+          "title": "APC sensors rewrite",
+          "state": "closed",
+          "updated_at": "2026-11-28T22:09:55Z",
+          "url": "https://github.com/librenms/librenms/pull/21492"
+        },
+        {
+          "number": 21489,
+          "title": "Add BMC SNMP polling method",
+          "state": "open",
+          "updated_at": "2026-11-28T20:55:58Z",
+          "url": "https://github.com/librenms/librenms/pull/21489"
+        },
+        {
+          "number": 21424,
+          "title": "Implement SNMP battery SKU retrieval in Apc",
+          "state": "open",
+          "updated_at": "2026-11-28T20:39:43Z",
+          "url": "https://github.com/librenms/librenms/pull/21424"
         },
         {
           "number": 21000,
           "title": "[arista_eos] Add TransceiverDiscovery support",
           "state": "open",
-          "updated_at": "2026-11-28T02:42:38Z",
+          "updated_at": "2026-11-28T20:39:05Z",
           "url": "https://github.com/librenms/librenms/pull/21000"
         },
         {
-          "number": 19191,
-          "title": "fix(fs-ruijie): correct fsSystemElectricalSourceIsNormal state mappings",
+          "number": 21493,
+          "title": "Improve device add snmp version selection",
           "state": "closed",
-          "updated_at": "2026-11-28T01:19:48Z",
-          "url": "https://github.com/librenms/librenms/pull/19191"
+          "updated_at": "2026-11-28T18:32:04Z",
+          "url": "https://github.com/librenms/librenms/pull/21493"
         },
         {
-          "number": 21480,
-          "title": "Custom Map: batch DataSet updates on refresh",
+          "number": 21491,
+          "title": "geist-watchdog cleanup",
           "state": "closed",
-          "updated_at": "2026-11-28T00:27:14Z",
-          "url": "https://github.com/librenms/librenms/pull/21480"
+          "updated_at": "2026-11-28T18:00:15Z",
+          "url": "https://github.com/librenms/librenms/pull/21491"
         },
         {
-          "number": 21430,
-          "title": "Add validation check and notification for legacy scheduler config options.",
-          "state": "open",
-          "updated_at": "2026-11-28T00:12:52Z",
-          "url": "https://github.com/librenms/librenms/pull/21430"
+          "number": 21490,
+          "title": "Update AVTECH sensor definitions",
+          "state": "closed",
+          "updated_at": "2026-11-28T16:55:35Z",
+          "url": "https://github.com/librenms/librenms/pull/21490"
         },
         {
           "number": 21468,
           "title": "Add Discards port filter and Discarded ports menu entry",
           "state": "open",
-          "updated_at": "2026-11-27T23:23:52Z",
+          "updated_at": "2026-11-28T16:03:00Z",
           "url": "https://github.com/librenms/librenms/pull/21468"
         },
         {
-          "number": 20468,
-          "title": "Improve MikroTik transceiver discovery",
+          "number": 21218,
+          "title": "Add physical switch port UI layout to Inventory tab",
           "state": "open",
-          "updated_at": "2026-11-27T18:03:13Z",
-          "url": "https://github.com/librenms/librenms/pull/20468"
+          "updated_at": "2026-11-28T10:52:59Z",
+          "url": "https://github.com/librenms/librenms/pull/21218"
+        },
+        {
+          "number": 21430,
+          "title": "Add validation check and notification for legacy scheduler config options.",
+          "state": "open",
+          "updated_at": "2026-11-28T08:25:44Z",
+          "url": "https://github.com/librenms/librenms/pull/21430"
+        },
+        {
+          "number": 21488,
+          "title": "cisco sensors walk entity first",
+          "state": "closed",
+          "updated_at": "2026-11-28T08:03:56Z",
+          "url": "https://github.com/librenms/librenms/pull/21488"
+        },
+        {
+          "number": 20774,
+          "title": "Custom Map: add label highlight and label position options",
+          "state": "open",
+          "updated_at": "2026-11-28T07:57:14Z",
+          "url": "https://github.com/librenms/librenms/pull/20774"
+        },
+        {
+          "number": 21486,
+          "title": "Refactor sensors to improve extend-ability",
+          "state": "closed",
+          "updated_at": "2026-11-28T07:41:49Z",
+          "url": "https://github.com/librenms/librenms/pull/21486"
         },
         {
           "number": 21477,
           "title": "Raritan KVM: prefix serial port sensors with port number",
           "state": "open",
-          "updated_at": "2026-11-27T16:09:27Z",
+          "updated_at": "2026-11-28T07:36:27Z",
           "url": "https://github.com/librenms/librenms/pull/21477"
         },
         {
           "number": 21465,
           "title": "Fix ack notes missing from acknowledgement alerts",
           "state": "open",
-          "updated_at": "2026-11-27T15:40:59Z",
+          "updated_at": "2026-11-28T07:35:49Z",
           "url": "https://github.com/librenms/librenms/pull/21465"
         },
         {
-          "number": 21353,
-          "title": "Fix Arista PLR4 optical-lane labels on 100G breakouts",
+          "number": 21487,
+          "title": "Fix test issues",
           "state": "open",
-          "updated_at": "2026-11-27T15:24:03Z",
-          "url": "https://github.com/librenms/librenms/pull/21353"
-        },
-        {
-          "number": 20983,
-          "title": "Add IFOTEC sensors and transceivers",
-          "state": "open",
-          "updated_at": "2026-11-27T15:14:33Z",
-          "url": "https://github.com/librenms/librenms/pull/20983"
-        },
-        {
-          "number": 21478,
-          "title": "Opengear: add serial port state sensors",
-          "state": "closed",
-          "updated_at": "2026-11-27T15:13:48Z",
-          "url": "https://github.com/librenms/librenms/pull/21478"
-        },
-        {
-          "number": 21476,
-          "title": "Refactor VLAN discovery and description handling",
-          "state": "open",
-          "updated_at": "2026-11-27T15:10:57Z",
-          "url": "https://github.com/librenms/librenms/pull/21476"
-        },
-        {
-          "number": 21483,
-          "title": "Netgear: add transceiver discovery and DDM sensors for M4350",
-          "state": "closed",
-          "updated_at": "2026-11-27T15:01:54Z",
-          "url": "https://github.com/librenms/librenms/pull/21483"
-        },
-        {
-          "number": 21482,
-          "title": "Netgear: add transceiver discovery for M4350",
-          "state": "closed",
-          "updated_at": "2026-11-27T14:16:52Z",
-          "url": "https://github.com/librenms/librenms/pull/21482"
-        },
-        {
-          "number": 21475,
-          "title": "Rename route module to routes",
-          "state": "open",
-          "updated_at": "2026-11-27T14:10:33Z",
-          "url": "https://github.com/librenms/librenms/pull/21475"
-        },
-        {
-          "number": 21481,
-          "title": "Add support for IS-IS to V1 API",
-          "state": "closed",
-          "updated_at": "2026-11-27T13:02:51Z",
-          "url": "https://github.com/librenms/librenms/pull/21481"
-        },
-        {
-          "number": 21461,
-          "title": "APIv1 Docs",
-          "state": "closed",
-          "updated_at": "2026-11-27T12:56:47Z",
-          "url": "https://github.com/librenms/librenms/pull/21461"
-        },
-        {
-          "number": 21479,
-          "title": "Added additional IS-IS metrics",
-          "state": "closed",
-          "updated_at": "2026-11-27T11:56:42Z",
-          "url": "https://github.com/librenms/librenms/pull/21479"
-        },
-        {
-          "number": 21464,
-          "title": "Add level metrics to ISIS adjacencies",
-          "state": "closed",
-          "updated_at": "2026-11-27T11:05:27Z",
-          "url": "https://github.com/librenms/librenms/pull/21464"
-        },
-        {
-          "number": 21474,
-          "title": "Remove unused rewrites.php file",
-          "state": "closed",
-          "updated_at": "2026-11-27T07:36:02Z",
-          "url": "https://github.com/librenms/librenms/pull/21474"
-        },
-        {
-          "number": 21473,
-          "title": "Rewrite ATM VP graphs",
-          "state": "closed",
-          "updated_at": "2026-11-27T07:23:53Z",
-          "url": "https://github.com/librenms/librenms/pull/21473"
-        },
-        {
-          "number": 21472,
-          "title": "Rewrite multi-port graph",
-          "state": "closed",
-          "updated_at": "2026-11-27T06:54:39Z",
-          "url": "https://github.com/librenms/librenms/pull/21472"
-        },
-        {
-          "number": 21344,
-          "title": "Don't log cisco-qfp counter changes to the eventlog",
-          "state": "closed",
-          "updated_at": "2026-11-27T06:03:46Z",
-          "url": "https://github.com/librenms/librenms/pull/21344"
+          "updated_at": "2026-11-28T07:30:20Z",
+          "url": "https://github.com/librenms/librenms/pull/21487"
         }
       ],
       "errors": []
@@ -2452,26 +2473,33 @@
       "releases": [],
       "pull_requests": [
         {
-          "number": 2683,
-          "title": "docs(roadmap): #2220 was re-verified — record what it showed and the measured residual",
+          "number": 2684,
+          "title": "docs: TESTING.md — what every CI gate checks, and what it misses",
           "state": "open",
-          "updated_at": "2026-11-27T09:27:56Z",
-          "url": "https://github.com/ESPresense/ESPresense/pull/2683"
+          "updated_at": "2026-11-28T15:40:26Z",
+          "url": "https://github.com/ESPresense/ESPresense/pull/2684"
         }
       ],
       "errors": []
     },
     {
       "repository": "LMS-Community/slimserver",
-      "commits": [],
+      "commits": [
+        {
+          "sha": "4e4ef365c30ecb067be372d410291c92235becfb",
+          "message": "Add a proxy module to allow SP based players to fetch applets from a https URL, even though the devices don't support https.",
+          "date": "2026-11-29T00:05:09Z",
+          "url": "https://github.com/LMS-Community/slimserver/commit/4e4ef365c30ecb067be372d410291c92235becfb"
+        }
+      ],
       "releases": [],
       "pull_requests": [
         {
-          "number": 1685,
-          "title": "MusicMagic: don't double-encode non-ASCII paths when asking MusicIP about a track",
+          "number": 1740,
+          "title": "Fix Radio France podcasts (remote mp4 with an empty atom before mdat)",
           "state": "open",
-          "updated_at": "2026-11-27T20:19:27Z",
-          "url": "https://github.com/LMS-Community/slimserver/pull/1685"
+          "updated_at": "2026-11-28T23:18:28Z",
+          "url": "https://github.com/LMS-Community/slimserver/pull/1740"
         }
       ],
       "errors": []
@@ -2482,96 +2510,11 @@
       "releases": [],
       "pull_requests": [
         {
-          "number": 5867,
-          "title": "Bump github/codeql-action from 4.39.3 to 4.39.4 in the actions-deps group",
-          "state": "open",
-          "updated_at": "2026-11-27T11:03:41Z",
-          "url": "https://github.com/Devolutions/UniGetUI/pull/5867"
-        },
-        {
-          "number": 5866,
-          "title": "Translate missing strings in 59 languages",
-          "state": "open",
-          "updated_at": "2026-11-27T06:40:28Z",
-          "url": "https://github.com/Devolutions/UniGetUI/pull/5866"
-        },
-        {
           "number": 5801,
           "title": "Add a uv package manager for Python CLI tools",
           "state": "open",
-          "updated_at": "2026-11-27T06:34:55Z",
+          "updated_at": "2026-11-28T07:40:04Z",
           "url": "https://github.com/Devolutions/UniGetUI/pull/5801"
-        }
-      ],
-      "errors": []
-    },
-    {
-      "repository": "TechnitiumSoftware/DnsServer",
-      "commits": [],
-      "releases": [],
-      "pull_requests": [
-        {
-          "number": 2318,
-          "title": "DB Performance Overhead in App.cs",
-          "state": "open",
-          "updated_at": "2026-11-27T15:22:04Z",
-          "url": "https://github.com/TechnitiumSoftware/DnsServer/pull/2318"
-        },
-        {
-          "number": 2316,
-          "title": "App.cs PostgreSQL Performance Tuning",
-          "state": "closed",
-          "updated_at": "2026-11-27T14:11:27Z",
-          "url": "https://github.com/TechnitiumSoftware/DnsServer/pull/2316"
-        },
-        {
-          "number": 2317,
-          "title": "Create dnsApp.config",
-          "state": "closed",
-          "updated_at": "2026-11-27T14:09:27Z",
-          "url": "https://github.com/TechnitiumSoftware/DnsServer/pull/2317"
-        }
-      ],
-      "errors": []
-    },
-    {
-      "repository": "timlaing/modbus_local_gateway",
-      "commits": [
-        {
-          "sha": "c8db0fdbcf830f2fe1b1052c6bf8a8a45cf5a766",
-          "message": "chore(deps): bump release-drafter/release-drafter from 7.10.0 to 7.11.0 (#424)",
-          "date": "2026-11-27T19:14:55Z",
-          "url": "https://github.com/timlaing/modbus_local_gateway/commit/c8db0fdbcf830f2fe1b1052c6bf8a8a45cf5a766"
-        },
-        {
-          "sha": "00f6fbb3082fd9f9b2c1f728c1b118c7d1cd79af",
-          "message": "chore(deps): bump tox from 4.67.13 to 4.67.15 (#425)",
-          "date": "2026-11-27T19:14:49Z",
-          "url": "https://github.com/timlaing/modbus_local_gateway/commit/00f6fbb3082fd9f9b2c1f728c1b118c7d1cd79af"
-        }
-      ],
-      "releases": [],
-      "pull_requests": [
-        {
-          "number": 426,
-          "title": "chore(deps): bump tox from 4.67.15 to 4.67.16",
-          "state": "open",
-          "updated_at": "2026-11-27T23:46:10Z",
-          "url": "https://github.com/timlaing/modbus_local_gateway/pull/426"
-        },
-        {
-          "number": 424,
-          "title": "chore(deps): bump release-drafter/release-drafter from 7.10.0 to 7.11.0",
-          "state": "closed",
-          "updated_at": "2026-11-27T19:14:59Z",
-          "url": "https://github.com/timlaing/modbus_local_gateway/pull/424"
-        },
-        {
-          "number": 425,
-          "title": "chore(deps): bump tox from 4.67.13 to 4.67.15",
-          "state": "closed",
-          "updated_at": "2026-11-27T19:14:53Z",
-          "url": "https://github.com/timlaing/modbus_local_gateway/pull/425"
         }
       ],
       "errors": []
@@ -2585,7 +2528,7 @@
           "number": 281,
           "title": "Enable Vue Web UI in TVHeadend builds",
           "state": "open",
-          "updated_at": "2026-11-27T18:29:10Z",
+          "updated_at": "2026-11-28T17:25:46Z",
           "url": "https://github.com/linuxserver/docker-tvheadend/pull/281"
         }
       ],
