@@ -1,22 +1,142 @@
 {
   "username": "Galileo77",
-  "generated_at": "2026-12-02T06:00:11.346221+00:00",
-  "period_start": "2026-12-01T06:00:11.346221+00:00",
-  "period_end": "2026-12-02T06:00:11.346221+00:00",
+  "generated_at": "2026-12-02T10:07:11.871206+00:00",
+  "period_start": "2026-12-01T10:07:11.871206+00:00",
+  "period_end": "2026-12-02T10:07:11.871206+00:00",
   "total_repositories": 47,
   "checked_repositories": 47,
   "failed_repositories": [],
   "complete": true,
   "repositories_with_changes": 31,
   "statistics": {
-    "commits": 148,
-    "releases": 3,
-    "pull_requests": 306
+    "commits": 162,
+    "releases": 2,
+    "pull_requests": 264
   },
   "repositories": [
     {
       "repository": "frenck/spook",
       "commits": [
+        {
+          "sha": "16b5d706cbfff02a45f9ff6ad027ae49015b75e9",
+          "message": "⬆️ Update dependency @vitejs/plugin-vue to v6.1.1 (#2407)",
+          "date": "2026-12-02T09:13:04Z",
+          "url": "https://github.com/frenck/spook/commit/16b5d706cbfff02a45f9ff6ad027ae49015b75e9"
+        },
+        {
+          "sha": "f4150d1b7dad133824f8b3bf4e16ad4166cd888f",
+          "message": "⬆️ Update dependency @playwright/test to v1.65.2 (#2372)",
+          "date": "2026-12-02T09:11:33Z",
+          "url": "https://github.com/frenck/spook/commit/f4150d1b7dad133824f8b3bf4e16ad4166cd888f"
+        },
+        {
+          "sha": "7b4f4abc94d5f6900a957ba6358642dd8f8055e6",
+          "message": "Report templates in template entities that can never pass (#2422)",
+          "date": "2026-12-02T09:03:03Z",
+          "url": "https://github.com/frenck/spook/commit/7b4f4abc94d5f6900a957ba6358642dd8f8055e6"
+        },
+        {
+          "sha": "e0cf4241a081d30ff43725e303abb3f5131b4578",
+          "message": "Find Matic robots and Salt Sentry sensors, with an underscore in their service type (#2421)",
+          "date": "2026-12-02T08:53:59Z",
+          "url": "https://github.com/frenck/spook/commit/e0cf4241a081d30ff43725e303abb3f5131b4578"
+        },
+        {
+          "sha": "7deb6199d96ae8cf4f06f72480d5b8e22b6d1803",
+          "message": "Let the happiness checks that wait a day wait the hours you set (#2419)",
+          "date": "2026-12-02T08:39:57Z",
+          "url": "https://github.com/frenck/spook/commit/7deb6199d96ae8cf4f06f72480d5b8e22b6d1803"
+        },
+        {
+          "sha": "8e28917be60e23690ee9eaba1a2f263c3d2c30f6",
+          "message": "Let discovery rules check names, TXT parts, host names, addresses and SSDP fields (#2418)",
+          "date": "2026-12-02T08:36:55Z",
+          "url": "https://github.com/frenck/spook/commit/8e28917be60e23690ee9eaba1a2f263c3d2c30f6"
+        },
+        {
+          "sha": "f262b04ad9b00ec713527e960d2e61bfae207cc2",
+          "message": "Let assistants create, update and delete helpers (#2416)",
+          "date": "2026-12-02T08:17:37Z",
+          "url": "https://github.com/frenck/spook/commit/f262b04ad9b00ec713527e960d2e61bfae207cc2"
+        },
+        {
+          "sha": "b78fd31654e3ed773dfe13acedddad8a7ea56e42",
+          "message": "Report states template entities use that their entities are never in (#2414)",
+          "date": "2026-12-02T08:14:12Z",
+          "url": "https://github.com/frenck/spook/commit/b78fd31654e3ed773dfe13acedddad8a7ea56e42"
+        },
+        {
+          "sha": "10fa8a39469641158bbbaf68d9ca845df66e8bc7",
+          "message": "Count card templates at the dashboard root as use (#2412)",
+          "date": "2026-12-02T08:13:06Z",
+          "url": "https://github.com/frenck/spook/commit/10fa8a39469641158bbbaf68d9ca845df66e8bc7"
+        },
+        {
+          "sha": "cc94ff964c42c8e2787f15270da28b219800e03b",
+          "message": "Read the devices the markdown card's template looks up (#2402)",
+          "date": "2026-12-02T08:10:45Z",
+          "url": "https://github.com/frenck/spook/commit/cc94ff964c42c8e2787f15270da28b219800e03b"
+        },
+        {
+          "sha": "9865f91146c78450c606f6c4429f3714557897f6",
+          "message": "Find 106 more devices that need an integration from the Marketplace (#2410)",
+          "date": "2026-12-02T08:07:46Z",
+          "url": "https://github.com/frenck/spook/commit/9865f91146c78450c606f6c4429f3714557897f6"
+        },
+        {
+          "sha": "60b9008eb5ee2d44aff6889f8d1c1aede936a70b",
+          "message": "Let the tidiness repairs give something new the days you set (#2403)",
+          "date": "2026-12-02T08:02:42Z",
+          "url": "https://github.com/frenck/spook/commit/60b9008eb5ee2d44aff6889f8d1c1aede936a70b"
+        },
+        {
+          "sha": "2054dfb8cc2c50bc893aeaeeb973edffd0ca8466",
+          "message": "Bring the happiness counts in line after merges that crossed (#2415)",
+          "date": "2026-12-02T07:39:51Z",
+          "url": "https://github.com/frenck/spook/commit/2054dfb8cc2c50bc893aeaeeb973edffd0ca8466"
+        },
+        {
+          "sha": "68edd63891aba7ce9aa6dfddd75c5bccbd5e4f08",
+          "message": "Report solar forecasts in the energy settings whose entry was removed (#2383)",
+          "date": "2026-12-02T07:02:43Z",
+          "url": "https://github.com/frenck/spook/commit/68edd63891aba7ce9aa6dfddd75c5bccbd5e4f08"
+        },
+        {
+          "sha": "1d92cdaf40c6057bc927ba042e5b0497d0f45870",
+          "message": "Report templates in state values Home Assistant never renders (#2404)",
+          "date": "2026-12-02T06:56:06Z",
+          "url": "https://github.com/frenck/spook/commit/1d92cdaf40c6057bc927ba042e5b0497d0f45870"
+        },
+        {
+          "sha": "195b2ac2f47b90fc2a41d515bf916799fb43eb7b",
+          "message": "Report devices template entities use that do not exist (#2406)",
+          "date": "2026-12-02T06:52:09Z",
+          "url": "https://github.com/frenck/spook/commit/195b2ac2f47b90fc2a41d515bf916799fb43eb7b"
+        },
+        {
+          "sha": "2201184c3a832969ef93f27f19621fb49e236e21",
+          "message": "Take a state under a `not` as a guard, in automations and dashboards (#2386)",
+          "date": "2026-12-02T06:49:24Z",
+          "url": "https://github.com/frenck/spook/commit/2201184c3a832969ef93f27f19621fb49e236e21"
+        },
+        {
+          "sha": "e7d951cbca6a921c12c263910d434879e49dc107",
+          "message": "Report YAML helpers built on an entity that does not exist (#2389)",
+          "date": "2026-12-02T06:48:53Z",
+          "url": "https://github.com/frenck/spook/commit/e7d951cbca6a921c12c263910d434879e49dc107"
+        },
+        {
+          "sha": "2520fd2ae3eeb14ef69243d7ab465088a586dc85",
+          "message": "Start Home Assistant only in the tests that use it, run them in parallel (#2399)",
+          "date": "2026-12-02T06:47:32Z",
+          "url": "https://github.com/frenck/spook/commit/2520fd2ae3eeb14ef69243d7ab465088a586dc85"
+        },
+        {
+          "sha": "852c5e452dee99c2ffcd17f8e1232eb9507e1f26",
+          "message": "Bring the corpus snapshots and happiness counts in line with main (#2405)",
+          "date": "2026-12-02T06:26:25Z",
+          "url": "https://github.com/frenck/spook/commit/852c5e452dee99c2ffcd17f8e1232eb9507e1f26"
+        },
         {
           "sha": "fc4749bd4ce5b1a859276f8611dac26c39196dba",
           "message": "Count templates and dashboards as use for empty areas, floors and labels (#2390)",
@@ -388,130 +508,254 @@
           "message": "Let assistants search the home by what people call things (#2327)",
           "date": "2026-12-01T10:32:34Z",
           "url": "https://github.com/frenck/spook/commit/aaeea544a3d1724bfa131621f429c06dacac7b7b"
-        },
-        {
-          "sha": "b4d901d1e9c8047916d08090682a26d4b99ab868",
-          "message": "Show what moved Spook's happiness, and why, on a timeline in the panel (#2328)",
-          "date": "2026-12-01T10:01:50Z",
-          "url": "https://github.com/frenck/spook/commit/b4d901d1e9c8047916d08090682a26d4b99ab868"
-        },
-        {
-          "sha": "6755c1ea0a901534c7cd4a194d73d04ce7a6abd9",
-          "message": "Find devices that need an integration from the Marketplace, over SSDP (#2333)",
-          "date": "2026-12-01T09:58:46Z",
-          "url": "https://github.com/frenck/spook/commit/6755c1ea0a901534c7cd4a194d73d04ce7a6abd9"
-        },
-        {
-          "sha": "ba6ffc608ce463eeec88f5539eacb98bd12e667d",
-          "message": "Add the Paper theme: ink on warm paper, a calm theme to read by (#2331)",
-          "date": "2026-12-01T09:53:09Z",
-          "url": "https://github.com/frenck/spook/commit/ba6ffc608ce463eeec88f5539eacb98bd12e667d"
-        },
-        {
-          "sha": "1be8db7d2e4fb8fcfc74e421b48341d4fa0e8509",
-          "message": "Stack see-through layers in the theme test without rounding in between (#2326)",
-          "date": "2026-12-01T08:55:14Z",
-          "url": "https://github.com/frenck/spook/commit/1be8db7d2e4fb8fcfc74e421b48341d4fa0e8509"
-        },
-        {
-          "sha": "726aec02ea3caaf83b4c1ee09f42b57b681dcbbd",
-          "message": "Add the Blueprint theme: white lines on blueprint blue, a whiteprint by day (#2324)",
-          "date": "2026-12-01T08:06:40Z",
-          "url": "https://github.com/frenck/spook/commit/726aec02ea3caaf83b4c1ee09f42b57b681dcbbd"
-        },
-        {
-          "sha": "65aebed3b17a11a0bd2b8cd70db663b6dee302b8",
-          "message": "Find devices that need an integration from the Marketplace, over zeroconf (#2319)",
-          "date": "2026-12-01T08:06:07Z",
-          "url": "https://github.com/frenck/spook/commit/65aebed3b17a11a0bd2b8cd70db663b6dee302b8"
-        },
-        {
-          "sha": "2bf2cb7fe580403be177a7fd72d3fcb8e125bec3",
-          "message": "Let assistants know who is who, and where (#2321)",
-          "date": "2026-12-01T07:25:13Z",
-          "url": "https://github.com/frenck/spook/commit/2bf2cb7fe580403be177a7fd72d3fcb8e125bec3"
-        },
-        {
-          "sha": "8570332098957a2be3736f41ab14c2379163de32",
-          "message": "Add the Phosphor theme: green on black, like an old terminal (#2323)",
-          "date": "2026-12-01T07:10:01Z",
-          "url": "https://github.com/frenck/spook/commit/8570332098957a2be3736f41ab14c2379163de32"
-        },
-        {
-          "sha": "303dbd9574208b6b3c960b78117c621211db968e",
-          "message": "Point out custom integrations that nothing uses, two weeks after install (#2314)",
-          "date": "2026-12-01T06:59:38Z",
-          "url": "https://github.com/frenck/spook/commit/303dbd9574208b6b3c960b78117c621211db968e"
-        },
-        {
-          "sha": "e299d0ef0d634da6650129bdbc9a2d6077aa69ac",
-          "message": "Report what labels, floor_id and floor_name find nothing for (#2322)",
-          "date": "2026-12-01T06:57:41Z",
-          "url": "https://github.com/frenck/spook/commit/e299d0ef0d634da6650129bdbc9a2d6077aa69ac"
-        },
-        {
-          "sha": "d99defa6bd275aba50067f09ed633e6bca2d8c31",
-          "message": "Show what would cheer Spook up most on the panel's Overview, with the way to each thing (#2320)",
-          "date": "2026-12-01T06:45:39Z",
-          "url": "https://github.com/frenck/spook/commit/d99defa6bd275aba50067f09ed633e6bca2d8c31"
-        },
-        {
-          "sha": "19315fc53ceaaa5e51539fab8d6642e5ed3bc06b",
-          "message": "⬆️ Update dependency node to v26.14.0 (#2317)",
-          "date": "2026-12-01T06:14:11Z",
-          "url": "https://github.com/frenck/spook/commit/19315fc53ceaaa5e51539fab8d6642e5ed3bc06b"
         }
       ],
       "releases": [],
       "pull_requests": [
         {
-          "number": 2408,
-          "title": "⬆️ Update dependency vite to v8.4.1",
+          "number": 2411,
+          "title": "Draw your own icons from SVG files with my:",
           "state": "open",
-          "updated_at": "2026-12-02T05:01:19Z",
-          "url": "https://github.com/frenck/spook/pull/2408"
+          "updated_at": "2026-12-02T10:06:25Z",
+          "url": "https://github.com/frenck/spook/pull/2411"
+        },
+        {
+          "number": 2424,
+          "title": "Add a mobile_app.ask action",
+          "state": "open",
+          "updated_at": "2026-12-02T09:40:19Z",
+          "url": "https://github.com/frenck/spook/pull/2424"
+        },
+        {
+          "number": 2413,
+          "title": "Add a recurring task helper",
+          "state": "open",
+          "updated_at": "2026-12-02T09:37:43Z",
+          "url": "https://github.com/frenck/spook/pull/2413"
+        },
+        {
+          "number": 2281,
+          "title": "⬆️ Lock file maintenance",
+          "state": "open",
+          "updated_at": "2026-12-02T09:27:05Z",
+          "url": "https://github.com/frenck/spook/pull/2281"
+        },
+        {
+          "number": 2201,
+          "title": "⬆️ Update dependency typescript to v7",
+          "state": "open",
+          "updated_at": "2026-12-02T09:26:11Z",
+          "url": "https://github.com/frenck/spook/pull/2201"
+        },
+        {
+          "number": 2401,
+          "title": "⬆️ Update dependency pyturbojpeg to v2",
+          "state": "open",
+          "updated_at": "2026-12-02T09:26:03Z",
+          "url": "https://github.com/frenck/spook/pull/2401"
+        },
+        {
+          "number": 2400,
+          "title": "⬆️ Update dependency hap-python to v5.2.0",
+          "state": "open",
+          "updated_at": "2026-12-02T09:25:55Z",
+          "url": "https://github.com/frenck/spook/pull/2400"
         },
         {
           "number": 2394,
           "title": "⬆️ Update dependency @nuxtjs/sitemap to v9.3.0",
           "state": "open",
-          "updated_at": "2026-12-02T05:01:17Z",
+          "updated_at": "2026-12-02T09:25:30Z",
           "url": "https://github.com/frenck/spook/pull/2394"
+        },
+        {
+          "number": 2409,
+          "title": "⬆️ Update actions/setup-node action to v7.2.0",
+          "state": "open",
+          "updated_at": "2026-12-02T09:25:22Z",
+          "url": "https://github.com/frenck/spook/pull/2409"
+        },
+        {
+          "number": 2408,
+          "title": "⬆️ Update dependency vite to v8.4.1",
+          "state": "open",
+          "updated_at": "2026-12-02T09:25:08Z",
+          "url": "https://github.com/frenck/spook/pull/2408"
+        },
+        {
+          "number": 2371,
+          "title": "⬆️ Update astral-sh/setup-uv action to v10.4.1",
+          "state": "open",
+          "updated_at": "2026-12-02T09:24:50Z",
+          "url": "https://github.com/frenck/spook/pull/2371"
         },
         {
           "number": 2407,
           "title": "⬆️ Update dependency @vitejs/plugin-vue to v6.1.1",
-          "state": "open",
-          "updated_at": "2026-12-02T05:01:07Z",
+          "state": "closed",
+          "updated_at": "2026-12-02T09:13:07Z",
           "url": "https://github.com/frenck/spook/pull/2407"
         },
         {
-          "number": 2404,
-          "title": "Report templates in state values Home Assistant never renders",
+          "number": 2423,
+          "title": "Let failed integrations wait the minutes you set before they show and count",
           "state": "open",
-          "updated_at": "2026-12-02T02:37:24Z",
-          "url": "https://github.com/frenck/spook/pull/2404"
+          "updated_at": "2026-12-02T09:12:50Z",
+          "url": "https://github.com/frenck/spook/pull/2423"
         },
         {
-          "number": 2405,
-          "title": "Bring the corpus snapshots and happiness counts in line with main",
-          "state": "open",
-          "updated_at": "2026-12-02T02:22:29Z",
-          "url": "https://github.com/frenck/spook/pull/2405"
+          "number": 2372,
+          "title": "⬆️ Update dependency @playwright/test to v1.65.2",
+          "state": "closed",
+          "updated_at": "2026-12-02T09:11:37Z",
+          "url": "https://github.com/frenck/spook/pull/2372"
         },
         {
-          "number": 2406,
-          "title": "Report devices template entities use that do not exist",
+          "number": 2420,
+          "title": "Count what a decluttering card fills in as use",
           "state": "open",
-          "updated_at": "2026-12-02T02:09:00Z",
-          "url": "https://github.com/frenck/spook/pull/2406"
+          "updated_at": "2026-12-02T09:04:32Z",
+          "url": "https://github.com/frenck/spook/pull/2420"
+        },
+        {
+          "number": 2422,
+          "title": "Report templates in template entities that can never pass",
+          "state": "closed",
+          "updated_at": "2026-12-02T09:03:08Z",
+          "url": "https://github.com/frenck/spook/pull/2422"
+        },
+        {
+          "number": 2421,
+          "title": "Find Matic robots and Salt Sentry sensors, with an underscore in their service type",
+          "state": "closed",
+          "updated_at": "2026-12-02T08:54:03Z",
+          "url": "https://github.com/frenck/spook/pull/2421"
+        },
+        {
+          "number": 2419,
+          "title": "Let the happiness checks that wait a day wait the hours you set",
+          "state": "closed",
+          "updated_at": "2026-12-02T08:40:02Z",
+          "url": "https://github.com/frenck/spook/pull/2419"
+        },
+        {
+          "number": 2417,
+          "title": "Let assistants find the helper that fits, and list the ones there are",
+          "state": "open",
+          "updated_at": "2026-12-02T08:39:31Z",
+          "url": "https://github.com/frenck/spook/pull/2417"
+        },
+        {
+          "number": 2418,
+          "title": "Let discovery rules check names, TXT parts, host names, addresses and SSDP fields",
+          "state": "closed",
+          "updated_at": "2026-12-02T08:36:59Z",
+          "url": "https://github.com/frenck/spook/pull/2418"
+        },
+        {
+          "number": 2416,
+          "title": "Let assistants create, update and delete helpers",
+          "state": "closed",
+          "updated_at": "2026-12-02T08:17:40Z",
+          "url": "https://github.com/frenck/spook/pull/2416"
+        },
+        {
+          "number": 2414,
+          "title": "Report states template entities use that their entities are never in",
+          "state": "closed",
+          "updated_at": "2026-12-02T08:14:16Z",
+          "url": "https://github.com/frenck/spook/pull/2414"
+        },
+        {
+          "number": 2412,
+          "title": "Count card templates at the dashboard root as use",
+          "state": "closed",
+          "updated_at": "2026-12-02T08:13:10Z",
+          "url": "https://github.com/frenck/spook/pull/2412"
         },
         {
           "number": 2402,
           "title": "Read the devices the markdown card's template looks up",
-          "state": "open",
-          "updated_at": "2026-12-02T02:06:57Z",
+          "state": "closed",
+          "updated_at": "2026-12-02T08:10:48Z",
           "url": "https://github.com/frenck/spook/pull/2402"
+        },
+        {
+          "number": 2410,
+          "title": "Find 106 more devices that need an integration from the Marketplace",
+          "state": "closed",
+          "updated_at": "2026-12-02T08:07:50Z",
+          "url": "https://github.com/frenck/spook/pull/2410"
+        },
+        {
+          "number": 2403,
+          "title": "Let the tidiness repairs give something new the days you set",
+          "state": "closed",
+          "updated_at": "2026-12-02T08:02:46Z",
+          "url": "https://github.com/frenck/spook/pull/2403"
+        },
+        {
+          "number": 2384,
+          "title": "Add a count helper: how many lights are on, windows open, things unavailable",
+          "state": "open",
+          "updated_at": "2026-12-02T07:49:33Z",
+          "url": "https://github.com/frenck/spook/pull/2384"
+        },
+        {
+          "number": 2415,
+          "title": "Bring the happiness counts in line after merges that crossed",
+          "state": "closed",
+          "updated_at": "2026-12-02T07:39:55Z",
+          "url": "https://github.com/frenck/spook/pull/2415"
+        },
+        {
+          "number": 2383,
+          "title": "Report solar forecasts in the energy settings whose entry was removed",
+          "state": "closed",
+          "updated_at": "2026-12-02T07:02:47Z",
+          "url": "https://github.com/frenck/spook/pull/2383"
+        },
+        {
+          "number": 2404,
+          "title": "Report templates in state values Home Assistant never renders",
+          "state": "closed",
+          "updated_at": "2026-12-02T06:56:11Z",
+          "url": "https://github.com/frenck/spook/pull/2404"
+        },
+        {
+          "number": 2406,
+          "title": "Report devices template entities use that do not exist",
+          "state": "closed",
+          "updated_at": "2026-12-02T06:52:14Z",
+          "url": "https://github.com/frenck/spook/pull/2406"
+        },
+        {
+          "number": 2386,
+          "title": "Take a state under a `not` as a guard, in automations and dashboards",
+          "state": "closed",
+          "updated_at": "2026-12-02T06:49:27Z",
+          "url": "https://github.com/frenck/spook/pull/2386"
+        },
+        {
+          "number": 2389,
+          "title": "Report YAML helpers built on an entity that does not exist",
+          "state": "closed",
+          "updated_at": "2026-12-02T06:48:57Z",
+          "url": "https://github.com/frenck/spook/pull/2389"
+        },
+        {
+          "number": 2399,
+          "title": "Start Home Assistant only in the tests that use it, run them in parallel",
+          "state": "closed",
+          "updated_at": "2026-12-02T06:47:36Z",
+          "url": "https://github.com/frenck/spook/pull/2399"
+        },
+        {
+          "number": 2405,
+          "title": "Bring the corpus snapshots and happiness counts in line with main",
+          "state": "closed",
+          "updated_at": "2026-12-02T06:26:29Z",
+          "url": "https://github.com/frenck/spook/pull/2405"
         },
         {
           "number": 2390,
@@ -521,88 +765,11 @@
           "url": "https://github.com/frenck/spook/pull/2390"
         },
         {
-          "number": 2403,
-          "title": "Let the tidiness repairs give something new the days you set",
-          "state": "open",
-          "updated_at": "2026-12-02T01:55:04Z",
-          "url": "https://github.com/frenck/spook/pull/2403"
-        },
-        {
-          "number": 2281,
-          "title": "⬆️ Lock file maintenance",
-          "state": "open",
-          "updated_at": "2026-12-02T01:51:47Z",
-          "url": "https://github.com/frenck/spook/pull/2281"
-        },
-        {
-          "number": 2201,
-          "title": "⬆️ Update dependency typescript to v7",
-          "state": "open",
-          "updated_at": "2026-12-02T01:50:34Z",
-          "url": "https://github.com/frenck/spook/pull/2201"
-        },
-        {
-          "number": 2401,
-          "title": "⬆️ Update dependency pyturbojpeg to v2",
-          "state": "open",
-          "updated_at": "2026-12-02T01:50:24Z",
-          "url": "https://github.com/frenck/spook/pull/2401"
-        },
-        {
-          "number": 2400,
-          "title": "⬆️ Update dependency hap-python to v5.2.0",
-          "state": "open",
-          "updated_at": "2026-12-02T01:50:20Z",
-          "url": "https://github.com/frenck/spook/pull/2400"
-        },
-        {
-          "number": 2372,
-          "title": "⬆️ Update dependency @playwright/test to v1.65.2",
-          "state": "open",
-          "updated_at": "2026-12-02T01:49:52Z",
-          "url": "https://github.com/frenck/spook/pull/2372"
-        },
-        {
-          "number": 2371,
-          "title": "⬆️ Update astral-sh/setup-uv action to v10.4.1",
-          "state": "open",
-          "updated_at": "2026-12-02T01:49:24Z",
-          "url": "https://github.com/frenck/spook/pull/2371"
-        },
-        {
-          "number": 2383,
-          "title": "Report solar forecasts in the energy settings whose entry was removed",
-          "state": "open",
-          "updated_at": "2026-12-02T01:48:59Z",
-          "url": "https://github.com/frenck/spook/pull/2383"
-        },
-        {
-          "number": 2386,
-          "title": "Take a state under a `not` as a guard, in automations and dashboards",
-          "state": "open",
-          "updated_at": "2026-12-02T01:44:51Z",
-          "url": "https://github.com/frenck/spook/pull/2386"
-        },
-        {
-          "number": 2399,
-          "title": "Start Home Assistant only in the tests that use it, run them in parallel",
-          "state": "open",
-          "updated_at": "2026-12-02T01:44:32Z",
-          "url": "https://github.com/frenck/spook/pull/2399"
-        },
-        {
           "number": 2387,
           "title": "Offer to replace a group member that was renamed",
           "state": "closed",
           "updated_at": "2026-12-02T01:40:45Z",
           "url": "https://github.com/frenck/spook/pull/2387"
-        },
-        {
-          "number": 2389,
-          "title": "Report YAML helpers built on an entity that does not exist",
-          "state": "open",
-          "updated_at": "2026-12-02T01:36:30Z",
-          "url": "https://github.com/frenck/spook/pull/2389"
         },
         {
           "number": 2380,
@@ -687,13 +854,6 @@
           "state": "closed",
           "updated_at": "2026-12-02T00:59:20Z",
           "url": "https://github.com/frenck/spook/pull/2398"
-        },
-        {
-          "number": 2384,
-          "title": "Add a count helper: how many lights are on, windows open, things unavailable",
-          "state": "open",
-          "updated_at": "2026-12-01T23:50:07Z",
-          "url": "https://github.com/frenck/spook/pull/2384"
         },
         {
           "number": 2382,
@@ -1044,90 +1204,6 @@
           "state": "closed",
           "updated_at": "2026-12-01T10:32:39Z",
           "url": "https://github.com/frenck/spook/pull/2327"
-        },
-        {
-          "number": 2328,
-          "title": "Show what moved Spook's happiness, and why, on a timeline in the panel",
-          "state": "closed",
-          "updated_at": "2026-12-01T10:01:54Z",
-          "url": "https://github.com/frenck/spook/pull/2328"
-        },
-        {
-          "number": 2333,
-          "title": "Find devices that need an integration from the Marketplace, over SSDP",
-          "state": "closed",
-          "updated_at": "2026-12-01T09:58:50Z",
-          "url": "https://github.com/frenck/spook/pull/2333"
-        },
-        {
-          "number": 2331,
-          "title": "Add the Paper theme: ink on warm paper, a calm theme to read by",
-          "state": "closed",
-          "updated_at": "2026-12-01T09:53:13Z",
-          "url": "https://github.com/frenck/spook/pull/2331"
-        },
-        {
-          "number": 2326,
-          "title": "Stack see-through layers in the theme test without rounding in between",
-          "state": "closed",
-          "updated_at": "2026-12-01T08:55:18Z",
-          "url": "https://github.com/frenck/spook/pull/2326"
-        },
-        {
-          "number": 2324,
-          "title": "Add the Blueprint theme: white lines on blueprint blue, a whiteprint by day",
-          "state": "closed",
-          "updated_at": "2026-12-01T08:06:44Z",
-          "url": "https://github.com/frenck/spook/pull/2324"
-        },
-        {
-          "number": 2319,
-          "title": "Find devices that need an integration from the Marketplace, over zeroconf",
-          "state": "closed",
-          "updated_at": "2026-12-01T08:06:11Z",
-          "url": "https://github.com/frenck/spook/pull/2319"
-        },
-        {
-          "number": 2321,
-          "title": "Let assistants know who is who, and where",
-          "state": "closed",
-          "updated_at": "2026-12-01T07:25:17Z",
-          "url": "https://github.com/frenck/spook/pull/2321"
-        },
-        {
-          "number": 2323,
-          "title": "Add the Phosphor theme: green on black, like an old terminal",
-          "state": "closed",
-          "updated_at": "2026-12-01T07:10:05Z",
-          "url": "https://github.com/frenck/spook/pull/2323"
-        },
-        {
-          "number": 2314,
-          "title": "Point out custom integrations that nothing uses, two weeks after install",
-          "state": "closed",
-          "updated_at": "2026-12-01T06:59:42Z",
-          "url": "https://github.com/frenck/spook/pull/2314"
-        },
-        {
-          "number": 2322,
-          "title": "Report what labels, floor_id and floor_name find nothing for",
-          "state": "closed",
-          "updated_at": "2026-12-01T06:57:46Z",
-          "url": "https://github.com/frenck/spook/pull/2322"
-        },
-        {
-          "number": 2320,
-          "title": "Show what would cheer Spook up most on the panel's Overview, with the way to each thing",
-          "state": "closed",
-          "updated_at": "2026-12-01T06:45:42Z",
-          "url": "https://github.com/frenck/spook/pull/2320"
-        },
-        {
-          "number": 2317,
-          "title": "⬆️ Update dependency node to v26.14.0",
-          "state": "closed",
-          "updated_at": "2026-12-01T06:14:15Z",
-          "url": "https://github.com/frenck/spook/pull/2317"
         }
       ],
       "errors": []
@@ -1206,6 +1282,54 @@
       "repository": "laberning/home_io_control",
       "commits": [
         {
+          "sha": "6689fc3ce917e5a81881df03022288248abba18f",
+          "message": "fix(tuning): default the wake-up to 510 ms and warn from 520 ms",
+          "date": "2026-12-02T07:49:01Z",
+          "url": "https://github.com/laberning/home_io_control/commit/6689fc3ce917e5a81881df03022288248abba18f"
+        },
+        {
+          "sha": "168f99a48c701c7f0d056503b91f91caf3dbac36",
+          "message": "fix(heater): refuse an action function the device kind lacks, control repeats by length",
+          "date": "2026-12-02T06:27:26Z",
+          "url": "https://github.com/laberning/home_io_control/commit/168f99a48c701c7f0d056503b91f91caf3dbac36"
+        },
+        {
+          "sha": "f885a05506067b41a533293a090302f31287ac87",
+          "message": "fix(oneway): warn when the wake-up is too long for a Somfy one-way receiver",
+          "date": "2026-12-02T01:07:29Z",
+          "url": "https://github.com/laberning/home_io_control/commit/f885a05506067b41a533293a090302f31287ac87"
+        },
+        {
+          "sha": "5616ee07739aef91bd6c6d161c9d3e3a5e3587bb",
+          "message": "feat(climate): switch a towel dryer's central-heating mode",
+          "date": "2026-12-02T00:35:18Z",
+          "url": "https://github.com/laberning/home_io_control/commit/5616ee07739aef91bd6c6d161c9d3e3a5e3587bb"
+        },
+        {
+          "sha": "eab9286997a219140e91c091622072e20b1c962f",
+          "message": "feat(climate): set a towel dryer's boost and drying durations",
+          "date": "2026-12-01T23:48:26Z",
+          "url": "https://github.com/laberning/home_io_control/commit/eab9286997a219140e91c091622072e20b1c962f"
+        },
+        {
+          "sha": "98f1ca5d195127b4dff4681eab1826ac1c87609a",
+          "message": "feat(climate): show a towel dryer's presence sensor as an occupancy sensor",
+          "date": "2026-12-01T22:56:09Z",
+          "url": "https://github.com/laberning/home_io_control/commit/98f1ca5d195127b4dff4681eab1826ac1c87609a"
+        },
+        {
+          "sha": "709f4873303e268486131c92a6afeb0234c5fe3e",
+          "message": "fix(heater): a radiator target in auto follows the period its registers show",
+          "date": "2026-12-01T21:55:18Z",
+          "url": "https://github.com/laberning/home_io_control/commit/709f4873303e268486131c92a6afeb0234c5fe3e"
+        },
+        {
+          "sha": "feb5df051e83bc60b9956659a0da68298909948b",
+          "message": "fix(heater): do not take a repeated register answer for a value",
+          "date": "2026-12-01T21:08:27Z",
+          "url": "https://github.com/laberning/home_io_control/commit/feb5df051e83bc60b9956659a0da68298909948b"
+        },
+        {
           "sha": "70a9adf3154de9f3f95906900feccf0d539913c1",
           "message": "chore: shorten the slowest jobs, add VELUX captures and device reports (#284)",
           "date": "2026-12-01T19:38:59Z",
@@ -1240,20 +1364,6 @@
           "state": "closed",
           "updated_at": "2026-12-01T16:26:26Z",
           "url": "https://github.com/laberning/home_io_control/pull/253"
-        },
-        {
-          "number": 273,
-          "title": "fix(exchange): re-send the first unconfirmed command after a reboot too",
-          "state": "closed",
-          "updated_at": "2026-12-01T07:13:39Z",
-          "url": "https://github.com/laberning/home_io_control/pull/273"
-        },
-        {
-          "number": 268,
-          "title": "feat(cover): respect a motor's manual lock",
-          "state": "closed",
-          "updated_at": "2026-12-01T07:13:39Z",
-          "url": "https://github.com/laberning/home_io_control/pull/268"
         }
       ],
       "errors": []
@@ -1287,18 +1397,25 @@
       ],
       "pull_requests": [
         {
+          "number": 3558,
+          "title": "H3C: an external input on the toolhead is the input, not AMS 3H slot 1 (#3532)",
+          "state": "open",
+          "updated_at": "2026-12-02T09:53:13Z",
+          "url": "https://github.com/maziggy/bambuddy/pull/3558"
+        },
+        {
+          "number": 3827,
+          "title": "Native connected apps (Sign in with Bambuddy for mobile and desktop) and apps that act as the user",
+          "state": "closed",
+          "updated_at": "2026-12-02T08:15:45Z",
+          "url": "https://github.com/maziggy/bambuddy/pull/3827"
+        },
+        {
           "number": 3824,
           "title": "File Manager: hide NAS system files of external folders (#3142)",
           "state": "open",
           "updated_at": "2026-12-02T00:44:53Z",
           "url": "https://github.com/maziggy/bambuddy/pull/3824"
-        },
-        {
-          "number": 3558,
-          "title": "H3C: an external input on the toolhead is the input, not AMS 3H slot 1 (#3532)",
-          "state": "open",
-          "updated_at": "2026-12-01T14:06:24Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3558"
         },
         {
           "number": 3821,
@@ -1313,13 +1430,6 @@
           "state": "closed",
           "updated_at": "2026-12-01T10:11:36Z",
           "url": "https://github.com/maziggy/bambuddy/pull/3820"
-        },
-        {
-          "number": 3817,
-          "title": "fix(backup): persist scheduled local backup next_run across restarts",
-          "state": "closed",
-          "updated_at": "2026-12-01T09:43:49Z",
-          "url": "https://github.com/maziggy/bambuddy/pull/3817"
         }
       ],
       "errors": []
@@ -1373,6 +1483,62 @@
       "releases": [],
       "pull_requests": [
         {
+          "number": 14431,
+          "title": "Apply the entryPoint readTimeout to the TLS handshake of TCP routers",
+          "state": "open",
+          "updated_at": "2026-12-02T09:56:06Z",
+          "url": "https://github.com/traefik/traefik/pull/14431"
+        },
+        {
+          "number": 14407,
+          "title": "Fix panic when serving a nil default TLS certificate",
+          "state": "open",
+          "updated_at": "2026-12-02T09:46:23Z",
+          "url": "https://github.com/traefik/traefik/pull/14407"
+        },
+        {
+          "number": 14368,
+          "title": "Document Yaegi v2 opt-in on the Extend Traefik page",
+          "state": "closed",
+          "updated_at": "2026-12-02T09:44:10Z",
+          "url": "https://github.com/traefik/traefik/pull/14368"
+        },
+        {
+          "number": 14421,
+          "title": "Fix TLS options shared across routers on the same entry point",
+          "state": "closed",
+          "updated_at": "2026-12-02T08:54:10Z",
+          "url": "https://github.com/traefik/traefik/pull/14421"
+        },
+        {
+          "number": 14430,
+          "title": "Do not ignore unreadable CA files",
+          "state": "open",
+          "updated_at": "2026-12-02T08:11:46Z",
+          "url": "https://github.com/traefik/traefik/pull/14430"
+        },
+        {
+          "number": 14202,
+          "title": "Fix link to Helm chart values.yaml for enabling the dashboard",
+          "state": "open",
+          "updated_at": "2026-12-02T07:21:26Z",
+          "url": "https://github.com/traefik/traefik/pull/14202"
+        },
+        {
+          "number": 14429,
+          "title": "Bump go.etcd.io/etcd modules to v3.7.4",
+          "state": "open",
+          "updated_at": "2026-12-02T06:46:46Z",
+          "url": "https://github.com/traefik/traefik/pull/14429"
+        },
+        {
+          "number": 13050,
+          "title": "Add ExternalName service support for KubernetesGateway provider",
+          "state": "open",
+          "updated_at": "2026-12-02T06:24:17Z",
+          "url": "https://github.com/traefik/traefik/pull/13050"
+        },
+        {
           "number": 14087,
           "title": "Fix Gateway API listener hostname ignored for TLS certificate selection",
           "state": "open",
@@ -1413,13 +1579,6 @@
           "state": "open",
           "updated_at": "2026-12-01T15:14:42Z",
           "url": "https://github.com/traefik/traefik/pull/13439"
-        },
-        {
-          "number": 14421,
-          "title": "Fix TLS options shared across routers on the same entry point",
-          "state": "open",
-          "updated_at": "2026-12-01T15:08:04Z",
-          "url": "https://github.com/traefik/traefik/pull/14421"
         },
         {
           "number": 14406,
@@ -1476,20 +1635,6 @@
           "state": "open",
           "updated_at": "2026-12-01T13:09:42Z",
           "url": "https://github.com/traefik/traefik/pull/11998"
-        },
-        {
-          "number": 14396,
-          "title": "Inherit the default TLS cipher policy for per-host options",
-          "state": "open",
-          "updated_at": "2026-12-01T08:30:02Z",
-          "url": "https://github.com/traefik/traefik/pull/14396"
-        },
-        {
-          "number": 13754,
-          "title": "fix(kubernetes-ingress-nginx): preserve original auth URI",
-          "state": "closed",
-          "updated_at": "2026-12-01T06:10:26Z",
-          "url": "https://github.com/traefik/traefik/pull/13754"
         }
       ],
       "errors": []
@@ -1499,6 +1644,13 @@
       "commits": [],
       "releases": [],
       "pull_requests": [
+        {
+          "number": 2008,
+          "title": "fix: Allow the user avatar in the sidebar to lift the user form modal",
+          "state": "open",
+          "updated_at": "2026-12-02T09:49:26Z",
+          "url": "https://github.com/Dispatcharr/Dispatcharr/pull/2008"
+        },
         {
           "number": 1814,
           "title": "feat(events): add channels_updated event for channel list changes",
@@ -1675,41 +1827,6 @@
           "state": "closed",
           "updated_at": "2026-12-01T13:19:43Z",
           "url": "https://github.com/getarcaneapp/arcane/pull/5089"
-        },
-        {
-          "number": 5048,
-          "title": "perf: parallelize page loads and patch target inspection",
-          "state": "closed",
-          "updated_at": "2026-12-01T09:43:40Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5048"
-        },
-        {
-          "number": 5173,
-          "title": "fix: warn when projects directory is not mounted into container",
-          "state": "closed",
-          "updated_at": "2026-12-01T09:40:47Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5173"
-        },
-        {
-          "number": 5172,
-          "title": "fix: skip disabled repositories in gitops syncs",
-          "state": "closed",
-          "updated_at": "2026-12-01T09:40:47Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5172"
-        },
-        {
-          "number": 5149,
-          "title": "refactor: move compose diagnostics helper into test utils",
-          "state": "closed",
-          "updated_at": "2026-12-01T09:07:52Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5149"
-        },
-        {
-          "number": 5126,
-          "title": "fix: show agents that fail requests as not responding",
-          "state": "closed",
-          "updated_at": "2026-12-01T09:04:59Z",
-          "url": "https://github.com/getarcaneapp/arcane/pull/5126"
         }
       ],
       "errors": []
@@ -1764,24 +1881,17 @@
           "message": "Add bermuda.reload_code action for development (#905)",
           "date": "2026-12-01T13:11:01Z",
           "url": "https://github.com/agittins/bermuda/commit/3a69314187603f4d84cd2a118254b2a37b362b0e"
-        },
-        {
-          "sha": "da177c8ae7229e2b36f7c834d85cd09c12ab2cd0",
-          "message": "fix: regression of bluecharm uuid fixes #908 (#909)",
-          "date": "2026-12-01T09:41:48Z",
-          "url": "https://github.com/agittins/bermuda/commit/da177c8ae7229e2b36f7c834d85cd09c12ab2cd0"
         }
       ],
-      "releases": [
-        {
-          "tag": "v0.9.0-pre1",
-          "name": "v0.9.0-pre1",
-          "published_at": "2026-12-01T09:52:45Z",
-          "prerelease": true,
-          "url": "https://github.com/agittins/bermuda/releases/tag/v0.9.0-pre1"
-        }
-      ],
+      "releases": [],
       "pull_requests": [
+        {
+          "number": 897,
+          "title": "chore(deps): bump the all-dependencies group across 1 directory with 2 updates",
+          "state": "open",
+          "updated_at": "2026-12-02T06:33:34Z",
+          "url": "https://github.com/agittins/bermuda/pull/897"
+        },
         {
           "number": 911,
           "title": "Skip ChildDeviceEntry in device-registry listener",
@@ -1809,20 +1919,6 @@
           "state": "closed",
           "updated_at": "2026-12-01T13:11:02Z",
           "url": "https://github.com/agittins/bermuda/pull/905"
-        },
-        {
-          "number": 909,
-          "title": "fix: regression of bluecharm uuid fixes #908",
-          "state": "closed",
-          "updated_at": "2026-12-01T09:41:51Z",
-          "url": "https://github.com/agittins/bermuda/pull/909"
-        },
-        {
-          "number": 897,
-          "title": "chore(deps): bump the all-dependencies group across 1 directory with 2 updates",
-          "state": "open",
-          "updated_at": "2026-12-01T06:51:52Z",
-          "url": "https://github.com/agittins/bermuda/pull/897"
         }
       ],
       "errors": []
@@ -1875,6 +1971,18 @@
       "repository": "hagezi/dns-blocklists",
       "commits": [
         {
+          "sha": "8739e4020d9f67b5903f1b8ec56d1641b22e329f",
+          "message": "Refactor secHosts and secSection functions",
+          "date": "2026-12-02T08:30:00Z",
+          "url": "https://github.com/hagezi/dns-blocklists/commit/8739e4020d9f67b5903f1b8ec56d1641b22e329f"
+        },
+        {
+          "sha": "beb5f337d2f7a94f70e21e48987df68e644c8174",
+          "message": "release",
+          "date": "2026-12-02T08:19:26Z",
+          "url": "https://github.com/hagezi/dns-blocklists/commit/beb5f337d2f7a94f70e21e48987df68e644c8174"
+        },
+        {
           "sha": "cf3dc81671265251ec4720553b6da7e3d21b614b",
           "message": "release",
           "date": "2026-12-01T23:18:56Z",
@@ -1889,11 +1997,11 @@
       ],
       "releases": [
         {
-          "tag": "37522026.335.84099",
-          "name": "37522026.335.84099",
-          "published_at": "2026-12-01T23:21:41Z",
+          "tag": "37522026.336.30141",
+          "name": "37522026.336.30141",
+          "published_at": "2026-12-02T08:22:23Z",
           "prerelease": false,
-          "url": "https://github.com/hagezi/dns-blocklists/releases/tag/37522026.335.84099"
+          "url": "https://github.com/hagezi/dns-blocklists/releases/tag/37522026.336.30141"
         }
       ],
       "pull_requests": [],
@@ -1911,6 +2019,13 @@
       ],
       "releases": [],
       "pull_requests": [
+        {
+          "number": 5255,
+          "title": "Update translations",
+          "state": "open",
+          "updated_at": "2026-12-02T07:41:24Z",
+          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5255"
+        },
         {
           "number": 5254,
           "title": "chore(deps): refresh",
@@ -1938,27 +2053,13 @@
           "state": "open",
           "updated_at": "2026-12-01T12:24:31Z",
           "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5235"
-        },
-        {
-          "number": 5255,
-          "title": "Update translations",
-          "state": "open",
-          "updated_at": "2026-12-01T09:50:40Z",
-          "url": "https://github.com/bramstroker/homeassistant-powercalc/pull/5255"
         }
       ],
       "errors": []
     },
     {
       "repository": "andrius/asterisk",
-      "commits": [
-        {
-          "sha": "ce71a0d9177e3de1b2ad5f5753650dee22e6ab14",
-          "message": "🔄 Update Asterisk git SHA to 22412f4",
-          "date": "2026-12-01T08:19:26Z",
-          "url": "https://github.com/andrius/asterisk/commit/ce71a0d9177e3de1b2ad5f5753650dee22e6ab14"
-        }
-      ],
+      "commits": [],
       "releases": [],
       "pull_requests": [
         {
@@ -1967,20 +2068,6 @@
           "state": "open",
           "updated_at": "2026-12-01T10:26:35Z",
           "url": "https://github.com/andrius/asterisk/pull/240"
-        },
-        {
-          "number": 287,
-          "title": "New Asterisk Releases Update: 20.22.0 20.7-cert13 22.12.0 22.8-cert6 23.6.0 24.0.0",
-          "state": "open",
-          "updated_at": "2026-12-01T09:30:41Z",
-          "url": "https://github.com/andrius/asterisk/pull/287"
-        },
-        {
-          "number": 286,
-          "title": "New Asterisk Releases Update: 20.22.0 20.7-cert13 22.12.0 22.8-cert6 23.6.0 24.0.0",
-          "state": "closed",
-          "updated_at": "2026-12-01T09:15:26Z",
-          "url": "https://github.com/andrius/asterisk/pull/286"
         }
       ],
       "errors": []
@@ -1994,7 +2081,7 @@
           "number": 1269,
           "title": "Bulk patch, host reboot, automatic patching, scoped API tokens and compliance UI (reworks #596 #797 #855 #856 #1217 #1247 #1265)",
           "state": "open",
-          "updated_at": "2026-12-01T22:17:58Z",
+          "updated_at": "2026-12-02T07:40:06Z",
           "url": "https://github.com/PatchMon/PatchMon/pull/1269"
         }
       ],
@@ -2003,6 +2090,12 @@
     {
       "repository": "teslamate-org/teslamate",
       "commits": [
+        {
+          "sha": "f6974c11417b7db0acf8ddb26b4be0768e6bd462",
+          "message": "build(deps): bump http-proxy-middleware from 2.0.10 to 2.0.12 in /website (#6032)",
+          "date": "2026-12-02T08:16:27Z",
+          "url": "https://github.com/teslamate-org/teslamate/commit/f6974c11417b7db0acf8ddb26b4be0768e6bd462"
+        },
         {
           "sha": "c7ff1ba215097da34dd41e2e12fd1f97b94618ae",
           "message": "build(deps): bump leaflet-control-geocoder from 4.0.0 to 42.0.0 in /elixir/assets (#6009)",
@@ -2031,18 +2124,39 @@
       "releases": [],
       "pull_requests": [
         {
-          "number": 5955,
-          "title": "add rust mqtt transmit support",
+          "number": 6034,
+          "title": "build(deps): bump ws from 8.21.0 to 8.23.1 in /website",
           "state": "open",
-          "updated_at": "2026-12-01T22:38:48Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/5955"
+          "updated_at": "2026-12-02T09:58:21Z",
+          "url": "https://github.com/teslamate-org/teslamate/pull/6034"
+        },
+        {
+          "number": 6033,
+          "title": "build(deps): bump terser from 5.46.1 to 5.51.4 in /website",
+          "state": "open",
+          "updated_at": "2026-12-02T09:58:18Z",
+          "url": "https://github.com/teslamate-org/teslamate/pull/6033"
         },
         {
           "number": 6026,
           "title": "feat(locations): look up addresses on your own Nominatim server with NOMINATIM_API_HOST",
           "state": "open",
-          "updated_at": "2026-12-01T19:06:02Z",
+          "updated_at": "2026-12-02T09:56:51Z",
           "url": "https://github.com/teslamate-org/teslamate/pull/6026"
+        },
+        {
+          "number": 6032,
+          "title": "build(deps): bump http-proxy-middleware from 2.0.10 to 2.0.12 in /website",
+          "state": "closed",
+          "updated_at": "2026-12-02T08:17:44Z",
+          "url": "https://github.com/teslamate-org/teslamate/pull/6032"
+        },
+        {
+          "number": 5955,
+          "title": "add rust mqtt transmit support",
+          "state": "open",
+          "updated_at": "2026-12-01T22:38:48Z",
+          "url": "https://github.com/teslamate-org/teslamate/pull/5955"
         },
         {
           "number": 6023,
@@ -2085,13 +2199,21 @@
           "state": "closed",
           "updated_at": "2026-12-01T15:35:41Z",
           "url": "https://github.com/teslamate-org/teslamate/pull/6029"
-        },
+        }
+      ],
+      "errors": []
+    },
+    {
+      "repository": "getwud/wud",
+      "commits": [],
+      "releases": [],
+      "pull_requests": [
         {
-          "number": 6028,
-          "title": "fix(rust): satisfy clippy::assert_is_empty in the CLI help test",
-          "state": "closed",
-          "updated_at": "2026-12-01T09:03:49Z",
-          "url": "https://github.com/teslamate-org/teslamate/pull/6028"
+          "number": 1619,
+          "title": "chore(deps-dev): bump http-proxy-middleware from 2.0.10 to 2.0.12 in /ui",
+          "state": "open",
+          "updated_at": "2026-12-02T08:05:58Z",
+          "url": "https://github.com/getwud/wud/pull/1619"
         }
       ],
       "errors": []
@@ -2298,274 +2420,7 @@
         }
       ],
       "releases": [],
-      "pull_requests": [
-        {
-          "number": 14613,
-          "title": "Add Markdown for Rendering of documents and notes",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:47Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14613"
-        },
-        {
-          "number": 14623,
-          "title": "fix(api): make object name search case-insensitive for umlauts",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:44Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14623"
-        },
-        {
-          "number": 14619,
-          "title": "fix(api): make object name search case-insensitive for umlauts",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:41Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14619"
-        },
-        {
-          "number": 14624,
-          "title": "Fix: add button type to zoom buttons to prevent form submission",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:38Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14624"
-        },
-        {
-          "number": 14625,
-          "title": "Fixhancement: add tag names to document history list",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:36Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14625"
-        },
-        {
-          "number": 14627,
-          "title": "Enhancement: highlight active search query in document detail PDF viewer",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:31Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14627"
-        },
-        {
-          "number": 14639,
-          "title": "Chore(deps-dev): Bump @types/node from 26.6.2 to 26.6.5 in /src-ui",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:28Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14639"
-        },
-        {
-          "number": 14645,
-          "title": "Chore(deps-dev): Bump prettier from 3.9.9 to 3.9.10 in /src-ui",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:25Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14645"
-        },
-        {
-          "number": 14643,
-          "title": "Chore(deps): Bump marked from 18.0.14 to 18.1.1 in /src-ui",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:22Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14643"
-        },
-        {
-          "number": 14638,
-          "title": "Chore(deps-dev): Bump the frontend-eslint-dependencies group across 1 directory with 4 updates",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:19Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14638"
-        },
-        {
-          "number": 14640,
-          "title": "Chore(deps): Bump uuid from 14.0.2 to 14.0.3 in /src-ui",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:16Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14640"
-        },
-        {
-          "number": 14644,
-          "title": "Chore(deps): Bump pdfjs-dist from 6.3.289 to 6.4.299 in /src-ui",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:13Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14644"
-        },
-        {
-          "number": 14641,
-          "title": "Chore(deps-dev): Bump @playwright/test from 1.62.1 to 1.64.1 in /src-ui",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:10Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14641"
-        },
-        {
-          "number": 14637,
-          "title": "Chore(deps): Bump the frontend-angular-dependencies group across 1 directory with 13 updates",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:08Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14637"
-        },
-        {
-          "number": 14611,
-          "title": "Chore: keep main and dev CI runs from canceling",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:04Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14611"
-        },
-        {
-          "number": 14629,
-          "title": "Improve chat retrieval references and inline document citations",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:10:02Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14629"
-        },
-        {
-          "number": 14732,
-          "title": "Add temporary directory suffix for Barcode Splits",
-          "state": "closed",
-          "updated_at": "2026-12-02T03:09:49Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14732"
-        },
-        {
-          "number": 14813,
-          "title": "New Crowdin translations by GitHub Action",
-          "state": "open",
-          "updated_at": "2026-12-02T00:42:51Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14813"
-        },
-        {
-          "number": 14951,
-          "title": "Chore: isolated tika/gotenberg networks in compose",
-          "state": "closed",
-          "updated_at": "2026-12-01T23:40:43Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14951"
-        },
-        {
-          "number": 14959,
-          "title": "Chore(deps): Bump the actions group with 3 updates",
-          "state": "closed",
-          "updated_at": "2026-12-01T23:10:17Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14959"
-        },
-        {
-          "number": 14765,
-          "title": "Fix: Don't let database locks and file system locks deadlock",
-          "state": "closed",
-          "updated_at": "2026-12-01T22:31:10Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14765"
-        },
-        {
-          "number": 14960,
-          "title": "Fix: Check name uniqueness on update when the request doesn't include the owner",
-          "state": "open",
-          "updated_at": "2026-12-01T21:15:47Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14960"
-        },
-        {
-          "number": 14957,
-          "title": "Chore(deps-dev): Bump @types/node from 26.6.6 to 26.6.7 in /src-ui",
-          "state": "closed",
-          "updated_at": "2026-12-01T20:59:47Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14957"
-        },
-        {
-          "number": 14958,
-          "title": "docker(deps): bump astral-sh/uv from 0.13.10-python3.14-trixie-slim to 0.13.11-python3.14-trixie-slim",
-          "state": "closed",
-          "updated_at": "2026-12-01T20:57:11Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14958"
-        },
-        {
-          "number": 14956,
-          "title": "Chore(deps): Bump marked from 18.2.1 to 18.3.0 in /src-ui",
-          "state": "closed",
-          "updated_at": "2026-12-01T20:49:31Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14956"
-        },
-        {
-          "number": 14955,
-          "title": "Fix: Reject a bulk selection with invalid filters instead of selecting everything",
-          "state": "open",
-          "updated_at": "2026-12-01T19:48:38Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14955"
-        },
-        {
-          "number": 14954,
-          "title": "Fix: Reject malformed saved view display fields with a 400",
-          "state": "open",
-          "updated_at": "2026-12-01T19:35:42Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14954"
-        },
-        {
-          "number": 14922,
-          "title": "Fix: bound mail and workflow integer fields, ignore client row ids onstandalone triggers and actions, check name uniqueness on update",
-          "state": "closed",
-          "updated_at": "2026-12-01T19:27:38Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14922"
-        },
-        {
-          "number": 14919,
-          "title": "Fix: reject out of range filter values with a 400 instead of failing in the database",
-          "state": "closed",
-          "updated_at": "2026-12-01T19:27:35Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14919"
-        },
-        {
-          "number": 14921,
-          "title": "Fix: reject non-object JSON bodies and null or mistyped fields instead of failing with a server error",
-          "state": "closed",
-          "updated_at": "2026-12-01T19:27:34Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14921"
-        },
-        {
-          "number": 14953,
-          "title": "Fix: accept an app logo too large to hold in memory instead of failing with a server error",
-          "state": "open",
-          "updated_at": "2026-12-01T19:23:47Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14953"
-        },
-        {
-          "number": 14929,
-          "title": "docker(deps): Bump astral-sh/uv from 0.13.7-python3.14-trixie-slim to 0.13.10-python3.14-trixie-slim",
-          "state": "closed",
-          "updated_at": "2026-12-01T18:18:16Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14929"
-        },
-        {
-          "number": 14928,
-          "title": "docker-compose(deps): Bump nginx from 1.31.7-alpine to 1.31.9-alpine in /docker/compose",
-          "state": "closed",
-          "updated_at": "2026-12-01T17:44:31Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14928"
-        },
-        {
-          "number": 14927,
-          "title": "docker-compose(deps): Bump apache/tika from 3.3.1.0 to 4.2.0-2 in /docker/compose",
-          "state": "closed",
-          "updated_at": "2026-12-01T17:44:28Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14927"
-        },
-        {
-          "number": 14926,
-          "title": "docker-compose(deps): Bump gotenberg/gotenberg from 8.38 to 9.9 in /docker/compose",
-          "state": "closed",
-          "updated_at": "2026-12-01T17:44:24Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14926"
-        },
-        {
-          "number": 14930,
-          "title": "Chore(deps): Bump the pre-commit-dependencies group with 3 updates",
-          "state": "closed",
-          "updated_at": "2026-12-01T17:42:57Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14930"
-        },
-        {
-          "number": 14931,
-          "title": "Chore(deps): Bump the actions group across 1 directory with 10 updates",
-          "state": "closed",
-          "updated_at": "2026-12-01T17:29:31Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14931"
-        },
-        {
-          "number": 14950,
-          "title": "Fix: sign cache entries so values planted in Redis are never unpickled",
-          "state": "closed",
-          "updated_at": "2026-12-01T16:44:20Z",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/pull/14950"
-        }
-      ],
+      "pull_requests": [],
       "errors": []
     },
     {
@@ -2587,18 +2442,32 @@
       "releases": [],
       "pull_requests": [
         {
-          "number": 10464,
-          "title": "Add an empty line after the reply header in plain text replies",
+          "number": 10434,
+          "title": "CSS Proxy: Resolve hostname and check local network in the proxy",
           "state": "open",
-          "updated_at": "2026-12-01T21:57:36Z",
-          "url": "https://github.com/roundcube/roundcubemail/pull/10464"
+          "updated_at": "2026-12-02T10:02:28Z",
+          "url": "https://github.com/roundcube/roundcubemail/pull/10434"
         },
         {
           "number": 10377,
           "title": "Fix regression where LDAP attribute names in search_fields were ignored (#10256)",
           "state": "closed",
-          "updated_at": "2026-12-01T10:15:18Z",
+          "updated_at": "2026-12-02T09:01:20Z",
           "url": "https://github.com/roundcube/roundcubemail/pull/10377"
+        },
+        {
+          "number": 10465,
+          "title": "Replace the regular-expression based CSS washing by a CSS parser",
+          "state": "open",
+          "updated_at": "2026-12-02T08:53:38Z",
+          "url": "https://github.com/roundcube/roundcubemail/pull/10465"
+        },
+        {
+          "number": 10464,
+          "title": "Add an empty line after the reply header in plain text replies",
+          "state": "open",
+          "updated_at": "2026-12-01T21:57:36Z",
+          "url": "https://github.com/roundcube/roundcubemail/pull/10464"
         }
       ],
       "errors": []
@@ -2606,6 +2475,12 @@
     {
       "repository": "librenms/librenms",
       "commits": [
+        {
+          "sha": "1d8e552eaab062c2dce181eaee8360247508a181",
+          "message": "Added isis v1 api  (#21510)",
+          "date": "2026-12-02T06:58:39Z",
+          "url": "https://github.com/librenms/librenms/commit/1d8e552eaab062c2dce181eaee8360247508a181"
+        },
         {
           "sha": "6249a24784a938cd41fffb8f33e03c36e5b4d03d",
           "message": "Fix billing 95th percentile index (#21536)",
@@ -2653,34 +2528,101 @@
           "message": "Remove stale ISIS placeholder adjacency when the adjacency returns (#21540)",
           "date": "2026-12-01T13:11:21Z",
           "url": "https://github.com/librenms/librenms/commit/005ac71a9ee7cd88681bfd66d928d5e10c654cf7"
-        },
-        {
-          "sha": "e5f15616f118347e09e428ef4ee85018735ede32",
-          "message": "Add Schneider Modicon OS detection (#21516)",
-          "date": "2026-12-01T08:56:04Z",
-          "url": "https://github.com/librenms/librenms/commit/e5f15616f118347e09e428ef4ee85018735ede32"
-        },
-        {
-          "sha": "c0ad82921ed8bd52b05fe67518d020d8e6c1dc50",
-          "message": "Add hardware and version to FS IES3110 (#21514)",
-          "date": "2026-12-01T08:23:07Z",
-          "url": "https://github.com/librenms/librenms/commit/c0ad82921ed8bd52b05fe67518d020d8e6c1dc50"
-        },
-        {
-          "sha": "41051dd8c6f67fd1c912ac8416ea98a180f2821c",
-          "message": "Add hardware for Janitza OS (#21515)",
-          "date": "2026-12-01T08:16:38Z",
-          "url": "https://github.com/librenms/librenms/commit/41051dd8c6f67fd1c912ac8416ea98a180f2821c"
-        },
-        {
-          "sha": "4d55d86a10393047e27fd50a3ce38fee2d06aac3",
-          "message": "lnms device:add allow existing secret selection (#21538)",
-          "date": "2026-12-01T06:00:58Z",
-          "url": "https://github.com/librenms/librenms/commit/4d55d86a10393047e27fd50a3ce38fee2d06aac3"
         }
       ],
       "releases": [],
       "pull_requests": [
+        {
+          "number": 21555,
+          "title": "inferEncoding: do not take Western text inside words as GB",
+          "state": "open",
+          "updated_at": "2026-12-02T10:01:46Z",
+          "url": "https://github.com/librenms/librenms/pull/21555"
+        },
+        {
+          "number": 21553,
+          "title": "dev:collect-snmprec: keep the text of strings with line breaks",
+          "state": "open",
+          "updated_at": "2026-12-02T09:47:08Z",
+          "url": "https://github.com/librenms/librenms/pull/21553"
+        },
+        {
+          "number": 21524,
+          "title": "API: apply SNMP fields when updating a device",
+          "state": "open",
+          "updated_at": "2026-12-02T09:42:23Z",
+          "url": "https://github.com/librenms/librenms/pull/21524"
+        },
+        {
+          "number": 21560,
+          "title": "Comware: skip nameless entities in temperature discovery",
+          "state": "open",
+          "updated_at": "2026-12-02T08:50:04Z",
+          "url": "https://github.com/librenms/librenms/pull/21560"
+        },
+        {
+          "number": 13199,
+          "title": "Modified SQL delete statement for vrf is null",
+          "state": "closed",
+          "updated_at": "2026-12-02T08:48:43Z",
+          "url": "https://github.com/librenms/librenms/pull/13199"
+        },
+        {
+          "number": 20571,
+          "title": "Billing: bill any source through one counters table, add Nokia SAPs",
+          "state": "open",
+          "updated_at": "2026-12-02T08:47:50Z",
+          "url": "https://github.com/librenms/librenms/pull/20571"
+        },
+        {
+          "number": 20635,
+          "title": "Billing: account the counters the pollers already store",
+          "state": "open",
+          "updated_at": "2026-12-02T08:45:20Z",
+          "url": "https://github.com/librenms/librenms/pull/20635"
+        },
+        {
+          "number": 20903,
+          "title": "Add Voltronic ATS OS support",
+          "state": "open",
+          "updated_at": "2026-12-02T08:27:01Z",
+          "url": "https://github.com/librenms/librenms/pull/20903"
+        },
+        {
+          "number": 20942,
+          "title": "feat(toshiba-tec): improve e-STUDIO338CS support",
+          "state": "open",
+          "updated_at": "2026-12-02T08:18:23Z",
+          "url": "https://github.com/librenms/librenms/pull/20942"
+        },
+        {
+          "number": 21283,
+          "title": "feat: add support for the UniFi Cloud Gateway Ultra",
+          "state": "open",
+          "updated_at": "2026-12-02T08:13:35Z",
+          "url": "https://github.com/librenms/librenms/pull/21283"
+        },
+        {
+          "number": 21510,
+          "title": "Added isis v1 api ",
+          "state": "closed",
+          "updated_at": "2026-12-02T06:58:41Z",
+          "url": "https://github.com/librenms/librenms/pull/21510"
+        },
+        {
+          "number": 21549,
+          "title": "Brother: add consumable remaining life from brInfoMaintenance",
+          "state": "open",
+          "updated_at": "2026-12-02T06:42:28Z",
+          "url": "https://github.com/librenms/librenms/pull/21549"
+        },
+        {
+          "number": 21541,
+          "title": "Fix SNMP data updates through the API",
+          "state": "open",
+          "updated_at": "2026-12-02T06:17:45Z",
+          "url": "https://github.com/librenms/librenms/pull/21541"
+        },
         {
           "number": 21559,
           "title": "add sensors to StormShield NS-BSD",
@@ -2722,13 +2664,6 @@
           "state": "open",
           "updated_at": "2026-12-02T04:55:09Z",
           "url": "https://github.com/librenms/librenms/pull/21494"
-        },
-        {
-          "number": 21541,
-          "title": "Fix SNMP data updates through the API",
-          "state": "open",
-          "updated_at": "2026-12-02T04:02:51Z",
-          "url": "https://github.com/librenms/librenms/pull/21541"
         },
         {
           "number": 20614,
@@ -2780,13 +2715,6 @@
           "url": "https://github.com/librenms/librenms/pull/21080"
         },
         {
-          "number": 21283,
-          "title": "feat: add support for the UniFi Cloud Gateway Ultra",
-          "state": "open",
-          "updated_at": "2026-12-01T18:48:43Z",
-          "url": "https://github.com/librenms/librenms/pull/21283"
-        },
-        {
           "number": 21534,
           "title": "Add custom maps endpoints to API v1",
           "state": "open",
@@ -2794,39 +2722,11 @@
           "url": "https://github.com/librenms/librenms/pull/21534"
         },
         {
-          "number": 20571,
-          "title": "Billing: bill any source through one counters table, add Nokia SAPs",
-          "state": "open",
-          "updated_at": "2026-12-01T17:24:04Z",
-          "url": "https://github.com/librenms/librenms/pull/20571"
-        },
-        {
-          "number": 20635,
-          "title": "Billing: account the counters the pollers already store",
-          "state": "open",
-          "updated_at": "2026-12-01T17:17:11Z",
-          "url": "https://github.com/librenms/librenms/pull/20635"
-        },
-        {
           "number": 21554,
           "title": "Fix Billing api period boundary",
           "state": "open",
           "updated_at": "2026-12-01T17:05:49Z",
           "url": "https://github.com/librenms/librenms/pull/21554"
-        },
-        {
-          "number": 21555,
-          "title": "inferEncoding: do not take Western text inside words as GB",
-          "state": "open",
-          "updated_at": "2026-12-01T16:33:55Z",
-          "url": "https://github.com/librenms/librenms/pull/21555"
-        },
-        {
-          "number": 21549,
-          "title": "Brother: add consumable remaining life from brInfoMaintenance",
-          "state": "open",
-          "updated_at": "2026-12-01T16:32:35Z",
-          "url": "https://github.com/librenms/librenms/pull/21549"
         },
         {
           "number": 21552,
@@ -2848,13 +2748,6 @@
           "state": "open",
           "updated_at": "2026-12-01T16:11:41Z",
           "url": "https://github.com/librenms/librenms/pull/21550"
-        },
-        {
-          "number": 21553,
-          "title": "dev:collect-snmprec: keep the text of strings with line breaks",
-          "state": "open",
-          "updated_at": "2026-12-01T16:09:22Z",
-          "url": "https://github.com/librenms/librenms/pull/21553"
         },
         {
           "number": 21551,
@@ -2904,111 +2797,6 @@
           "state": "open",
           "updated_at": "2026-12-01T10:07:54Z",
           "url": "https://github.com/librenms/librenms/pull/21433"
-        },
-        {
-          "number": 21527,
-          "title": "Vertiv Monitoring Gateway: detection, BOSS agent MIB and sensors",
-          "state": "open",
-          "updated_at": "2026-12-01T10:06:44Z",
-          "url": "https://github.com/librenms/librenms/pull/21527"
-        },
-        {
-          "number": 21524,
-          "title": "API: apply SNMP fields when updating a device",
-          "state": "open",
-          "updated_at": "2026-12-01T09:50:04Z",
-          "url": "https://github.com/librenms/librenms/pull/21524"
-        },
-        {
-          "number": 21544,
-          "title": "netagent2: use UPS-MIB for single-phase battery voltage",
-          "state": "open",
-          "updated_at": "2026-12-01T09:41:48Z",
-          "url": "https://github.com/librenms/librenms/pull/21544"
-        },
-        {
-          "number": 21545,
-          "title": "Update OS version reference in dell-os10.yaml",
-          "state": "open",
-          "updated_at": "2026-12-01T09:18:16Z",
-          "url": "https://github.com/librenms/librenms/pull/21545"
-        },
-        {
-          "number": 21516,
-          "title": "Add Schneider Modicon OS detection",
-          "state": "closed",
-          "updated_at": "2026-12-01T08:56:13Z",
-          "url": "https://github.com/librenms/librenms/pull/21516"
-        },
-        {
-          "number": 21514,
-          "title": "Add hardware and version to FS IES3110",
-          "state": "closed",
-          "updated_at": "2026-12-01T08:23:09Z",
-          "url": "https://github.com/librenms/librenms/pull/21514"
-        },
-        {
-          "number": 21515,
-          "title": "Add hardware for Janitza OS",
-          "state": "closed",
-          "updated_at": "2026-12-01T08:16:45Z",
-          "url": "https://github.com/librenms/librenms/pull/21515"
-        },
-        {
-          "number": 21505,
-          "title": "Ubiquiti airFiber 60/LTU: seed distance and capacity in the polled units",
-          "state": "open",
-          "updated_at": "2026-12-01T08:09:27Z",
-          "url": "https://github.com/librenms/librenms/pull/21505"
-        },
-        {
-          "number": 21406,
-          "title": "Add Scheduled Maintenance filter to faults and the alerts widget",
-          "state": "open",
-          "updated_at": "2026-12-01T07:47:42Z",
-          "url": "https://github.com/librenms/librenms/pull/21406"
-        },
-        {
-          "number": 21525,
-          "title": "STP: log a topology change only when dot1dStpTopChanges increases",
-          "state": "open",
-          "updated_at": "2026-12-01T07:45:00Z",
-          "url": "https://github.com/librenms/librenms/pull/21525"
-        },
-        {
-          "number": 21465,
-          "title": "Fix ack notes missing from acknowledgement alerts",
-          "state": "open",
-          "updated_at": "2026-12-01T07:03:40Z",
-          "url": "https://github.com/librenms/librenms/pull/21465"
-        },
-        {
-          "number": 21007,
-          "title": "Fix IPv4 discovery for modern IP-MIB address tables",
-          "state": "open",
-          "updated_at": "2026-12-01T06:52:33Z",
-          "url": "https://github.com/librenms/librenms/pull/21007"
-        },
-        {
-          "number": 21542,
-          "title": "Show log events on js graph",
-          "state": "open",
-          "updated_at": "2026-12-01T06:54:54Z",
-          "url": "https://github.com/librenms/librenms/pull/21542"
-        },
-        {
-          "number": 21518,
-          "title": "Sharp: fall back to hrDeviceDescr for the model",
-          "state": "open",
-          "updated_at": "2026-12-01T06:14:25Z",
-          "url": "https://github.com/librenms/librenms/pull/21518"
-        },
-        {
-          "number": 21538,
-          "title": "lnms device:add allow existing secret selection",
-          "state": "closed",
-          "updated_at": "2026-12-01T06:01:21Z",
-          "url": "https://github.com/librenms/librenms/pull/21538"
         }
       ],
       "errors": []
@@ -3089,6 +2877,13 @@
       "releases": [],
       "pull_requests": [
         {
+          "number": 1740,
+          "title": "Fix Radio France podcasts (remote mp4 with an empty atom before mdat)",
+          "state": "open",
+          "updated_at": "2026-12-02T10:00:39Z",
+          "url": "https://github.com/LMS-Community/slimserver/pull/1740"
+        },
+        {
           "number": 1743,
           "title": "Play a static FLAC MPEG-DASH manifest as a FLAC stream",
           "state": "closed",
@@ -3101,13 +2896,6 @@
           "state": "open",
           "updated_at": "2026-12-01T21:28:56Z",
           "url": "https://github.com/LMS-Community/slimserver/pull/1728"
-        },
-        {
-          "number": 1740,
-          "title": "Fix Radio France podcasts (remote mp4 with an empty atom before mdat)",
-          "state": "open",
-          "updated_at": "2026-12-01T16:23:47Z",
-          "url": "https://github.com/LMS-Community/slimserver/pull/1740"
         }
       ],
       "errors": []
@@ -3194,6 +2982,13 @@
       ],
       "releases": [],
       "pull_requests": [
+        {
+          "number": 5899,
+          "title": "Translate missing strings in 59 languages",
+          "state": "open",
+          "updated_at": "2026-12-02T06:50:57Z",
+          "url": "https://github.com/Devolutions/UniGetUI/pull/5899"
+        },
         {
           "number": 5896,
           "title": "Sort and show the installer host, download size and release date columns",
@@ -3289,21 +3084,6 @@
       "errors": []
     },
     {
-      "repository": "TechnitiumSoftware/DnsServer",
-      "commits": [],
-      "releases": [],
-      "pull_requests": [
-        {
-          "number": 2318,
-          "title": "DB Performance Overhead in App.cs",
-          "state": "open",
-          "updated_at": "2026-12-01T08:49:04Z",
-          "url": "https://github.com/TechnitiumSoftware/DnsServer/pull/2318"
-        }
-      ],
-      "errors": []
-    },
-    {
       "repository": "dolezsa/thermal_comfort",
       "commits": [],
       "releases": [],
@@ -3327,7 +3107,7 @@
           "number": 427,
           "title": "chore(deps): bump tox from 4.67.16 to 4.67.17",
           "state": "open",
-          "updated_at": "2026-12-02T05:03:16Z",
+          "updated_at": "2026-12-02T10:06:27Z",
           "url": "https://github.com/timlaing/modbus_local_gateway/pull/427"
         }
       ],
