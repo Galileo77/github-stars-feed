@@ -1,13 +1,13 @@
 {
   "username": "Galileo77",
-  "updated_at": "2026-12-05T14:22:26.974177+00:00",
+  "updated_at": "2026-12-06T14:25:29.784924+00:00",
   "count": 49,
   "repositories": [
     {
       "full_name": "music-assistant/server",
       "html_url": "https://github.com/music-assistant/server",
       "description": "Music Assistant is a free, opensource Media library manager that connects to your streaming services and a wide range of connected speakers. The server is the beating heart, the core of Music Assistant and must run on an always-on device like a Raspberry Pi, a NAS or an Intel NUC or alike.",
-      "pushed_at": "2026-12-05T14:16:01Z",
+      "pushed_at": "2026-12-06T14:19:24Z",
       "default_branch": "dev",
       "archived": false
     },
@@ -15,7 +15,7 @@
       "full_name": "MaxGramser/homeassistant_espscreen",
       "html_url": "https://github.com/MaxGramser/homeassistant_espscreen",
       "description": "Tessera: beautiful, easy touch screens for Home Assistant on affordable ESP32 panels, 2.8 to 10.1 inch (CYD, Guition, Waveshare). Drag-and-drop editor, no YAML, no MQTT.",
-      "pushed_at": "2026-12-05T10:38:55Z",
+      "pushed_at": "2026-12-06T13:00:36Z",
       "default_branch": "main",
       "archived": false
     },
@@ -31,7 +31,7 @@
       "full_name": "frenck/spook",
       "html_url": "https://github.com/frenck/spook",
       "description": "A scary 👻 powerful toolbox 🧰 for Home Assistant 🏡",
-      "pushed_at": "2026-12-05T14:17:56Z",
+      "pushed_at": "2026-12-06T14:19:01Z",
       "default_branch": "main",
       "archived": false
     },
@@ -47,7 +47,7 @@
       "full_name": "blakeblackshear/frigate",
       "html_url": "https://github.com/blakeblackshear/frigate",
       "description": "NVR with realtime local object detection for IP cameras",
-      "pushed_at": "2026-12-05T14:03:55Z",
+      "pushed_at": "2026-12-06T14:19:34Z",
       "default_branch": "dev",
       "archived": false
     },
@@ -87,7 +87,7 @@
       "full_name": "laberning/home_io_control",
       "html_url": "https://github.com/laberning/home_io_control",
       "description": "ESPHome component for IO-Homecontrol devices",
-      "pushed_at": "2026-12-05T14:07:41Z",
+      "pushed_at": "2026-12-06T08:05:39Z",
       "default_branch": "main",
       "archived": false
     },
@@ -103,7 +103,7 @@
       "full_name": "maziggy/bambuddy",
       "html_url": "https://github.com/maziggy/bambuddy",
       "description": "Your Bambu Lab. No Cloud. Your Rules.  Self-hosted command center for Bambu Lab — from one A1 to an entire print farm. ",
-      "pushed_at": "2026-12-05T12:42:28Z",
+      "pushed_at": "2026-12-06T10:09:01Z",
       "default_branch": "main",
       "archived": false
     },
@@ -119,7 +119,7 @@
       "full_name": "traefik/traefik",
       "html_url": "https://github.com/traefik/traefik",
       "description": "The Cloud Native Application Proxy",
-      "pushed_at": "2026-12-04T21:34:07Z",
+      "pushed_at": "2026-12-06T08:28:06Z",
       "default_branch": "master",
       "archived": false
     },
@@ -127,7 +127,7 @@
       "full_name": "Dispatcharr/Dispatcharr",
       "html_url": "https://github.com/Dispatcharr/Dispatcharr",
       "description": "Your Ultimate IPTV & Stream Management Companion",
-      "pushed_at": "2026-12-05T01:21:56Z",
+      "pushed_at": "2026-12-05T15:04:30Z",
       "default_branch": "main",
       "archived": false
     },
@@ -135,7 +135,7 @@
       "full_name": "getarcaneapp/arcane",
       "html_url": "https://github.com/getarcaneapp/arcane",
       "description": "Modern Docker Management, Designed for Everyone",
-      "pushed_at": "2026-12-03T03:16:52Z",
+      "pushed_at": "2026-12-06T03:20:52Z",
       "default_branch": "main",
       "archived": false
     },
@@ -183,7 +183,7 @@
       "full_name": "hagezi/dns-blocklists",
       "html_url": "https://github.com/hagezi/dns-blocklists",
       "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
-      "pushed_at": "2026-12-05T08:36:48Z",
+      "pushed_at": "2026-12-06T08:41:15Z",
       "default_branch": "main",
       "archived": false
     },
@@ -199,7 +199,7 @@
       "full_name": "bramstroker/homeassistant-powercalc",
       "html_url": "https://github.com/bramstroker/homeassistant-powercalc",
       "description": "Home Assistant Custom component to calculate estimated power consumption of lights and other appliances",
-      "pushed_at": "2026-12-05T09:34:34Z",
+      "pushed_at": "2026-12-06T12:25:54Z",
       "default_branch": "master",
       "archived": false
     },
@@ -207,7 +207,7 @@
       "full_name": "andrius/asterisk",
       "html_url": "https://github.com/andrius/asterisk",
       "description": "✨📞 Asterisk PBX in 🐳 Docker — Smallest Asterisk ever! 🚀",
-      "pushed_at": "2026-12-05T03:22:28Z",
+      "pushed_at": "2026-12-06T02:59:56Z",
       "default_branch": "main",
       "archived": false
     },
@@ -231,7 +231,7 @@
       "full_name": "teslamate-org/teslamate",
       "html_url": "https://github.com/teslamate-org/teslamate",
       "description": "A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld]",
-      "pushed_at": "2026-12-05T00:25:44Z",
+      "pushed_at": "2026-12-06T14:22:38Z",
       "default_branch": "main",
       "archived": false
     },
@@ -239,7 +239,7 @@
       "full_name": "getwud/wud",
       "html_url": "https://github.com/getwud/wud",
       "description": "Keep your containers up-to-date!",
-      "pushed_at": "2026-12-02T08:05:53Z",
+      "pushed_at": "2026-12-06T13:07:43Z",
       "default_branch": "main",
       "archived": false
     },
@@ -263,7 +263,7 @@
       "full_name": "paperless-ngx/paperless-ngx",
       "html_url": "https://github.com/paperless-ngx/paperless-ngx",
       "description": "A community-supported supercharged document management system: scan, index and archive all your documents",
-      "pushed_at": "2026-12-05T12:16:07Z",
+      "pushed_at": "2026-12-06T12:16:42Z",
       "default_branch": "dev",
       "archived": false
     },
@@ -271,7 +271,7 @@
       "full_name": "roundcube/roundcubemail",
       "html_url": "https://github.com/roundcube/roundcubemail",
       "description": "The Roundcube Webmail suite",
-      "pushed_at": "2026-12-02T18:48:03Z",
+      "pushed_at": "2026-12-06T11:53:21Z",
       "default_branch": "master",
       "archived": false
     },
@@ -287,7 +287,7 @@
       "full_name": "librenms/librenms",
       "html_url": "https://github.com/librenms/librenms",
       "description": "Community-based GPL-licensed network monitoring system",
-      "pushed_at": "2026-12-04T22:51:28Z",
+      "pushed_at": "2026-12-05T17:30:53Z",
       "default_branch": "master",
       "archived": false
     },
@@ -311,7 +311,7 @@
       "full_name": "ESPresense/ESPresense",
       "html_url": "https://github.com/ESPresense/ESPresense",
       "description": "An ESP32 based node for gathering indoor positioning and transmitting to mqtt",
-      "pushed_at": "2026-12-05T14:20:08Z",
+      "pushed_at": "2026-12-06T13:22:41Z",
       "default_branch": "main",
       "archived": false
     },
@@ -319,7 +319,7 @@
       "full_name": "LMS-Community/slimserver",
       "html_url": "https://github.com/LMS-Community/slimserver",
       "description": "Server for Squeezebox and compatible players. This server is also called Lyrion Music Server.",
-      "pushed_at": "2026-12-03T20:54:57Z",
+      "pushed_at": "2026-12-06T07:19:45Z",
       "default_branch": "public/9.2",
       "archived": false
     },
